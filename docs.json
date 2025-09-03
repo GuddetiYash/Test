@@ -1,4 +1,4 @@
-{
+
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
@@ -44,7 +44,7 @@
     },
     {
       "group": "Data",
-      "pages": [
+      "pages": 
         "docs/data/data-overview",
         "docs/data/downloading-and-uploading-geocodes",
         "docs/data/editing-polygons-and-components",
@@ -57,61 +57,61 @@
         "docs/data/understanding-the-setup-tab",
         "docs/data/version-management-in-plexos-cloud",
         "docs/data/viewing-the-chart-analysis-dashboard"
-      ]
+      
     },
     {
       "group": "Datahub",
-      "pages": [
+      "pages":
         "docs/datahub/datahub-overview",
         "docs/datahub/using-datahub-via-the-user-interface"
-      ]
+      
     },
     {
       "group": "Getting Started",
-      "pages": [
+      "pages": 
         {
           "group": "Configuration",
-          "pages": [
+          "pages": 
             "docs/getting-started/configuration/plexos-cloud-licensing-options"
-          ]
+          
         },
         "docs/getting-started/getting-started-using-plexos-cloud",
         "docs/getting-started/mapping-cloud-to-desktop-terminology",
         "docs/getting-started/minimum-system-requirements",
         "docs/getting-started/plexos-cloud-workspace",
         "docs/getting-started/preferences-page"
-      ]
+      
     },
     {
       "group": "Marketplace",
-      "pages": [
+      "pages": 
         "docs/marketplace/frequently-asked-questions",
         "docs/marketplace/marketplace-overview",
         "docs/marketplace/plexos-cloud-marketplace",
         "docs/marketplace/publishing-playbooks-to-the-marketplace",
         "docs/marketplace/publishing-reports-to-the-marketplace"
-      ]
+    
     },
     {
       "group": "Models",
-      "pages": [
+      "pages": 
         "docs/models/distributed-monte-carlo-chronological",
         "docs/models/models-overview",
         "docs/models/object-editing-in-plexos-cloud",
         "docs/models/run-configuration-panel"
-      ]
+      
     },
     {
       "group": "PLEXOS Intelligence",
-      "pages": [
+      "pages": 
         "docs/plexos-intelligence/example-prompts-for-plexos-intelligence",
         "docs/plexos-intelligence/plexos-intelligence-ai-policy",
         "docs/plexos-intelligence/plexos-intelligence-overview"
-      ]
+      
     },
     {
       "group": "Release Notes",
-      "pages": [
+      "pages": 
         {
           "group": "2021 Release Notes",
           "pages": [
@@ -138,7 +138,7 @@
         },
         {
           "group": "2025 Release Notes",
-          "pages": [
+          "pages": 
             "docs/release-notes/2025-release-notes/april-2025-release-notes",
             "docs/release-notes/2025-release-notes/august-2025-release-notes",
             "docs/release-notes/2025-release-notes/february-2025-release-notes",
@@ -147,14 +147,14 @@
             "docs/release-notes/2025-release-notes/june-2025-release-notes",
             "docs/release-notes/2025-release-notes/march-2025-release-notes",
             "docs/release-notes/2025-release-notes/may-2025-release-notes"
-          ]
+          
         },
         "docs/release-notes/plexos-cloud-release-notes"
-      ]
+      
     },
     {
       "group": "Reports",
-      "pages": [
+      "pages": 
         "docs/reports/analyze-monthly-plexos-cloud-usage",
         "docs/reports/bi-solution-comparison",
         "docs/reports/executive-view-in-plexos-cloud",
@@ -162,17 +162,17 @@
         "docs/reports/integrated-resource-planning-irp",
         "docs/reports/solution-reports-in-plexos-cloud",
         "docs/reports/support-for-secondary-y-axis-in-bi"
-      ]
+      
     },
     {
       "group": "Simulation Analytics",
-      "pages": [
+      "pages": 
         "docs/simulation-analytics/simulation-analytics"
-      ]
+      
     },
     {
       "group": "Simulations",
-      "pages": [
+      "pages": 
         "docs/simulations/credit-calculation-method",
         "docs/simulations/credit-refund-policy",
         "docs/simulations/manage-study-level-simulation-preferences",
@@ -181,14 +181,14 @@
         "docs/simulations/simulation-management",
         "docs/simulations/simulation-monitoring-dashboard",
         "docs/simulations/simulations-overview"
-      ]
+      
     },
     {
       "group": "Solutions",
       "pages": [
         {
           "group": "Nodal Analysis Tab",
-          "pages": [
+          "pages": 
             "docs/solutions/nodal-analysis-tab/understanding-congestion-and-analysis",
             "docs/solutions/nodal-analysis-tab/best-practices-for-using-the-dashboard",
             "docs/solutions/nodal-analysis-tab/congestion-analysis-in-plexos-cloud",
@@ -200,7 +200,7 @@
             "docs/solutions/nodal-analysis-tab/solution-comparison-in-data-grid",
             "docs/solutions/nodal-analysis-tab/solutions-overview",
             "docs/solutions/nodal-analysis-tab/using-maps"
-          ]
+          
         },
         {
           "group": "Troubleshooting",
@@ -219,5 +219,5 @@
         }
       ]
     }
-  ]
+  
 }
