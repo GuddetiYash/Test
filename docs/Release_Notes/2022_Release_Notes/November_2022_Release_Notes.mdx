@@ -1,0 +1,451 @@
+# November 2022 Release Notes
+
+### In this article: 
+
+- [Changes Coming to Reports in December](#1one)
+- [Solution Report Enhancements](#2two)
+- [Product Design Updates](#3three)
+- [Excel Add-In Enhancements](#4four)
+- [Study Management Enhancements](#5five)
+- [Simulation Management Enhancements](#6six)
+- [Universal Class Updates](#7seven)
+- [Study Dropdown Enhancement](#8eight)
+- [API Updates](#9nine)
+- [Additional Improvements and Bug Fixes](#10ten)
+
+ 
+
+## Changes Coming to Reports in December
+
+The BI Reports tab in PLEXOS Cloud will be retired starting December
+9th.
+
+- **December 9th:** Publish to Reports will be disabled. You will no
+  longer be able to generate new Reports, but will be able to view
+  previous Reports.
+- **December 16th:** You will neither be able to generate new Reports
+  nor view previous Reports. The feature will be disabled.
+
+  
+Solution Reports will take the place of the BI Reports tabs. You can
+learn more about creating and modifying <a
+href="/articles/KB_Article/Configurable-In-App-Reporting-in-PLEXOS-Cloud"
+data-lightning-target="_blank" target="_blank">Solution Reports in
+PLEXOS Cloud</a> .
+
+## Solution Report Enhancements
+
+### **Save Solution Data as a Report from the Data Grid **
+
+You can now save your ad hoc query from the Solutions Data Grid as a
+Solution Report. This feature allows you to capture the Solution Data as
+a Report, which can then be used later if you wish to analyze the same
+reported Properties for a different Solution. You can also generate a
+Report without having to go into a JSON file.   
+ 
+
+This can be done through the **Save as Report** function. Navigate to
+the Data Grid and query the desired data from your Solution, then click
+**Apply**. You can further adjust your query and once happy with the
+results, in the top right-hand corner of your window, you can select the
+button for Save as Report.   
+ 
+
+******<img src="../../assets/images/Blue_Book_Closed.gif"
+style="cursor: nesw-resize;" />  ****NOTE:** This functionality is
+currently available for only Daily, Weekly, Monthly, Quarterly, and
+Yearly reported data. 
+
+ 
+
+![](../../assets/images/RN_2022/November/Nov1.png)
+
+After clicking **Save as Report**, you can enter the **Report Name** and
+**Group Name. **After entering the values, click **Save**. After
+clicking **Save**, the following popup will appear. Click on **View
+Reports** or the **Reports** icon
+![](../../assets/images/RN_2022/November/Reports%20icon.png) to be
+directed to the Solution Reports workspace.   
+ 
+
+![](../../assets/images/RN_2022/November/View%20Report.png)  
+ 
+
+You should now be able to view your Report in the **My Reports** section
+as shown below:   
+ 
+
+![](../../assets/images/RN_2022/November/IRPV.png)
+
+ 
+
+To learn more, refer to the following article about <a
+href="/articles/KB_Article/Configurable-In-App-Reporting-in-PLEXOS-Cloud"
+class="rn_button" data-lightning-target="_blank"
+target="_blank">Solution Reports in PLEXOS Cloud</a>. 
+
+###  **Drilldown into Period Data in Solution Reports **
+
+Users can use the Drilldown functionality to gain further insight into
+Solution Report data. If you are analyzing Generation for Monthly or
+Daily data and want a better understanding of when the Generation is
+occurring on a more granular basis, Drilldown can fulfill this
+purpose.   
+ 
+
+After selecting a **Report** (from EE Reports or My Reports) from the
+**Reports**![](../../assets/images/RN_2022/November/Reports%20icon.png)
+tab, right-click on a cell and **Drilldown** will appear as an
+option.   
+ 
+
+![](../../assets/images/RN_2022/November/Drilldown.png)
+
+  
+If you click **Week**, you go can go down one level and view the weekly
+data for April 2022. If you click on **Year**, you can go up one level
+and view data for 2022.   
+ 
+
+![](../../assets/images/RN_2022/November/Drilldown%202.png)
+
+  
+After clicking Year, you see the data for 2022 summarized in the table.
+You also have additional options: **Back** and **Reset**. **Back** will
+take you to the previous data view, which would be Month in this case.
+**Reset** will take you to the initial data view for the Report, which
+would be also monthly in this case.  
+ 
+
+### **View Included Output Properties on a Solution Report with View Details**
+
+You can now gather more information about the properties enabled in your
+Solution Report (JSON file) and Model. The View Details table will list
+the properties enabled in your Solution Report. If a specified property
+from your Solution Report is not present in the properties reported in
+your Model, the property will appear as red text in the View Details
+table.    
+ 
+
+Right-click on a **Report** \> **View Details** as shown below:   
+ 
+
+![](../../assets/images/RN_2022/November/View%20Details.png)
+
+  
+The values in Red are Properties that have not been Reported in your
+model. To export these Report Details (the Child Class Name, Collection
+Name, and Property Name) as a .xlsx file, click **Save**.
+
+ 
+
+![](../../assets/images/RN_2022/November/Properties.png)  
+ 
+
+### **New Supported Period Types**
+
+Daily, Weekly, and Quarterly Data is now supported for Solution Reports.
+This can be specified in your JSON configuration file with the following
+values for the periodTypeId: 
+
+- Daily: 1 
+
+- Weekly: 2  
+
+- Quarterly: 7 
+
+  
+These new period types are now supported in addition to those that were
+already present: 
+
+- Monthly: 3 
+
+- Yearly: 4   
+   
+
+## Product Design Updates
+
+We are always trying to improve the user experience and engagement with
+PLEXOS Cloud. With this release, we enhanced the user interface in many
+areas with an updated look and feel and several usability improvements.
+Major affected areas are:   
+ 
+
+1.  Improved navigation flows 
+
+<!-- -->
+
+2.  An updated Solutions panel 
+
+<!-- -->
+
+3.  Refreshed styles on many components 
+
+<!-- -->
+
+4.  Enhanced Administration pages  
+
+  
+Improving the product design is an ongoing process, and this is one of
+many steps to ensure we provide excellent usability and a compelling
+experience for our customers.  
+ 
+
+## Excel Add-In Enhancements 
+
+The PLEXOS Cloud MS Excel Add-In has added a new Custom Column feature
+in the Schema tab. This enables the user to modify custom columns using
+the Excel Add-In.    
+ 
+
+![](../../assets/images/RN_2022/November/Excel%20Enhancements.png)  
+
+### **Modify Custom Column values **
+
+1.  In the PLEXOS Cloud Excel Add-In, load an existing Template and
+    Switch to the Schema tab.   
+     
+
+<!-- -->
+
+2.  Add a new row to the Schema tab for a desired class (Lines,
+    Generators, Nodes, and Regions) and fill in the details shown below
+    for modifying custom column values:   
+     
+
+******<img src="../../assets/images/Blue_Book_Closed.gif"
+style="cursor: nesw-resize;" />  ****Note:** Leave the Parent and
+Collection columns empty. 
+
+<table class="MsoTableGrid"
+style="margin-left: 48px;border-collapse: collapse;border: none;">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<tbody>
+<tr>
+<td
+style="border-bottom: 1px solid black; width: 122px; padding: 0cm 7px 0cm 7px; height: 35px; background-color: #2e74b5; border-top: 1px solid black; border-right: 1px solid black; border-left: 1px solid black"><strong><span
+style="color: white;">Column Name</span></strong></td>
+<td
+style="border-bottom: 1px solid black; width: 431px; padding: 0cm 7px 0cm 7px; height: 35px; background-color: #2e74b5; border-top: 1px solid black; border-right: 1px solid black; border-left: none"><strong><span
+style="color: white;">Description</span></strong></td>
+</tr>
+<tr>
+<td
+style="border-bottom: 1px solid black; width: 122px; padding: 0cm 7px 0cm 7px; border-top: none; border-right: 1px solid black; border-left: 1px solid black"
+data-valign="top"><span
+style="line-height: normal;">SheetName</span></td>
+<td
+style="border-bottom: 1px solid black; width: 431px; padding: 0cm 7px 0cm 7px; border-top: none; border-right: 1px solid black; border-left: none"
+data-valign="top">Provide a Sheet Name as applicable in a Template.
+(Line, Generators, Nodes, Regions)</td>
+</tr>
+<tr>
+<td
+style="border-bottom: 1px solid black; width: 122px; padding: 0cm 7px 0cm 7px; border-top: none; border-right: 1px solid black; border-left: 1px solid black"
+data-valign="top">TableName</td>
+<td
+style="border-bottom: 1px solid black; width: 431px; padding: 0cm 7px 0cm 7px; border-top: none; border-right: 1px solid black; border-left: none"
+data-valign="top">Provide the Table Name as applicable in a
+Template.<br />
+ </td>
+</tr>
+<tr>
+<td
+style="border-bottom: 1px solid black; width: 122px; padding: 0cm 7px 0cm 7px; border-top: none; border-right: 1px solid black; border-left: 1px solid black"
+data-valign="top">ColumnName</td>
+<td
+style="border-bottom: 1px solid black; width: 431px; padding: 0cm 7px 0cm 7px; border-top: none; border-right: 1px solid black; border-left: none"
+data-valign="top">A Column Name appears as a Header Name of the Custom
+Column when you Load the Data.</td>
+</tr>
+<tr>
+<td
+style="border-bottom: 1px solid black; width: 122px; padding: 0cm 7px 0cm 7px; border-top: none; border-right: 1px solid black; border-left: 1px solid black"
+data-valign="top">PlexosEquivalent</td>
+<td
+style="border-bottom: 1px solid black; width: 431px; padding: 0cm 7px 0cm 7px; border-top: none; border-right: 1px solid black; border-left: none"
+data-valign="top">Enter the name of the Custom Column as provided in a
+Study (In PLEXOS Desktop).</td>
+</tr>
+<tr>
+<td
+style="border-bottom: 1px solid black; width: 122px; padding: 0cm 7px 0cm 7px; border-top: none; border-right: 1px solid black; border-left: 1px solid black"
+data-valign="top">Type</td>
+<td
+style="border-bottom: 1px solid black; width: 431px; padding: 0cm 7px 0cm 7px; border-top: none; border-right: 1px solid black; border-left: none"
+data-valign="top">Enter “CustomColumn” to let the Excel Add-In know that
+this is a custom column.</td>
+</tr>
+<tr>
+<td
+style="border-bottom: 1px solid black; width: 122px; padding: 0cm 7px 0cm 7px; border-top: none; border-right: 1px solid black; border-left: 1px solid black"
+data-valign="top">KeyType</td>
+<td
+style="border-bottom: 1px solid black; width: 431px; padding: 0cm 7px 0cm 7px; border-top: none; border-right: 1px solid black; border-left: none"
+data-valign="top">Enter “CustomColumn” to let the Excel Add-In know that
+this is a custom column.</td>
+</tr>
+</tbody>
+</table>
+
+ 
+
+![](../../assets/images/RN_2022/November/Schema.png)
+
+3.  Save the template for future use (**File** \> **Save**).    
+     
+
+<!-- -->
+
+4.  Next, select the desired Study from the Study dropdown in the
+    right-hand pane of the screen.   
+     
+
+![](../../assets/images/RN_2022/November/Study%20Dropdown.png)  
+ 
+
+5.  Click on the **Load Data** button to load the data for the selected
+    Study.   
+     
+
+![](../../assets/images/RN_2022/November/Load%20Data.png)  
+ 
+
+6.  Switch to the Object Class tab (Lines, Generators, Nodes, and
+    Regions) for which you had added a Custom Column.   
+     
+
+![](../../assets/images/RN_2022/November/Generators.png)
+
+7.  You can see the Custom Column available with the data configured in
+    the Study. You can now edit the data for that Custom Column. Make
+    the necessary changes to the data. 
+
+ 
+
+******<img src="../../assets/images/Blue_Book_Closed.gif"
+style="cursor: nesw-resize;" />  ****NOTE:** Currently, only updating
+the value is supported. You cannot Add or Remove any value but can only
+update an existing value. 
+
+ 
+
+8.  After making the changes, click on the Save Data button to save the
+    changes to PLEXOS Cloud and create a new version in the Version
+    History.   
+     <img src="../../assets/images/RN_2022/November/Save%20Data.png"
+    style="margin-top: 7px;" width="750" height="213" />  
+     
+
+## Study Management Enhancements  
+
+The Study Management tab under Administration focuses on managing
+storage across all Studies. This tab is configured to display the list
+of all Studies including archived and unarchived. It allows you to
+Archive, Restore, and Delete single or multiple studies (up to 5 at a
+time).  
+  
+Users can now view the Study Size (GB) on the Study Management page. You
+can leverage this information as an Administrator to decide whether to
+delete the Study or not.   
+ 
+
+To view, navigate to the **Studies** tab on the Administration Study
+Management page. 
+
+ 
+
+![](../../assets/images/RN_2022/November/Size%20GB.png)
+
+  
+See [Managing Studies in PLEXOS
+Cloud](../../Data/Managing_Study_Version_in_PLEXOS_Cloud.htm) for more
+information.   
+ 
+
+## Simulation Management Enhancements 
+
+You can now view a single KPI for all Distributed Runs (Monte Carlo
+(Auto-sample), Chronological Split Execution, and Monte Carlo) on the
+Simulation Management page. 
+
+ 
+
+![](../../assets/images/RN_2022/November/Simulation%20Management.png)
+
+  
+ 
+
+## Universal Class Updates 
+
+The Output Data Grid can now report the Units for Universal Class
+objects. Previously, the Unit field was filled with ~, but now users
+will be able to see the units. 
+
+ 
+
+![](../../assets/images/RN_2022/November/Universal%20Class%20Updates.png)
+
+ 
+
+******<img src="../../assets/images/Blue_Book_Closed.gif"
+style="cursor: nesw-resize;" />  ****NOTE:** The correct units will only
+appear for new simulations. For older run solutions, the ~ will continue
+to appear. 
+
+## Study Dropdown Enhancement 
+
+The Study Dropdown in PLEXOS Cloud has been improved to split your
+studies into further categories.
+
+The **Recent Study** section shows the Study you have accessed most
+recently. Studies that are starred will be stored under **Favorites**.
+**Others** will include Studies which you can access but have not marked
+as Favorites. Studies for which you do not have access will be
+categorized under **No Access**. 
+
+ 
+
+<img src="../../assets/images/RN_2022/November/Study%20Dropdown2.png"
+width="391" height="420" />  
+ 
+
+## API Updates
+
+There have been no updates to our APIs in the November 2022 Release.  
+ 
+
+## Additional Improvements and Bug Fixes
+
+There have been updates to improve user experience with Congestion
+Analysis. Lines on the map will be highlighted when selected to draw
+focus.   
+ 
+
+In the Tenant Preferences page, fixed a Logo positioning issue by
+adjusting the height and the position in the given frame as per user
+requirement. Learn more about Tenant Preferences page.
+
+ 
+
+Fixed an error “Invalid Locale” and updated the Locale Settings dropdown
+(In the Advanced Configuration tab) with the appropriate selection from
+the dropdown. i.e., the default will be English {en (US)}, but if a user
+selects Afrikaans, then the object will be updated to Afrikaans.
+
+ 
+
+In the Administration \>Single Sign On Settings page, updated the Add
+New Setting button to display the Create Setting popup upon clicking on
+it. The admin can now enter the SSO details for a new user in the popup.
+
+ 
+
+For a successful Solution completed using Monte Carlo Auto Sample as a
+Distribution method, fixed a Stitching issue to allow users to Stitch
+two or more successful Solutions together.
+
+ 

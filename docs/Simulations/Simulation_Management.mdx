@@ -1,0 +1,493 @@
+# Simulation Management
+
+**Table of Contents**
+
+- [Overview](#O)
+- [Navigating the Simulations Page](#NSP)
+  - [Simulation Metrics](#A)
+  - [Simulation History Table\>](#B)
+  - [Simulation Analytics Button](#C)
+  - [Toggle for Grouping the Distributed Runs](#D)
+  - [Export Functionality](#E)
+- [Simulation Dashboard](#SD)
+
+------------------------------------------------------------------------
+
+## Overview
+
+The **Simulations** page allows users to monitor in-progress and
+completed Simulations. All users have access to the User Simulation
+Management page which allows them to manage all their simulations in one
+location. The User Simulation Management page shows all key details for
+the runs during the selected time period as well as key metrics at the
+top and a trend chart to show simulations over time.
+
+ 
+
+<img
+src="../assets/images/Simulation%20Management%20page-%20Admin/June%202025/Overview.png"
+width="1035" height="502" />  
+  
+To access the Simulations page;
+
+ 
+
+1.  **Sign In** to **PLEXOS Cloud** using your credentials.
+2.  Navigate to the **Simulations **page from the left-side panel.  
+    ![](../assets/images/New%20Simulation%20Management/Access%20Simulations.png)
+
+ 
+
+**NOTE:** With the User Simulation Management page, users can see the
+details of the Simulations which are triggered only by them.
+
+------------------------------------------------------------------------
+
+## Navigating the Simulations Page
+
+The Simulations page consists of the following key elements:
+
+ 
+
+\[A\] Simulation Metrics
+
+\[B\] Simulation History Table
+
+\[C\] Navigation for Simulation Analytics
+
+\[D\] Toggle for Grouping the Distributed Runs
+
+\[E\] Export Functionality
+
+## <img
+src="../assets/images/Simulation%20Management%20page-%20Admin/June%202025/Navigating%20the%20Simulations%20Page.png"
+width="1034" height="502" />
+
+### \[A\] Simulation Metrics
+
+<span style="">At the top of the User Simulation Management page, you
+will see some metrics that provide a high-level summary of the overall
+simulations run by </span>the user. See the metrics details as shown
+below:
+
+ 
+
+<img
+src="../assets/images/Simulation%20Management%20page-%20Admin/June%202025/Simlation%20Metrics.png"
+width="1035" height="502" />
+
+  
+**NOTE:** You can use the navigation arrows to view hidden metrics cards
+in the list and can easily navigate to the required metric.
+
+<div>
+
+<div>
+
+ 
+
+</div>
+
+</div>
+
+1.  <span style="">**Executions**: Shows the number of runs triggered by
+    the user. For a Distributed Run, the execution count would be
+    considered as 1.</span>
+2.  <span style="">**Average  Run Time**: Shows the average time taken
+    per Simulation.</span>
+3.  <span style="">**Current Core Usage**: Shows the total number of
+    Cores currently in use to execute the ongoing simulations.</span>
+4.  **Recommendations:** Shows the number of recommendations provided
+    and accepted for the selected timeframe.  
+    **NOTE**: Currently, recommendations are only provided to Successful
+    Single Runs.
+5.  **Cores Used/Saved**: The first number shows the number of cores
+    that were saved because of users accepting recommendations. The
+    second number is the total cores used to Run all Simulations.
+
+------------------------------------------------------------------------
+
+### **\[B\] Simulation History Table**
+
+See the list of columns below to learn more about the actions you can
+perform within the User Simulation Management page:
+
+<div style="margin-left: 40px;">
+
+<span style=""></span>
+
+ 
+
+<span style="">**1.  Status: **</span>The Status column shows the status
+of the Simulation(s) triggered by you. See the Simulation Status
+Description above to learn more about each status and its description.
+
+ 
+
+<span style="">**2.  Study:** Shows the Study Name triggered by you.
+Click on the Study Name and it will re-direct you to the Solutions page
+for the selected Study \> Model.</span>  
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<span style="">**3.  Model:** Shows the Model Name executed for each
+Study.</span>  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+**4.  Started:** Shows the date and time when the Simulation was
+triggered.  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+**5.  Elapsed Time (mins):** Shows the total time, in minutes, from when
+the Simulation was triggered by the user to when it completed.  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+**For example,**  
+  
+For a completed Simulation, the Elapsed Time equals the completed time
+minus the Simulation triggered time.  
+  
+For running Simulations, the Elapsed Time equals the current time minus
+the Simulation triggered time.   
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+**6.  Completed:** Shows the date and time when the Simulation was
+completed.  
+  
+**7.  Engine Time:** Shows the actual time it took to run the Simulation
+on the Engine. While the Elapsed Time includes the time waiting in the
+queue, spinning up the machine, and deploying the engine, Engine is only
+the actual run time of the simulation.  
+  
+**8.  Engine Version:** Shows the type of Engine Version and revision
+(ex: 9.1 R01) selected for the Simulation.  
+  
+**9.  CPU (core):** Shows the number of cores used for triggering the
+Simulation.  
+  
+**10.  Memory (GB): <span target="_blank"></span>** Shows the Memory
+size of the Virtual Machine (VM) in GB (Gigabytes) for the Simulation
+triggered.  
+  
+**12.  Simulation Type:** Shows the Simulation Type (Single or
+Distributed) selected by a user for triggering the Simulation.  
+  
+**12.  Study Id:** Shows a unique Study ID for reference.  
+  
+**13.  Execution Id:** Shows a unique ID for the Virtual Machine
+selected while configuring a Run.  
+  
+**14.  Simulation Id:** Shows the unique Simulation ID for each Run.  
+  
+**15.  Tags:** Tags are metadata generated for each Simulation. You can
+attach these pre-defined Tags while en-queuing Simulations from the
+API.  
+  
+**16.  Rec. Provided: **Shows the total count of the recommendations
+provided.  
+  
+**17.  Rec. Accepted: **Shows the total count of the recommendations
+accepted.  
+  
+**18.  Cores Saved:** Shows the Cores saved, if any, from the selected
+recommendation.  
+  
+**19.  Actions:** Allows you to perform the actions below for the
+triggered Simulations.  
+ 
+
+</div>
+
+<div style="margin-left: 80px;">
+
+**a.  Artifacts:** Opens a pane<span class="msoIns"
+style="text-decoration: underline;"><span style="color: teal;"><u>l</u></span></span>
+on the right-side of the screen and allows you to view the logs,
+download the logs, or download the solution (PLEXOS Compatible).  
+  
+<img src="../assets/images/Artifacts%202.jpg"
+style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); margin-top: 10px;"
+width="466" height="237" />
+
+</div>
+
+<div>
+
+<div>
+
+<div id="_com_7" class="msocomtxt" style="margin-left: 40px;">
+
+  
+ 
+
+</div>
+
+</div>
+
+</div>
+
+<div style="margin-left: 0.8in">
+
+**b.  Simulation Messages:** Shows the details of the Cloud and Engine
+logs captured while the Simulation was running. These logs can be used
+to analyze the Run.  
+<img src="../assets/images/Messages.jpg"
+style="margin-top: 17px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);"
+width="460" height="270" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+<div style="margin-left: 80px;">
+
+**c.  Stop simulation:** Click on this icon to Stop or Cancel the
+ongoing Simulation.
+
+</div>
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+<div style="margin-left: 80px;">
+
+**<span style=""><span style="">d.
+Diagnostic:</span></span>**<span style=""><span style=""> Click on the
+Diagnostic icon to view Simulation Information that includes below
+information:</span></span><a
+href="https://energyexemplarcommunity.force.com/customers/s/article/Troubleshooting-PLEXOS-Cloud-and-Cloud-Bridge-Issues"
+target="_blank"><span style="font-size: 11.0pt;"><span style=""><span
+style=""> <span style="color: #2980b9;">(How to Enable Diagnostic
+Information?)</span></span></span></span></a>
+
+</div>
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+<div style="margin-left: 0.8in">
+
+<img src="../assets/images/Diagnostic_Solution%20Information.png"
+width="365" height="306" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+<div style="margin-left: 80px;">
+
+**e.  View Logs:** Shows step by step active logs for your Simulation.
+You can Copy or Download the logs for your reference as shown below:  
+  
+<img src="../assets/images/Solution%20Log.png"
+style="margin-top: 7px; margin-bottom: 6px;" width="384" height="274" />
+
+</div>
+
+#### **\[B.1\] Simulation Status Descriptions**
+
+The Status column shows the status of the Simulation(s) triggered by
+you. See the table below to learn more about each status and its
+description:
+
+|  |  |
+|----|----|
+| <span style="font-size: 11pt;"><span style=""><span style="font-family: Calibri,sans-serif;"><span target="_blank">**<span style="color: white;">Status</span>**</span></span></span></span> | <span style="font-size: 11pt;"><span style=""><span style="font-family: Calibri,sans-serif;">**<span style="color: white;">Description</span>**</span></span></span> |
+| <img src="../assets/images/Queued.jpg"
+style="width: 34px; height: 28px;" /> | Assigned to Pool |
+| <img src="../assets/images/Queued.jpg"
+style="width: 34px; height: 28px;" /> | Assigned to Agent |
+| <img src="../assets/images/Cancelled.jpg"
+style="width: 31px; height: 29px;" /> | Cancelled |
+| <img src="../assets/images/Completed%20with%20Error.jpg"
+style="width: 31px; height: 29px;" /> | Completed with Error |
+| <img src="../assets/images/Successful.jpg"
+style="width: 30px; height: 25px;" /> | Successful |
+| <img src="../assets/images/Failed.jpg"
+style="width: 29px; height: 30px;" /> | <span style=""><span style="font-family: Calibri,sans-serif;">Failed</span></span> |
+| <span style="font-size: 11pt;"><span style=""><img src="../assets/images/New.jpg"
+style="width: 31px; height: 31px;" /></span></span> | <span style="font-size: 11pt;"><span style="">New</span></span> |
+| <span style=""><img src="../assets/images/In%20Progress.jpg"
+style="width: 31px; height: 30px;" /></span> | <span style="font-size: 11pt;"><span style=""><span style="font-family: Calibri,sans-serif;">Pre-Processing</span></span></span> |
+| <span style=""><img src="../assets/images/In%20Progress.jpg"
+style="width: 31px; height: 30px;" /></span> | <span style="">Post-Processing</span> |
+| <img src="../assets/images/Queued.jpg"
+style="width: 31px; height: 26px;" /> | Queued |
+| <span style=""><img src="../assets/images/In%20Progress.jpg"
+style="width: 31px; height: 30px;" /></span> | In Progress |
+
+ 
+
+- <img src="../assets/images/Queued.jpg"
+  style="width: 31px; height: 26px;" width="481" height="416" /> **Assigned
+  to Pool:** Among many pools available (scale sets/worker pools), a
+  particular pool is assigned to this Simulation.
+- <img src="../assets/images/Queued.jpg"
+  style="width: 31px; height: 26px;" width="17" height="14" /> **Assigned
+  to Agent:** A VM within that pool has been assigned, and the
+  simulation will be picked by the Simulation agent shortly.
+- <img
+  src="http://portal.energyexemplar.com/help/walkme/SFKB/Solution%20status%20descriptions/cancelled_status.png"
+  style="cursor: nesw-resize;" /> **Canceled:** The Simulation that is
+  Canceled by you or the system.
+- ![](http://portal.energyexemplar.com/help/walkme/SFKB/Solution%20status%20descriptions/completed_with_error_status.png)
+  **Completed with Error**: The Simulation that completed with some
+  error or is completed successfully, but post-processing is failed. 
+- ![](http://portal.energyexemplar.com/help/walkme/SFKB/Solution%20status%20descriptions/successful_status.png)
+  **Successful:** The Simulation Run is successful, and post-processing
+  is also successful.
+- <img
+  src="http://portal.energyexemplar.com/help/walkme/SFKB/Solution%20status%20descriptions/failed_status.png"
+  style="cursor: nesw-resize;" /> **Failed:** The Simulation is failed
+  with an error from PLEXOS Engine, and it will not generate a Solution
+  file.
+- <img
+  src="http://portal.energyexemplar.com/help/walkme/SFKB/Solution%20status%20descriptions/new_status.png"
+  width="22" height="22" /> **New:** The new Simulation that you
+  triggered.
+- <img
+  src="http://portal.energyexemplar.com/help/walkme/SFKB/Solution%20status%20descriptions/in_progress_status.png"
+  style="cursor: nwse-resize;" />** Pre-Processing: **In this stage, the
+  simulation is picked up by the VM, and the system downloads the input
+  data required for the simulations. It will also perform licensing
+  checks during pre-processing.
+- <img
+  src="http://portal.energyexemplar.com/help/walkme/SFKB/Solution%20status%20descriptions/in_progress_status.png"
+  style="cursor: nwse-resize;" /> **Post-Processing:** In this stage,
+  the system performs ETL (Extract, Transform, Load) on the Solution
+  file and converts it from a zip file to Parquet files.
+- <img src="../assets/images/Queued.jpg"
+  style="width: 31px; height: 26px; cursor: nwse-resize;" width="17"
+  height="14" /> **Queued**: The Simulation that is queued in the
+  system.
+- ![](http://portal.energyexemplar.com/help/walkme/SFKB/Solution%20status%20descriptions/in_progress_status.png)
+  **In Progress** – The Simulation is running and in Progress state. 
+
+------------------------------------------------------------------------
+
+### **\[C\] Simulation Analytics Button**
+
+The **Simulation Analytics** button navigates you to the Simulation
+Analytics page. The Simulation Analytics page serves as a centralized
+hub where you can monitor and track all Simulations running across your
+Tenant. It consolidates all essential data into a single interface,
+enabling you to easily monitor and track Simulation performance,
+resource usage, and outcomes. It eliminates the need to navigate through
+multiple pages to gather critical Simulation metrics. 
+
+ 
+
+The Simulation Analytics page is accessible to all users within their
+Tenants. This page provides insights into key performance indicators
+such as core usage, credit consumption, memory efficiency, Simulation
+statuses, error details, and more. This empowers you to make data-driven
+decisions and optimize Simulation performance. 
+
+ 
+
+## <img
+src="../assets/images/Simulation%20Management%20page-%20Admin/June%202025/Click%20Simulation%20Analytics.png"
+width="1029" height="500" />
+
+------------------------------------------------------------------------
+
+### **\[D\] Toggle for Grouping the Distributed Runs**
+
+The **Group by Distributed Runs** option is available in
+the** Simulation History** table on the **Simulation** page. 
+
+  
+This feature improves readability and organization for Distributed Run
+types by allowing you to group related simulation entries in a more
+meaningful and user-friendly format. 
+
+  
+This grouping feature only applies to **Distributed Run Types,** such as
+Split and Monte Carlo runs. 
+
+#### <img
+src="../assets/images/RN_2025/June%202025/Team%20Thunderbird/Simulation%20Groupping.gif"
+width="1024" height="488" />   ➤ How Grouping Works?
+
+When the **Group by Distributed Runs** toggle is turned on:   
+ 
+
+1.  **Primary Grouping by Execution ID:** Simulations are grouped by
+    their execution ID, helping you easily identify and analyze all runs
+    related to the same execution. 
+      
+2.  ** Secondary Grouping by Simulation Type:** Within each execution
+    ID, runs are further categorized into Split or Monte Carlo, offering
+    a cleaner, structured view. 
+      
+3.  **Pinned Columns for Context:** The Models and Status columns are
+    pinned to the left, making them always visible during horizontal
+    scrolling, ensuring clarity on what was run and its current state. 
+
+   
+This functionality streamlines the experience of reviewing distributed
+simulations by improving navigation, readability, and contextual
+awareness. 
+
+------------------------------------------------------------------------
+
+### **\[E\] Export Functionality**
+
+The **Export** functionality allows you to download the Simulation
+History table data in a **CSV** or **Excel** format.
+
+## <img
+src="../assets/images/Simulation%20Management%20page-%20Admin/June%202025/Export.gif"
+width="1023" height="495" />
+
+------------------------------------------------------------------------
+
+## **Simulation Dashboard**
+
+Refer to the detailed [Simulation
+Dashboard](Simulation_Monitoring_Dashboard.htm) help article for more
+information on Simulation Dashboard and its metrics.
+
+ 
+
+<div style="margin-left: 80px;">
+
+ 
+
+ 
+
+</div>

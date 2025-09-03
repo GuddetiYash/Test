@@ -1,0 +1,254 @@
+# Congestion Analysis in PLEXOS Cloud
+
+#### Table of Contents
+
+- [What is Congestion and Contingent
+  Congestion](#What_is_Congestion_and_Congestion_Analysis?)
+- [What is Congestion Analysis](#What_is%20Congestion_Analysis?)
+- [Uses for Congestion Analysis](#Uses_for_Congestion_Analysis)
+- [Analyzing Congestion in PLEXOS
+  Cloud](#Analyzing_Congestion_in_PLEXOS_Cloud)
+- [Analyzing Contingent Congestion in PLEXOS
+  Cloud](#Analyzing%20Contingent%20Congestion%20in%20PLEXOS%20Cloud)
+- [Understanding Different
+  Reports](#Understanding_the_Different_Reports)
+- [Notes on Model Solutions](#Notes_on_Model_Solutions)
+
+ 
+
+## What is Congestion and Contingent Congestion? 
+
+### **\[A\] Congestion** 
+
+Congestion in a power transmission network occurs when the demand for
+electricity flow through certain transmission lines or network elements
+exceeds their designed capacity, reaching or surpassing safe operational
+limits. This situation prevents additional power flows, which could
+otherwise lead to overloads. Overloads can result in the overheating of
+wires and transformers or cause operations to enter unstable states.
+
+### **\[B\] Contingent Congestion**
+
+Contingent Congestion is a potential increase in congestion that occurs
+when a specific contingency, such as a line outage or equipment failure,
+impacts the power supply. You can view and analyze the Contingent
+Congestion to better understand the implications of various potential
+contingencies and make more informed decisions to optimize the power
+performance and reliability.
+
+## 
+
+------------------------------------------------------------------------
+
+## **What is Congestion Analysis **
+
+Congestion Analysis is the identification of congestion and the factors
+that drive it.  
+  
+Power flows through elements on the network dependent on injections –
+generation adds power to the network (positive injection) whereas load
+takes power from the network (negative injection).  
+  
+Contingencies model the potential losses of transmission elements on the
+network.  Facilities have a non-zero probability of failure, and the
+reliable delivery of power must take this into account.  When elements
+fail, power will be redirected per the physics of the transmission
+system across the remaining elements.  These remaining elements must
+remain below acceptable loading levels should a contingency occur.  
+  
+The map visualizations and output tabulations help the user to identify
+when and where congestion occurs on the system, while the congestion
+analysis tools allow the user to identify how both injections and
+contingencies impact power flow.
+
+------------------------------------------------------------------------
+
+## Uses for Congestion Analysis 
+
+All generation owners and load entities are exposed to deliverability
+risk. Congestion drives price differentials prices between locations
+(i.e., without congestion, prices would be homogenous), and leads to
+suboptimal economic dispatch.  
+   
+In regulated markets, congestion leads to higher production costs. 
+These increased production costs are usually passed on to the rate
+payer, but the utility has an obligation to reasonably mitigate these
+costs. In deregulated markets, entities such as asset owners, demand
+aggregators, and traders need to understand LMP differentials.  Asset
+owners and demand aggregators will seek to minimize these differentials,
+whereas traders will want to take an informed position based on these.
+
+------------------------------------------------------------------------
+
+## Analyzing Congestion in PLEXOS Cloud 
+
+Refer to the steps mentioned below to analyze the Congestion for your
+Model:
+
+ 
+
+1.  Navigate to the Models page.
+      
+2.  Under the **Models** page, go to the desired Model, and select
+    **Run**.  
+    <img
+    src="../assets/images/Congestion%20Analysis%20in%20PLEXOS%20Cloud/New%20SS%20-%20Aug%202024/Click%20Run.png"
+    width="821" height="415" />
+      
+3.   In the Run Congiguration Panel, go to **Custom Run
+    Configuration.**  
+    <img
+    src="../assets/images/Congestion%20Analysis%20in%20PLEXOS%20Cloud/New%20SS%20-%20Aug%202024/Custom%20Run%20Configuration.png"
+    width="820" height="406" />
+      
+4.  Select **Produce Congestion Analysis Data**, and then click **Run
+    Model**.  
+    <img
+    src="../assets/images/Congestion%20Analysis%20in%20PLEXOS%20Cloud/New%20SS%20-%20Aug%202024/Produce%20Congestion%20Analysis%20Data.png"
+    width="822" height="400" />
+      
+5.  After the model finishes running successfully, navigate to the
+    **Solutions** page. There are several ways to view the Congestion
+    analysis for your Model from here. You can identify the Model which
+    has the Congestion based on the Congestion icon as shown below in
+    the screenshot.  
+    ![](../assets/images/Congestion%20Analysis%20in%20PLEXOS%20Cloud/New%20SS%20-%20Aug%202024/Congestion%20Icon.png)
+      
+6.  For geocoded studies, navigate to the **Map** tab located in the top
+    right-hand corner of your screen. In the **Property** panel on the
+    left side, under the **Transmission** and **Line** dropdowns, select
+    the **Congestion** property, and then click **Apply.  **
+      
+    Refer to the GIF for example:  
+    <img
+    src="../assets/images/Congestion%20Analysis%20in%20PLEXOS%20Cloud/New%20SS%20-%20Aug%202024/Select%20Congestion%20Preoperty.gif"
+    width="849" height="420" />
+      
+7.  Once you click Apply, you can view and select the **Period Type,
+    Sample, Phase,** and **Time Period** on the Map tab. Click on
+    **Output Trend** to view the Congestion for lines. Output Trend
+    displays the **Congestion (\$/MW)** across the selected interval.  
+    <img
+    src="../assets/images/Congestion%20Analysis%20in%20PLEXOS%20Cloud/New%20SS%20-%20Aug%202024/Output%20Trend.png"
+    width="860" height="424" />
+      
+8.  If you click on a time period where there is Congestion in the
+    system on the Output Trend chart, PLEXOS Cloud will show you which
+    lines in the system are congested.  
+      
+    In this example, if you select the point on 12 May 2023, you can see
+    that **Line North_West_115** has **\$7.34/MW** and **Line
+    East_North_115** has **\$5.31/MW** of Congestion. To drill down
+    further, click on the line (shown below in red).  
+    <img
+    src="../assets/images/RN_2024/Jan%202024%20Release%20SS/CongestionNewUI1.png"
+    width="862" height="500" />  
+      
+    \[a\] After clicking on the line, you can view the data for
+    **Induced Flow.** The Congestion Insights panel also highlights the
+    Congestion name as a tag along with the Node name. You can also
+    navigate to these options by clicking on any line on the screen.  
+    <img
+    src="../assets/images/RN_2024/Jan%202024%20Release%20SS/CongestionDataNewUI.png"
+    width="858" height="408" />  
+      
+    \[b\] By clicking on a **Node From** label, you can view the **Node
+    Flow, Node Generation,** and **Node Congestion Charge
+    Decomposition.**  
+    <img
+    src="../assets/images/RN_2024/Jan%202024%20Release%20SS/NodeFrom.png"
+    style="cursor: nwse-resize;" width="629" height="459" />
+
+------------------------------------------------------------------------
+
+## Analyzing Contingent Congestion in PLEXOS Cloud 
+
+****<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" />NOTE:**** Ensure
+the Model is enabled for **Contingent Congestion** to view the
+Contingency for Lines.  Contingent Congestion is available for PLEXOS
+Version 10.000 Rev 6 and above. 
+
+ 
+
+Analyzing Contingent Congestion is similar to analyzing Congestion in
+PLEXOS Cloud. Follow the step 1 to step 7 mentioned in the **Analyzing
+Congestion in PLEXOS Cloud** section, and then refer to the below
+mentioned steps for Contingent Congestion.
+
+ 
+
+1.  On the Map tab under the Solution page, click on the Output Trend to
+    view the Congestion for lines. Output Trend displays the
+    **Congestion (\$/MW)** across the selected interval.  
+    <img
+    src="../assets/images/Congestion%20Analysis%20in%20PLEXOS%20Cloud/New%20SS%20-%20Aug%202024/Output%20Trend.png"
+    width="860" height="424" />
+      
+2.  If you click on a time period where there is Congestion in the
+    system on the Output Trend chart, PLEXOS Cloud will show you which
+    lines in the system are congested. 
+      
+3.  Once you click on the time period, you can view the Congestion Card
+    on the right-side of the screen that shows the Congested Lines
+    labeled as **N-0 Line** and Contingency labeled as **N-x Line.**  
+    Refer to the GIF below to view the Contingent Congestion for
+    lines:  
+    <img
+    src="../assets/images/RN_2024/Aug%202024%20Release%20SS/Team%20Canary/Contigent%20Congestion%20-%20Visual.gif"
+    width="845" height="424" />
+      
+4.  Upon clicking the card, you can view:  
+    \[a\] **Input, **Output, Connections,** and **Induced Flow**
+    Reports.**  
+    \[b\] **Node From** and **Node To** Reports include the Node Report,
+    Node Flow, and Node Generation details.   
+    <img
+    src="../assets/images/RN_2024/Aug%202024%20Release%20SS/Team%20Canary/Contigent%20Congestion.png"
+    width="847" height="420" />
+
+------------------------------------------------------------------------
+
+## Understanding the Different Reports 
+
+### **\[A\] Induced Flow Decomposition **
+
+Induced Flow Decomposition details how the different injections
+(generation or load) at identified buses contribute to the flow on the
+transmission element being inspected. The characteristics of each
+injection (capacity, load, and PTDF) are displayed for the specified
+interval.  
+ 
+
+### **\[B\] Congestion Charge Decomposition **
+
+This report allows users to understand the financial impact marginal
+cost of congestion at each node of interest.  
+
+  
+The LMP of a given node is the sum of the marginal cost of energy,
+marginal cost of losses, and the marginal cost of congestion.  The
+congestion charge decomposition report identifies the congestion charge
+at the given node for each congested element in the system, allowing the
+user to identify which congested elements are most impactful.  
+ 
+
+### **\[C\] Node Flow Report **
+
+The node flow report allows the user to see all flows in and out of a
+given node.  It reports all injections (generation and demand) as well
+as detailing flows through lines or transformers, allowing the user to
+quickly see how power is distributed at that node. 
+
+------------------------------------------------------------------------
+
+## Notes on Model Solutions
+
+- Models that are run with Congestion Analysis enabled generate
+  .ClOutput files. Since Congestion Analysis is only available in PLEXOS
+  Cloud, enabling this feature will increase the size of the .zip
+  solution file compared to the same model run in PLEXOS Desktop.
+- Congestion Analysis is only available for versions of PLEXOS 9.1 and
+  later.
+- Contingent Congestion Analysis is only available for 

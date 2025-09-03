@@ -1,0 +1,408 @@
+# March 2022 Release Notes
+
+## In this article:
+
+- [Analyze Output Data that is Outside a Normal Range using Event
+  Detection](#1one)
+- [Import and Export Shape Files](#2two)  
+- [Cloud Bridge Enhancements](#3three)
+- [Additional Bug Fixes and Improvements](#4four)
+
+ 
+
+The following video is a quick overview of the features in the March
+release:
+
+   
+
+ 
+
+ 
+
+For more detailed descriptions of the improvements available in the
+March release, scroll through the topics below.
+
+ 
+
+## Analyze Output Data that is Outside a Normal Range using Event Detection  
+
+Periods of a typical output data are called Events. Ideally, after a
+successful simulation, the user wants to quickly validate the output.
+This process can be quite labor-intensive and error-prone.
+
+Event Detection can speed up this process by identifying and
+prioritizing time periods that may be of interest for further
+confirmation. We want to make it easier and faster to identify periods
+of time where output data falls outside of normal range.  
+Using Artificial Intelligence Machine Learning (AIML) techniques, we now
+offer Event Detection. From the Solution Summary on any successful
+Solution, you can view a heat map of Events and drill into them. This
+enables you to quickly identify interesting events that may need further
+study like Price Spikes, Price Drops, Unserved and Dump Energy.  
+
+ 
+
+### **Event Detection View**
+
+To go to Event detection view, from Solutions tab, click on **Event
+detection icon** in the top far right as displayed in the screenshot. It
+will show you the list of events detected along with all the possible
+streams together like variations in Price, Dump Energy and Unserved
+Energy.
+
+ 
+
+![](../../assets/images/RN_2022/March/March%201.jpg)  
+ 
+
+###  **Solution Summary View**
+
+To see the solution summary, from the Solutions tab, click on **Solution
+Summary icon** in the top right as shown in the screenshot below
+(highlighted icon).
+
+  
+It will show you the color-coded tabular view of the number of events
+detected, where the color 'reddish-pink' denotes the highest number of
+events, color 'yellow' denotes a smaller number of events, and grey (no
+color) denotes there are no events detected at that period of time.  
+ 
+
+![](../../assets/images/RN_2022/March/March%202.jpg)  
+ 
+
+  
+**Navigated from Solution Summary View**  
+ 
+
+To see the events of selected property and month, you can click on any
+color-coded cell from the Solution Summary view. As you can see in the
+below example it is showing data only from the selected month of August.
+
+ 
+
+![](../../assets/images/RN_2022/March/March%203.jpg)
+
+ 
+
+## Import and Export Shape Files   
+
+We now support the modification of the geospatial data through shape
+files. Shape files allow you to edit the geospatial data to have
+accurate representations of zones, regions and pools, etc.
+
+ 
+
+You can download a copy of the shape file and update the coordinates and
+upload the file back to PLEXOS Cloud. The update on shape files can be
+done by using any shape file editor (like GIS editor, Map shaper, etc).
+
+ 
+
+The user can also upload a 3rd party shape file (Open-source shape
+files) and it’ll be rendered on the map.
+
+ 
+
+**To upload a shape file:**
+
+- Go to **Setup**
+- Click on the **Upload** button on the far right.
+- Drag or browse to locate your file (Must be in zip format) and click
+  **Upload**
+
+ 
+
+![](../../assets/images/RN_2022/March/March%204.jpg)  
+ 
+
+**To download a shape file:**
+
+Click on **Download**, you’ll get two options to download, Shapefile
+(Geocoded - contains shapefile which has geocoded data only) or
+Shapefile (All - contains shapefile which has non geocoded as well as
+geocoded data.)  
+ 
+
+![](../../assets/images/RN_2022/March/March%205.jpg)  
+ 
+
+Click on **Edit** to edit the uploaded shape file as per the requirement
+and then click on **Save** to save your settings.
+
+ 
+
+![](../../assets/images/RN_2022/March/March%206.jpg)
+
+![](../../assets/images/RN_2022/March/March%207.jpg)  
+ 
+
+ 
+
+## Cloud Bridge Enhancements   
+
+This release focuses on improving the workflow for users when moving
+data between PLEXOS and PLEXOS Cloud. Many new features make it easier
+and faster for users to accomplish key tasks such as running simulations
+and saving new versions.
+
+ 
+
+**Updated User Interface**
+
+Cloud Bridge now has 3 different parallel sections on the home page -
+Studies, Models, and Solutions. It will give you an overview of Studies,
+Models, and their Solutions altogether.  
+ 
+
+![](../../assets/images/RN_2022/March/CBE1.jpg)  
+ 
+
+To see the number of Models in a study, click on any **Study** from the
+Studies column.
+
+It will list all the Models associated with that study along with the
+date and time of the last run if available.  
+ 
+
+![](../../assets/images/RN_2022/March/CBE2.jpg)
+
+ 
+
+Once you click on any Model, it will show all the Solutions available
+for that model in the Solutions column with the status for each. This
+includes in-progress runs, canceled, failed, and successful runs.  
+ 
+
+![](../../assets/images/RN_2022/March/CBE3.jpg)
+
+   
+
+- If the Solution was successful, you can download the Solution log and
+  Solution zip.
+- If you can't see models on any of the studies that means it has not
+  been initialized earlier, to use that study, you need to download and
+  initialize that first.
+- To do so, click on **Download and Initialize project files**.
+
+ 
+
+![](../../assets/images/RN_2022/March/CBE4.jpg)
+
+- Select the desired location on your machine to save the study and
+  click **OK**.
+
+![](../../assets/images/RN_2022/March/CBE5.jpg)  
+  
+ 
+
+![](../../assets/images/RN_2022/March/CBE6.jpg)
+
+ 
+
+- Once the initialization is successful, you will see the following
+  window, click **OK** to close.
+
+ 
+
+![](../../assets/images/RN_2022/March/CBE7.jpg)
+
+- You can also sort the model by date by clicking on the up arrow.
+
+ 
+
+![](../../assets/images/RN_2022/March/CBE8.jpg)
+
+ 
+
+### **Run a Model Directly from Cloud Bridge**
+
+With this feature, you don't need to go to PLEXOS Cloud to update and
+run the study. You can do it all in one place. This feature will make
+the process of running a model easier and faster for you.
+
+ 
+
+To run a model directly from Cloud Bridge, follow below mentioned steps:
+
+- From a selected study, go to **Model** and click on **Run**.
+
+ 
+
+<div style="margin-left: 40px;">
+
+![](../../assets/images/RN_2022/March/CBE9.jpg)
+
+</div>
+
+ 
+
+- If a Model has a run history, it will prompt a window to run the Model
+  using the previous configuration or customize the existing
+  configuration.
+
+ 
+
+<div style="margin-left: 40px;">
+
+![](../../assets/images/RN_2022/March/Run%20Model%201.jpg)
+
+</div>
+
+ 
+
+- Click on **Run** to run the model with the previous configuration,
+  else, click on **CONFIGURE** if you want to change the configuration.
+- Once you click on Run, it will show the status of 'run' as shown in
+  the screenshot below. Click **OK** to close the window.
+
+ 
+
+<div style="margin-left: 40px;">
+
+![](../../assets/images/RN_2022/March/Run%20Model%202.jpg)
+
+</div>
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+- If the Model has never been run, it will redirect to PLEXOS Cloud,
+  where you can configure the selected Model and run it.
+
+ 
+
+**View Status of In-Progress Simulations:**
+
+Now, you can view the status of the simulation in Cloud Bridge as well
+in the Solutions column. The status will get updated on demand. That
+means when you click on the
+**Refresh **<img src="../../assets/images/RN_2022/March/Refresh.jpg"
+style="width: 20px; height: 15px;" alt="Refresh1.png" /> button, it will
+show you the current status, as shown in the images below:
+
+ 
+
+![](../../assets/images/RN_2022/March/Assigned%20to%20Pool%201.jpg)  
+<img src="../../assets/images/RN_2022/March/Running%201.jpg" width="653"
+height="338" />  
+ 
+
+You can also launch the Solution in a browser by clicking on highlighted
+icon on the right.
+
+ 
+
+<img src="../../assets/images/RN_2022/March/Launch.jpg" width="652"
+height="311" />
+
+ 
+
+To view real-time logs, you can download the log file once the
+simulation run completes successfully.
+
+ 
+
+**Create a Study from an Existing Version (Version History):**
+
+You can now create a new Study from an existing version of any Study.
+
+Follow the below steps to create a Study from its existing version:
+
+ 
+
+- Click on **Version** in selected Study.
+
+<div style="margin-left: 40px;">
+
+<img src="../../assets/images/RN_2022/March/Version.jpg"
+style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); margin-top: 5px; margin-bottom: 6px;" />  
+ 
+
+</div>
+
+- Click on the **Create Study** button in the version row from which you
+  want to create the Study.
+
+<div style="margin-left: 40px;">
+
+<img src="../../assets/images/RN_2022/March/Create%20a%20Study.jpg"
+style="margin-top: 6px; margin-bottom: 6px;" />
+
+</div>
+
+ 
+
+- Enter the Study name and description of the new Study to be created
+  and click **OK**.
+
+<div style="margin-left: 40px;">
+
+<img src="../../assets/images/RN_2022/March/Create%20a%20Study%201.jpg"
+style="margin-top: 7px; margin-bottom: 6px;" />
+
+</div>
+
+ 
+
+- A progress dialog box will appear that shows the progress of
+  high-level steps that are taking place on PLEXOS Cloud.
+
+<div style="margin-left: 40px;">
+
+<img src="../../assets/images/RN_2022/March/Create%20a%20Study%202.jpg"
+style="margin-top: 8px; margin-bottom: 6px;" />
+
+</div>
+
+ 
+
+- Upon completion of the Study creation process, you will get an option
+  to click on **Launch Study** which will open the Study Overview page
+  on PLEXOS Cloud for this Study.
+
+<div style="margin-left: 40px;">
+
+<img src="../../assets/images/RN_2022/March/Create%20a%20Study%203.jpg"
+style="margin-top: 9px; margin-bottom: 6px;" />
+
+</div>
+
+ 
+
+- If you click Ok, it will take you back to the Version History page in
+  Cloud Bridge.
+- To work locally (PLEXOS Desktop) with this newly created study, go to
+  the Cloud Bridge home page and click on the Download and Initialize
+  button of the newly created study.
+
+<div style="margin-left: 40px;">
+
+<img src="../../assets/images/RN_2022/March/Create%20a%20Study%204.jpg"
+style="margin-top: 10px; margin-bottom: 6px;" />
+
+</div>
+
+ 
+
+**Browser-based authentication for Cloud Bridge ( For both SSO and
+Non-SSO users):**
+
+******<img src="../../assets/images/Blue_Book_Closed.gif"
+style="cursor: nesw-resize;" />  ****Note: **The Browser-based
+authentication feature mentioned in the video has been moved to the
+April 2022 release.
+
+**** ****
+
+## ****Additional Bug Fixes and Improvements:****
+
+**** We have continued to fix bugs affecting user experience, stability,
+and performance, including fixes related to Cloud Bridge. With this
+release, we have enhanced the memory limitations on time series file
+changes. Cloud Bridge previously limited the size of time-series file
+changes (when updating a study) to 1GB. This limit now has been
+increased to 2GB. This should reduce upload errors for large updates.

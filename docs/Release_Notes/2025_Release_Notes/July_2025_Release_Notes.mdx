@@ -1,0 +1,1743 @@
+Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">July 25, 2025</span>
+
+# July 2025 Release Notes
+
+# Highlights of the July 2025 Release:
+
+<span style="text-decoration:underline;"><span style="font-size: 20px; font-weight: bold;">Features
+and Enhancements</span></span>
+
+ 
+
+[PLEXOS Intelligence](#PI)
+
+1.  Get Suggestions to Resolve Simulation Infeasibility Using PLEXOS
+    Intelligence \[Beta\]
+2.  Get Step-by-Step Guidance with GIFs and Images in PLEXOS
+    Intelligence
+
+ 
+
+<span style="text-decoration:underline;"><span style="font-size: 20px; font-weight: bold;"></span></span>
+
+[Solution Output Analysis (Map, Grid, and Solution Reports)](#SOA)
+
+3.  Visualize Better with New Map Layering Functionality on the
+    Solutions Page
+4.  Add Nodal Analysis Layouts to Dashboards for Deeper Congestion
+    Insights 
+5.  Improved Readability with Conditional Exponential Formatting in
+    Nodal Analysis
+6.  Directly Access Simulation Details Using the View Simulation Button
+    on Solution Cards
+
+ 
+
+[Model Execution](#ME)
+
+7.  View Changeset Versions and Resource Metrics on Simulations and
+    Analytics Pages
+8.  Simulation Monitoring Dashboard Now Available for ZIP File (RAW)
+    Output Runs
+
+ 
+
+[Model Building and Editing (Desktop Integration and Excel)](#MBE)
+
+9.  Automatic Inclusion of Sample Chronology Files During Study Upload
+10. Active Study Version Now Displayed Directly in Dropdown Menu
+11. Toast Notifications Now Stay Visible While Scrolling
+12. Delete Categories Directly Within the Excel Add-In
+13. Automatically Refresh Data File Configurations When Switching
+    Studies
+14. Retain Existing Sheets When Changing Studies
+15. Compatibility for Output Query Configs with Deprecated “Study”
+    Column
+16. Dropdown Suggestions for One-to-One Memberships
+17. Enhanced Input Detection Based on Unique Date Ranges
+18. Validation Rules for Time Series File Configuration
+
+ 
+
+[Integration and Automation - CLI/API](#IA)
+
+19. Improved Error Messaging for Cloud Study Operations
+
+ 
+
+[Administration (Simulation Management and Storage Management)](#A)
+
+20. Introducing the “Standard User” License for Non-Simulation Access
+21. <span teams="true">Stay Ahead with Contract Expiry
+    Notifications</span>
+22. Account-Level Synchronization of Nodal Data Sets
+
+ 
+
+[Datahub](#DH)
+
+23. Quick Access to Datahub with New Navigation Button in PLEXOS Cloud
+24. Automatic Datahub Access for Service Principal Clients in New
+    Tenants
+
+ 
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">Announcements</span></span>
+
+[User Announcements](#UA)
+
+25. <span teams="true">Marketplace and Datahub Now Accessible via
+    Products and Utilities Menu</span>
+26. Upcoming Deprecation of the Executive View
+
+ 
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">Additional
+Improvements and Bug Fixes</span></span>
+
+[Additional Improvements and Bug Fixes](#AI)
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span>
+
+27. Naming Restrictions for Playbooks and Reports from the Marketplace
+28. Flag Inappropriate Content in PLEXOS Intelligence for Better
+    Feedback and Control
+
+ 
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">
+[Known Issues](#KI)</span></span>
+
+29. <span teams="true">Known Issue: Loading Gets Stuck When Selecting
+    Memberships in Excel Add-In</span>
+
+ 
+
+ 
+
+------------------------------------------------------------------------
+
+## <span style="text-align:center;">★ PLEXOS Intelligence ★</span>
+
+### \[1\] Get Suggestions to Resolve Simulation Infeasibility Using PLEXOS Intelligence \[Beta\]
+
+  
+**PLEXOS Intelligence,** the AI-driven assistant in PLEXOS Cloud, now
+provides tailored recommendations to help resolve **infeasibility
+issues** in your simulation runs.
+
+#### **➤ What Are Infeasibility Issues?**
+
+Infeasibility in simulations occurs when there are **conflicting
+constraints or data inconsistencies t**hat make it mathematically
+impossible for the solver to find a valid solution. These issues often
+arise due to modeling errors or conflicting operational limits, making
+it essential to identify and resolve them efficiently.
+
+  
+With this new capability, PLEXOS Intelligence analyzes your simulation
+results, including diagnostic IIS (Irreducibly Inconsistent Set) files,
+and offers targeted suggestions to help you resolve the infeasibility
+issues.
+
+  
+Ask PLEXOS Intelligence directly using prompts like:
+
+ 
+
+- Give me suggestions to fix the infeasibility for the simulation with
+  simulation ID 12345.
+- Give me suggestions to fix the infeasibility for the last failed
+  simulation.
+
+  
+Refer to the following GIF for an example:
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Woodpeckers/Infeasibility%20Issue%20-%20Reoloved.gif"
+width="1142" height="550" />  
+ 
+
+ ****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />**NOTE: **This
+functionality is only available for Simulations Run using the
+**Gurobi Solver**.
+
+#### ** ➤ Prerequisite: Enable IIS Files**
+
+To receive meaningful suggestions, your model must generate IIS
+(Irreducibly Inconsistent Set) files. You can enable this option in
+PLEXOS Desktop:
+
+ 
+
+1.  Open your model in PLEXOS Desktop.
+2.  Go to Simulation \> Diagnostics.
+3.  In the Formulation section, check the box for Irreducibly
+    Inconsistent Set (IIS).  
+      
+    <img
+    src="../../assets/images/RN_2025/July%202025/Team%20Woodpeckers/IIS%20File%20Checkbox.png"
+    width="1105" height="636" />
+
+ 
+
+Once enabled, PLEXOS Intelligence can use the IIS data to guide you
+through resolving infeasibility issues more effectively.
+
+ 
+
+**⚠️ AI Guidance Disclaimer:** Suggestions provided by PLEXOS
+Intelligence are generated based on available simulation data and may
+not always be accurate or exhaustive. Use your modeling expertise and
+judgment to review and validate all suggestions before applying changes.
+
+  
+**➡️ REFERENCE: **Refer to the following detailed help articles for more
+information on the PLEXOS Intelligence:
+
+ 
+
+- [PLEXOS
+  Intelligence](../../PLEXOS_Intelligence/PLEXOS_Intelligence.htm)
+- [Example Prompts for PLEXOS
+  Intelligence](../../PLEXOS_Intelligence/Example_Prompts_for_PLEXOS_Intelligence.htm)
+- [PLEXOS Intelligence AI
+  Policy](../../PLEXOS_Intelligence/PLEXOS_Intelligence_AI_Policy.htm)
+
+ 
+
+ ****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />**NOTE:** This
+applies to all Tier Customers. 
+
+------------------------------------------------------------------------
+
+### \[2\] Get Step-by-Step Guidance with GIFs and Images in PLEXOS Intelligence
+
+ 
+
+**PLEXOS Intelligence** now provides answers enriched with **visual
+elements, **including **images and GIFs,** wherever applicable, giving
+you a clearer and more intuitive understanding of product features and
+workflows.
+
+  
+When you ask a question, PLEXOS Intelligence intelligently retrieves
+relevant guidance from Energy Exemplar’s Help Center and, if available,
+includes supporting visuals like screenshots or step-by-step GIFs
+alongside its responses.
+
+  
+Refer to the following GIF for an example:
+
+ 
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Woodpeckers/Visual%20Updates.gif"
+width="1017" height="497" />
+
+ 
+
+📌 **NOTE:** Visual elements such as images or GIFs will appear only
+when they are available in the **Help Center** for the specific topic
+being queried.
+
+ 
+
+#### ✅ Key Benefits:
+
+- **Faster Learning:** Visuals help you understand complex processes
+  quickly without having to interpret long text explanations.
+- **Step-by-Step Clarity:** Animated GIFs demonstrate UI actions, making
+  it easier to follow exact steps in the PLEXOS Cloud environment.
+
+ 
+
+ 
+
+**➡️ REFERENCE:** Refer to the following detailed help articles for more
+information on the PLEXOS Intelligence:
+
+ 
+
+- [PLEXOS
+  Intelligence](../../PLEXOS_Intelligence/PLEXOS_Intelligence.htm)
+- [Example Prompts for PLEXOS
+  Intelligence](../../PLEXOS_Intelligence/Example_Prompts_for_PLEXOS_Intelligence.htm)
+- [PLEXOS Intelligence AI
+  Policy](../../PLEXOS_Intelligence/PLEXOS_Intelligence_AI_Policy.htm)
+
+  
+  
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to **all **tier customers.
+
+------------------------------------------------------------------------
+
+## <span style="text-align:center;">★ Solution Output Analysis (Map, Grid, and Solution Reports) ★</span>
+
+### \[3\] Visualize Better with New Map Layering Functionality on the Solutions Page
+
+The **Maps** tab on the **Solutions** page now includes a powerful **Map
+Layering** feature that allows you to reorder different types of map
+visualizations, such as Data Cards, Bubble Layers, Bar Layers, and Heat
+Maps, for clearer, more flexible analysis.  
+
+ 
+
+When working with multiple properties or geometry types (points, lines,
+polygons), overlapping visuals can make interpretation difficult. With
+Map Layering, you can prioritize which layers appear on top, ensuring
+critical insights remain visible and understandable.
+
+ 
+
+#### ➤ How It Works?
+
+Once you’ve selected properties for visualization, you can access **Map
+Layering** from the **kebab menu** on the map interface. All selected
+properties and their corresponding visualization types will be listed,
+enabling you to reorder them via drag and drop.
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Canary/Map%20Layering%202.png"
+width="775" height="438" />
+
+ 
+
+#### ➤ Layering Logic:
+
+1.  **Data Card visualizations** are always promoted to the **top layer
+    by default** when mixed with other visual types like Bubble, Bar, or
+    Heat Maps.
+2.  **Data Cards** can only be **reordered among themselves,
+    m**aintaining their relative positioning at the top layer.
+3.  Within each Data Card, all selected properties (e.g., Generation,
+    Capacity Factor, Price) are shown together in a single card.
+    - When you shuffle property order for a Data Card in Map Layering,
+      you are reordering the display order within the card itself.
+    - For example, if the original property order is \[Generation,
+      Capacity Factor, Price\], and you move Price to the top, it will
+      now display as \[Price, Generation, Capacity Factor\], within the
+      same card.
+4.  **Bubble, Bar,** and **Heat Map layers** are layered **independently
+    of Data Cards** and can be freely reordered among each other.
+
+ 
+
+For example, suppose you want to analyze **Fuel Offtake** and **Net
+Generation** for Generators using **Data Cards.** With Map Layering, you
+can bring either metric to the top layer based on your analysis needs,
+allowing one to stand out while still referencing the other.
+
+ 
+
+Refer to the following GIF for an example.
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Canary/Map%20Layering.gif"
+width="1020" height="488" />
+
+####       ✅ Key Benefits
+
+- **Improved Visual Clarity:** Keeps your map clean and easy to
+  interpret by managing the stacking order of overlapping
+  visualizations.
+- **Priority Layer Visibility:** Ensures key data, such as critical KPIs
+  or values, remain at the top and immediately visible during analysis.
+- **Reduced Click Fatigue:** Avoids the need to manually hide and show
+  layers repeatedly by simply reordering them.
+- **Flexible Map Control:** Gives you complete control over how multiple
+  data visualizations are layered and displayed.
+- **Smarter Decision-Making:** Enhances your ability to analyze and act
+  on spatial data by presenting the most relevant information clearly.
+
+ 
+
+**➡️ REFERENCE:** Refer to the detailed [Maps in PLEXOS
+Cloud](../../Solutions/Using_Maps.htm) help article for more information
+on the Maps tab.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+### \[4\] Add Nodal Analysis Layouts to Dashboards for Deeper Congestion Insights
+
+The **Dashboard** tab on the **Solutions** page now supports the
+**addition of Nodal Analysis layouts**, allowing you to incorporate
+congestion-related visualizations into your existing analytical
+dashboards.
+
+ 
+
+The Dashboard feature in PLEXOS Cloud offers a centralized, widget-based
+workspace to bring together **Grid Layouts, Chart Layouts, Solution
+Reports,** and **BI Analytics Reports.** 
+
+ 
+
+With this enhancement, **Nodal Analysis layouts, o**riginally saved from
+the **Nodal Analysis tab,** can now be added to your dashboards, helping
+you combine congestion-related visuals with other study outputs in one
+unified, easy-to-interpret space.   
+
+ 
+
+#### ➤ How It Works?
+
+To add Nodal Analysis layouts to a dashboard, perform the following
+steps:
+
+ 
+
+1.  Click **Create New Dashboard** from the **Dashboard** tab.
+2.  Open the **Nodal Analysis** widget list.
+3.  **Drag and drop** the desired layouts from the widget panel onto the
+    dashboard interface.
+
+ 
+
+Refer to the GIF below for an example of how to add Nodal Analysis
+layouts to your dashboard.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Starling/Dashboard.gif"
+width="1017" height="489" />
+
+ 
+
+Nodal Analysis layouts are grouped into the following categories for
+easier selection:
+
+ 
+
+- **Study Layouts:** Layouts linked to a specific Study. For example, if
+  you clone a Study from the Marketplace that includes Nodal Analysis
+  layouts, those layouts will appear here.
+- **My Layouts:** Displays layouts you have personally saved from the
+  Nodal Analysis tab.
+- **Shared Layouts:** Displays publicly shared layouts from other users
+  that are available across Studies.
+
+ 
+
+#### ✅ Key Benefits
+
+- **Visualize Node and Hub Congestion:** Gain deeper visibility into
+  transmission constraints by showcasing congestion data at both the
+  node and hub levels.
+- **Unify Analytical Views:** Combine Nodal Analysis with other layout
+  types in a single dashboard for multi-layered scenario reviews.
+- **Communicate Impact Clearly:** Present congestion and flow data
+  visually to stakeholders, improving understanding and decision-making.
+
+ 
+
+**➡️ REFERENCE:** Refer to the following detailed help articles for more
+information on the Dashboard and Nodal Analysis \[Beta\] tabs:
+
+ 
+
+- [Dashboard in PLEXOS
+  Cloud](../../Solutions/Dashboard_in_PLEXOS_Cloud_%5BBeta%5D.htm)
+- [Best Practices for Using the Dashboard
+  Tab](../../Solutions/Best_Practices_for_Using_the_Dashboard_Feature.htm)
+- [Frequently Asked Questions – Dashboard
+  Tab](../../Solutions/Frequently_Asked_Questions.htm)
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+### \[5\] Improved Readability with Conditional Exponential Formatting in Nodal Analysis
+
+  
+The **Nodal Analysis** tab on the **Solutions** page is now enhanced
+with **Conditional Exponential Formatting** for all numerical columns.
+This formatting automatically converts values to scientific notation
+**(e.g., e+2, e+3)** when their decimal places exceed four digits,
+making large or highly precise values easier to interpret.
+
+  
+For example, if the **Shadow Price** value is **154.540000,** it will
+now be displayed as **1.54540e+2.**
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Starling/Conditional%20Exponential%20Formatting.png"
+width="1017" height="489" />
+
+####  ✅ Key Benefits
+
+- **Improves Readability:** Prevents data from appearing cluttered or
+  overwhelming by shortening lengthy numeric values.
+- **Maintains Precision:** Ensures the full precision of the value is
+  retained while displaying it in a cleaner format.
+- **Eases Analysis:** Enables quicker scanning and comparison of large
+  or highly precise values across rows and columns.
+
+ 
+
+This enhancement is applied automatically and consistently across all
+relevant fields in the Nodal Analysis tab.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+### \[6\] Directly Access Simulation Details Using the View Simulation Button on Solution Cards
+
+  
+The **View Simulation** button on each **Solution Card** within the
+**Solutions** page now provides direct navigation to the exact
+simulation run on the Simulations page, regardless of when it was
+triggered.
+
+  
+Previously, clicking View Simulation redirected you to the Simulation
+History table, which only displayed simulations from the last 7 days. If
+the simulation you were trying to access occurred earlier, it wouldn't
+appear in the table, making it difficult to trace.
+
+  
+With this update, selecting View Simulation now opens the exact
+simulation run directly, giving you immediate access to key metrics such
+as:
+
+ 
+
+- Simulation Start Date
+- Engine Time
+- Average CPU and Memory Usage
+- Run Type and Engine Version
+- Additional diagnostic insights
+
+  
+This enhancement eliminates the need to manually filter through
+simulation records and simplifies your workflow by allowing you to trace
+simulation performance directly from the Solution card.
+
+  
+You can find the View Simulation button in the **kebab menu (︙)** on
+any **Solution card,** as shown in the GIF below.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Thunderbird/Click%20View%20Simulation.gif"
+width="1017" height="489" />  
+   
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+## <span style="text-align:center;">★ Model Execution ★</span>
+
+### \[7\] View Changeset Versions and Resource Metrics on Simulations and Analytics Pages
+
+The **Simulations** and **Simulation Analytics** pages now include
+additional key columns that improve visibility into version control and
+simulation resource usage. 
+
+  
+These enhancements provide deeper insights into each simulation’s input
+context and runtime performance, helping you make more informed
+decisions about study optimization and resource allocation.
+
+#### **➤ New Columns on the Simulations Page**
+
+- **Changeset Version:** Displays the version of the changeset used
+  during the simulation. This value is hyperlinked to the Data tab,
+  allowing you to quickly view the version history and detailed commit
+  messages related to that changeset.
+- **Average CPU Usage (%):** Represents the mean percentage of CPU
+  utilization across all cores throughout the simulation run. This helps
+  you understand how efficiently the selected virtual machine's
+  processing power was used.
+- **Average Memory Usage (GB):** Shows the average amount of memory
+  (RAM) consumed in gigabytes during the simulation. This gives
+  visibility into memory demands and can guide your choice of VM
+  configurations for future runs.
+
+  
+Refer to the following image for an example:
+
+ 
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Thunderbird/Simulations%20Page.png"
+width="1017" height="489" />
+
+####   ➤ New Columns on the Simulation Analytics Page
+
+- Average CPU Usage (%)
+- Average Memory Usage (GB)
+
+ 
+
+Refer to the following image for an example:
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Thunderbird/Simulation%20Analytics.png"
+width="1017" height="489" />
+
+####  ✅ Key Benefits
+
+With these new columns, you can:
+
+ 
+
+- Track input context by linking each simulation to the exact changeset
+  version and commit.
+- Optimize resource use by evaluating how much CPU and memory each run
+  consumed.
+- Compare performance across simulations and detect resource trends over
+  time.
+- Improve decision-making for selecting suitable VM configurations and
+  tuning models.
+
+ 
+
+These enhancements support a more transparent, data-driven simulation
+workflow.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[8\] Simulation Monitoring Dashboard Now Available for ZIP File (RAW) Output Runs
+
+The **Simulation Monitoring Dashboard** is now accessible even when
+running models with the **Solution Download setting** configured as
+**"Desktop Compatible ZIP File."**
+
+  
+The **Solution Output Type** can be selected from the **Run
+Configuration Panel \> Additional Settings \> Solution Download**
+section. Previously, the dashboard was only available when you selected
+either both output types or the **“Cloud Queryable Format”. **
+
+ 
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Thunderbird/Solution%20Download.png"
+width="1017" height="489" />
+
+   
+If only the “Desktop Compatible ZIP File” format was selected, the
+Simulation Monitoring Dashboard was not rendered for such runs.  
+
+  
+This limited the visibility into the run’s progress and key performance
+indicators.
+
+  
+With this enhancement, the Simulation Monitoring Dashboard is now fully
+enabled for such runs, giving you access to:
+
+ 
+
+- Real-time simulation status updates
+- Logs and key performance metrics
+- The ability to monitor progress and identify deviations
+- Option to cancel a simulation if needed
+
+  
+This update ensures greater transparency and control, allowing you to
+monitor simulation health and make informed decisions, even when opting
+for ZIP-only output formats.  
+   
+**➡️ REFERENCE: **Refer to the detailed [Run Configuration
+Panel](../../Models/Run_Configuration_Panel.htm) help article for more
+information.   
+   
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+## <span style="text-align:center;">★ Model Building and Editing (Desktop Integration and Excel) ★</span>
+
+### \[9\] Automatic Inclusion of Sample Chronology Files During Study Upload
+
+The Excel File upload process now automatically picks up only the sample
+chronology files that are actually used in your study. This means you
+don’t have to manually select these files, and there’s less chance of
+missing something important for analytics.    
+
+#### ✨ What’s New?
+
+- The system now scans the sampling_file property fields during study
+  creation, using unique Lang IDs from the database.
+- Files stored in the static SampleChronology folder are matched against
+  this reference list.
+- Only the required files are uploaded, while any unused files are
+  ignored to keep the upload clean and efficient.
+
+ 
+
+#### ✅ Key Benefits
+
+- Eliminates the risk of missing sample chronology files needed for
+  analytics to run correctly.
+- Streamlines study creation by removing manual upload steps.
+- Supports all cloud sync actions like push, pull, clone, and sync.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[10\] Active Study Version Now Displayed Directly in Dropdown Menu
+
+Study version visibility is now available directly within the study
+dropdown in PLEXOS Cloud, making it easier to track which version of a
+study you are currently working with, without switching pages.
+
+####  ✨ What’s New?  
+
+- The dropdown shows the version number of the active change set.
+- Hovering over the version reveals metadata such as who created it and
+  when.
+- Clicking the version number opens the full Versions page for
+  additional context.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Flamingo/Study%20Version.png"
+width="1017" height="504" />
+
+ 
+
+This feature is beneficial when working across multiple areas on PLEXOS
+Cloud. You can confirm version accuracy without leaving your current
+workflow, reducing confusion and improving traceability.
+
+####  ✅ Key Benefits
+
+- Brings version context to the forefront of the interface.
+- Enables seamless switching between tasks with full version awareness.
+- Prevents errors caused by unknowingly working on outdated versions. 
+
+   
+**➡️ REFERENCE: **Refer to the detailed [PLEXOS Cloud Excel
+Add-In](../../Data/Microsoft_Excel_Add-In.htm) help article for more
+information. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[11\] Toast Notifications Now Stay Visible While Scrolling
+
+You can now consistently view **Toast Messages,** such as **Success,
+Error,** and **Warning** notifications, even when working at the bottom
+of the Excel Add-In screen.
+
+ 
+
+Previously, **Toast Messages** appeared only at the top of the screen.
+This created a usability issue because important system feedback could
+be missed if you interacted with rows or data near the bottom of the
+workbook. With this enhancement, toast messages are now dynamically
+positioned and remain visible regardless of your scroll position.
+
+####  ✨ What’s New?
+
+- Toast notifications (including all system messages) now float over the
+  viewable screen area.
+- Whether you are   saving to config or updating data, notifications
+  will appear prominently wherever you are on the page.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Flamingo/Toast%20Notifications.png"
+width="1017" height="757" />
+
+  
+**➡️ REFERENCE: **Refer to the detailed [PLEXOS Cloud Excel
+Add-In](../../Data/Microsoft_Excel_Add-In.htm) help article for more
+information. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+### \[12\] Delete Categories Directly Within the Excel Add-In
+
+You can now delete categories directly within the Categories sheet using
+a right-click action and save those changes seamlessly.
+
+ 
+
+Previously, the Excel Add-In allowed users to create and modify category
+entries, but did not support deletion. Even if a row was manually
+removed from the sheet, the category could not be deleted.
+
+ 
+
+With this enhancement, right-clicking on a category and selecting delete
+allows you to mark it for removal. Upon saving the sheet, the deletion
+is committed both in the interface and model configuration.  
+
+#### <img
+src="../../assets/images/RN_2025/July%202025/Team%20Flamingo/Delete%20Category.gif"
+width="1017" height="802" /> 
+
+####  ➤ Key Benefits
+
+- Enables end-to-end category management from the Excel Add-In.
+- Simplifies the cleanup of unused or incorrect configurations.
+
+  
+**➡️ REFERENCE: **Refer to the detailed [PLEXOS Cloud Excel
+Add-In](../../Data/Microsoft_Excel_Add-In.htm) help article for more
+information. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+### \[13\] Automatically Refresh Data File Configurations When Switching Studies
+
+Switching studies in the Excel Add-In now refreshes the Data File Query
+Config sheet based on the new Study’s Input data. If any referenced
+input data files no longer exist in the new Study, those entries are
+automatically removed and logged as invalid in the Log sheet.
+
+ 
+
+This ensures your config always reflects the structure of the active
+Study and prevents confusion from outdated or incompatible entries.
+
+####  ✨Enhancements
+
+1.  Datafile   configurations are validated against the newly selected
+    study.
+2.  Invalid configurations are removed and appended to the log for
+    transparency.
+3.  If copying an Excel file from Study A to Study B, invalid Data File
+    Config entries are replaced only if matching data is found;
+    otherwise, they are removed and logged.   
+
+####  🔵 Use Case 
+
+This is especially useful when working with shared Playbooks or moving
+between Studies with similar layouts but different solution models.
+
+ 
+
+- Keeps your configurations clean and relevant.
+- Logs provide auditability and debugging assistance.
+
+   
+**➡️ REFERENCE: **Refer to the detailed [PLEXOS Cloud Excel
+Add-In](../../Data/Microsoft_Excel_Add-In.htm) help article for more
+information.   
+   
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+## \[14\] Retain Existing Sheets When Changing Studies
+
+A new **Dialog Box** lets you decide whether to retain or clear existing
+loaded sheets when switching studies.
+
+ 
+
+In previous versions, switching studies always cleared all active
+sheets. With this update, you can choose to retain   existing sheets for
+reference or comparison. If the checkbox is unchecked, the old behavior
+continues, clearing all sheets and loading data afresh.
+
+#### <img
+src="../../assets/images/RN_2025/July%202025/Team%20Flamingo/Check%20Box%20for%20Changing%20Studies.png"
+width="1017" height="787" />
+
+####  ✅ Why This Matters?
+
+Some workflows require comparing outputs across studies or temporarily
+preserving context. This new option gives you that control.
+
+ 
+
+When existing sheets are retained and you attempt to save changes
+without reloading data for the new study, the system displays a toast
+notification preventing the save. This real-time feedback ensures that
+users do not overwrite or submit invalid data by mistake.
+
+####  ✅ Key Benefits
+
+- Choose to retain current sheets via a checkbox.
+- Retained sheets remain editable but are marked as belonging to the
+  previous study.
+- If you attempt to save changes without reloading, the system prevents
+  the operation and prompts a reload.  
+
+ 
+
+**➡️ REFERENCE: **Refer to the detailed [PLEXOS Cloud Excel
+Add-In](../../Data/Microsoft_Excel_Add-In.htm) help article for more
+information. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+### \[15\] Compatibility for Output Query Configs with Deprecated “Study” Column
+
+Older Excel files that include the previously used **Study Name** column
+in the **Output Query Config** sheet are now supported without any
+errors.
+
+ 
+
+Previously, these files would fail to load because the system expected a
+newer format without this column. With this update, the system now
+handles both formats automatically in the background.
+
+#### ✨ What’s New?
+
+- Output Query Configs with or without the Study column are now both
+  supported.
+- The system automatically upgrades older file formats in the
+  background.
+- Errors related to Unsupported Column are now handled in the background
+  without disrupting existing Playbooks.      
+
+ 
+
+#### ✅ Key Benefits
+
+- This update ensures that older Excel files can continue to be used
+  without manual changes, and avoid reconfiguration
+
+ 
+
+**➡️ REFERENCE: **Refer to the detailed [PLEXOS Cloud Excel
+Add-In](../../Data/Microsoft_Excel_Add-In.htm) help article for more
+information. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+### \[16\] Dropdown Suggestions for One-to-One Memberships
+
+When working with one-to-one memberships, you will see dropdown
+suggestions directly on the main sheet, making the data entry process
+faster  , more accurate and less error-prone.
+
+ 
+
+Previously, these cells appeared blank, requiring you to switch the
+Excel Add-In interface to look up valid values. This process introduced
+unnecessary friction and increased the risk of manual data entry errors,
+especially when entering object names without built-in validation or
+suggestions.  
+
+ 
+
+ With this update, when you select a membership cell (e.g., Generator,
+Fuel), a dropdown appears populated by available options sourced from
+the model, allowing you to make quick, error-free selections.
+
+#### <img
+src="../../assets/images/RN_2025/July%202025/Team%20Flamingo/Dropdown%20for%20Memberships.gif"
+width="1017" height="688" />
+
+####     ✨ What’s New?
+
+- Dropdown suggestions now appear for all one-to-one membership columns.
+- You can select a value from the list and proceed directly to save
+  without needing to cross-reference other sheets.
+
+####  ✅ Key Benefits
+
+- Reduces manual entry errors.
+- Speeds up workflow with quick, selectable options.
+- Ensures that only valid membership entries are configured.
+
+ 
+
+**➡️ REFERENCE: **Refer to the detailed [PLEXOS Cloud Excel
+Add-In](../../Data/Microsoft_Excel_Add-In.htm) help article for more
+information. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+### \[17\] Enhanced Input Detection Based on Unique Date Ranges
+
+The Excel Add-In now intelligently detects changes in input rows based
+on updates to Date From or Date To fields in the property sheet, even
+when all other columns are identical.
+
+ 
+
+Previously, modifying only the date fields in a duplicated row was not
+treated as a change, and the system would display “No changes to be
+saved”. Now, even if the only change is a different time range, the
+system recognizes it as a new valid entry.
+
+####  ✨Enhancements
+
+- Duplicate rows with different Date From or Date To fields are now
+  recognized as unique.
+- Save Data will prompt and save changes appropriately.
+- Ensures that time-varying properties are handled accurately across
+  multiple entries.
+
+#### <img
+src="../../assets/images/RN_2025/July%202025/Team%20Flamingo/Uniqueness%20Date%20from.gif"
+width="1017" height="497" /> 
+
+####  🔵 Use Case
+
+This enhancement supports modeling scenarios where identical property
+values apply across multiple time intervals. This is ideal for long-term
+planning models, maintenance scheduling, or recurring regulatory
+assumptions. 
+
+ 
+
+You can now accurately define consistent values across periods without
+relying on workarounds or repeated manual entries.  
+
+ 
+
+**➡️ REFERENCE: **Refer to the detailed [PLEXOS Cloud Excel
+Add-In](../../Data/Microsoft_Excel_Add-In.htm) help article for more
+information. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+### \[18\] Validation Rules for Time Series File Configuration  
+
+  
+The **Excel Add-In** now enforces a comprehensive set of validations in
+the **Data Files Config sheet** to help you detect and resolve input
+issues early in the workflow. These validations guide you through proper
+setup when configuring time series files for simulation, ensuring clean
+data ingestion and reducing runtime errors.
+
+####  ➤ Validation Scenarios Covered 
+
+The following scenarios are now handled with contextual logs:
+
+ 
+
+- **Time Series Path Is Empty:** Prompts a message if the file path is
+  missing.
+- **Sheet Name Is Empty or Invalid:** This flag indicates when the name
+  starts with a number or contains unsupported formats.
+- **Duplicate Sheet Name:** Prevents configuration with repeated sheet
+  names that can cause collisions.
+- **Duplicate Time Series File:** Identifies when the same file path
+  appears in multiple entries. 
+- **Validation Banner:** A visible banner informs you of issues needing
+  correction.
+- **Pop-up on Study Switch:** A confirmation pop-up appears before
+  clearing if unsaved configurations are present when switching studies.
+- **Disable Save During Load:** The "Save to Config" button is disabled
+  while a bulk load is in progress to avoid mid-operation conflicts.
+- **Confirmation Message:** A success message confirms when a file is
+  successfully added to the configuration.
+
+ 
+
+Refer the following image for an example of the logs:
+
+#### <img
+src="../../assets/images/RN_2025/July%202025/Team%20Flamingo/Validation%20Rules.png"
+width="1017" height="493" /> 
+
+####  ✅ Key Benefits
+
+- Reduces manual troubleshooting time.
+- Provides immediate, clear guidance for resolving issues.
+- Supports better version control and user accountability.
+
+ 
+
+**➡️ REFERENCE: **Refer to the detailed [PLEXOS Cloud Excel
+Add-In](../../Data/Microsoft_Excel_Add-In.htm) help article for more
+information. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+## <span id="IA" style="text-align:center;">★ Integration and Automation - CLI/API ★</span>
+
+### \[19\] Improved Error Messaging for Cloud Study Operations   
+
+When cloud-based study operations encounter infrastructure issues,
+**PLEXOS Desktop** and **CLI** now display clear, actionable error
+messages in the **Status Bar.** This enhancement helps you quickly
+understand the nature of the failure and removes ambiguity that
+previously required manual investigation or support intervention.
+
+####  ✨Enhancements
+
+The following cloud operations now display a standardized message if the
+action cannot be completed due to infrastructure problems: 
+
+ 
+
+- **Study Creation:** *"Study Creation Failed due to an infrastructure
+  issue. Please try again later."*
+- **Clone Study:** *"Failed to clone the study due to an infrastructure
+  issue. Please try again later."*
+- **Push Study:** *"Failed to push the study due to an infrastructure
+  issue. Please try again later."*
+- **Pull Study:** *"Failed to pull the study due to an infrastructure
+  issue. Please try again later."*
+- **Archive Study:** *"Failed to archive the study due to an
+  infrastructure issue. Please try again later."*
+- **Unarchive Study:** *"Failed to unarchive the study due to an
+  infrastructure issue. Please try again later."*
+- **Delete Study:** *"Failed to delete the study due to an
+  infrastructure issue. Please try again later."*
+- **Repair Study:** *"Failed to repair the study due to an
+  infrastructure issue. Please try again later."*
+- **Reset Study on Local:** *"Failed to reset the study locally due to
+  an infrastructure issue. Please try again later."*
+- **Get Changeset Status for Study:** *"Failed to retrieve the changeset
+  status due to an infrastructure issue. Please try again later."*
+
+ 
+
+#### ✅ Why This Matters?
+
+In the past, error messages for infrastructure issues were generic and
+unclear, often making it hard to understand what went wrong. Now, the
+messages are more specific and self-explanatory, helping you resolve the
+issue without needing to raise support tickets.
+
+####  ✅ Key Benefits
+
+- Provides clear, actionable messages that reduce confusion and help you
+  resolve cloud sync issues faster.   
+- Improves transparency into cloud platform availability.
+- Helps distinguish between user error and system-level issues.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+## <span id="A" style="text-align:center;">★ Administration (CLM) ★</span>
+
+### \[20\] Introducing the “Standard User” License for Non-Simulation Access 
+
+The new **Standard User** license type is now available in PLEXOS Cloud,
+offering a unified and  flexible way to grant platform access to users
+who do not need to run simulations.
+
+####  This license consolidates existing non-simulation roles (Reviewer, Executive, and Editor) into a single scalable license type, making it easier for tenant administrators to assign, manage, and monitor user access across the platform.  
+
+#### <img
+src="../../assets/images/RN_2025/July%202025/Team%20Sarus/Standard%20License%201.png"
+width="1017" height="447" />
+
+####  ➤ License Overview
+
+1.  **License Name:** Standard User
+2.  **Simulation Access:** None (not allowed on Desktop or Cloud)
+3.  **User Limit:** Unlimited (default shown as 9999   per tenant)
+4.  **Platform Access Includes:**
+    1.  Playbooks
+    2.  Insights and Insights Light
+    3.  Marketplace
+        - Web App and Excel Add-In
+        - PLEXOS Desktop (Editor role only, and only if Desktop Core or
+          Connect Core exists in the tenant)
+
+#### <img
+src="../../assets/images/RN_2025/July%202025/Team%20Sarus/Standard%20License%202.png"
+width="292" height="295" /> 
+
+####  ➤ Role-Based Access Control
+
+Tenant administrators can assign one of the following sub-roles per
+user:
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Sarus/Sub%20roles.png"
+width="299" height="444" />
+
+ 
+
+- **Reviewer:** View-only access across supported modules.
+- **Executive:** Includes all Reviewer access plus Web App support.
+- **Editor:** Grants Desktop access when compatible desktop licenses are
+  present.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE: **This
+license is only intended for tenants that already have Analyst licenses
+assigned. At least one Analyst must exist before Standard Users can be
+added.  
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to all tier customers.
+
+------------------------------------------------------------------------
+
+### \[21\] <span teams="true">Stay Ahead with Contract Expiry Notifications</span>
+
+Tenant administrators now receive clear, proactive notifications about
+upcoming subscription expirations within the **PLEXOS Cloud** interface
+and via email, enabling timely renewals and uninterrupted access.
+
+  
+➤ These emails are triggered at the following key intervals:
+
+ 
+
+- 30 days prior to expiration
+- 15 days prior
+- Daily during the final 7-day window
+
+  
+➤ Each email notification includes the following details:
+
+ 
+
+- Tenant name
+- Contract expiry date
+- Days remaining
+- Cloud environment name
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Sarus/Dummy%20email.png"
+width="259" height="416" />
+
+  
+With email notification, the system will also notify you in the
+following way:
+
+ 
+
+1.  In CLM (Central License Manager):    
+      
+    <img
+    src="../../assets/images/RN_2025/July%202025/Team%20Sarus/Expiration%20banner.png"
+    width="1012" height="485" />
+    -  A banner appears at the top of the screen.
+    - It includes a chip  showing the exact days remaining.
+    - The banner can be collapsed or dismissed temporarily.
+
+ 
+
+2.  In Cloud Web (Admin View Only):
+    - A banner alert is shown exclusively to admin users.
+    - Automatically refreshes with current expiration data upon reload.
+
+ 
+
+#### ✅ Key Benefits
+
+- Proactive email and in-app reminders give tenant administrators clear
+  visibility into upcoming license expirations.
+- Enables timely action to renew licenses and avoid service disruptions.
+- Helps ensure continuous access by keeping licensing up to date.
+
+  
+
+------------------------------------------------------------------------
+
+### \[22\] Account-Level Synchronization of Nodal Data Sets 
+
+Nodal data sets previously tied to individual users are now synchronized
+at the account (tenant) level, ensuring broader and more consistent
+access across the organization.
+
+ 
+
+Previously, CEII compliance was assigned directly to specific users.
+This prevented those assets from synchronizing correctly or appearing
+under the customer’s Marketplace content unless explicitly linked to
+each user.
+
+ 
+
+With this update, once a nodal data set is assigned at the account
+level, it is automatically synced to the customer environment. The
+corresponding Marketplace content associated with the SKU becomes
+accessible to all permitted users in the tenant, regardless of whether
+they were individually assigned the data set.
+
+####  ✅ Key Benefits
+
+This change eliminates sync failures caused by inconsistent or outdated
+user-level assignments, reduces administrative overhead, and ensures
+critical data sets are correctly propagated throughout the tenant.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE: **Access
+to CEII-tagged nodal data sets still requires proper user-level
+clearance as governed by compliance policies. This update does not
+override existing security protocols but ensures that the asset
+synchronization functions reliably at the tenant level.
+
+------------------------------------------------------------------------
+
+## <span style="text-align:center;">★ Datahub ★</span>
+
+### \[23\] Quick Access to Datahub with New Navigation Button in PLEXOS Cloud
+
+In the **May 2025 Release,** PLEXOS Cloud introduced **Datahub,** Energy
+Exemplar’s cloud-native, tenant-based collaborative storage system
+designed for managing simulation-related files and artifacts in a
+secure, scalable way.  
+   
+Datahub offers simplified version control, streamlined access, and
+centralized file management across your organization. Until now, it was
+accessible only via the PLEXOS CLI, enabling file uploads, downloads,
+and referencing through command-line operations. 
+
+  
+With this release, PLEXOS Cloud now includes a dedicated **Datahub
+navigation button,** allowing you to directly open the Datahub interface
+without relying on external links or bookmarks.  
+
+ 
+
+The **Datahub button** is located at the top-right corner of the PLEXOS
+Cloud interface, under the **Products and Utilities** icon. It provides
+convenient one-click access to manage your tenant’s files in a
+centralized and secure environment.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Sandpiper/Datahub.png"
+width="1017" height="489" />
+
+####   ➤ Key Benefits:
+
+- Faster access to simulation-related files stored in Datahub.
+- Streamlined workflow by eliminating the need to manage shared URLs.
+- Improved productivity through seamless navigation.
+
+ 
+
+**➡️ REFERENCE:** Refer to the following help articles to learn more
+about the Datahub:
+
+ 
+
+- [Datahub Overview](../../Datahub/Datahub_Overview.htm)
+- [Using Datahub the Via User
+  Interface](../../Datahub/Using_Datahub_Via_the_User_Interface.htm)
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to all tier customers.
+
+------------------------------------------------------------------------
+
+### \[24\] Automatic Datahub Access for Service Principal Clients in New Tenants
+
+**Service Principal clients** created via the Central License Manager
+(CLM) are now granted automatic access to **Datahub** in newly
+provisioned tenants, eliminating the need for manual permission commands
+during initial setup.
+
+  
+In previous releases, Service Principal clients (typically used for
+automation and CLI operations) were assigned the Application role by
+default. However, this role was not recognized by Datahub for folder
+access, requiring users to run a CLI command to manually assign
+read/write permissions.
+
+  
+With this release:
+
+ 
+
+1.  **New tenants** will automatically be provisioned with the correct
+    Application role and default site-level access, allowing Service
+    Principal clients to interact with Datahub without any extra steps.
+2.  **Existing tenants** still need to manually assign access using the
+    following CLI command:
+    -  pxc datahub permission add-update --remote-path "/"
+      --permissionType "User" --id "\<clientId\>" --read true --write
+      true
+    - Replace \<clientId\> with your actual Service Principal Client ID.
+
+####  ✅ Key Benefits
+
+- Simplifies automation setup by removing the extra step for new
+  tenants.
+- Ensures seamless CLI-based interaction with Datahub for service
+  accounts.
+- Reduces configuration friction for DevOps and integration workflows.
+
+ 
+
+This improvement is part of our ongoing effort to streamline
+authentication and permission handling in PLEXOS Cloud CLI environments.
+
+ 
+
+**➡️ REFERENCE:** Refer to the followin help articles to learn more
+about the Datahub:
+
+ 
+
+- [Datahub Overview](../../Datahub/Datahub_Overview.htm)
+- [Using Datahub the Via User
+  Interface](../../Datahub/Using_Datahub_Via_the_User_Interface.htm)
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to all tier customers.
+
+------------------------------------------------------------------------
+
+## <span style="text-align:center;">★ User Announcements ★</span>
+
+### \[25\] <span teams="true">Marketplace and Datahub Now Accessible via Products and Utilities Menu</span>
+
+<span teams="true"></span>
+
+<span teams="true">To streamline access and enhance usability, the
+**Marketplace** navigation icon has been relocated to a new centralized
+menu on the **PLEXOS Cloud** interface.</span>
+
+<span teams="true"> </span>
+
+<span teams="true">The newly introduced **Products and Utilities** Menu,
+located in the top-right corner of the interface, now provides quick
+access to:</span>
+
+1.  <span teams="true">**Marketplace** – Explore and copy Playbooks,
+    Reports, Templates, and other shared modeling content.</span>
+2.  <span teams="true">**Datahub** – Manage your simulation files with
+    cloud-based version control, organization, and secure
+    storage.</span>
+
+  
+<span teams="true">This enhancement provides a cleaner, more consistent
+navigation experience and aligns utility tools under one accessible
+location, making it faster and more intuitive to switch between
+Marketplace and Datahub.</span>
+
+<span teams="true"> </span>
+
+<span teams="true">Refer to the following screenshot for
+reference:</span>
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Flamingo/Candy%20box.png"
+width="1018" height="487" />
+
+ 
+
+------------------------------------------------------------------------
+
+### \[26\] Upcoming Deprecation of the Executive View  
+
+The **Executive View** offers a simplified, report-focused interface for
+high-level analysis and **will be deprecated in an upcoming release. **
+
+ 
+
+The **Executive View** is currently accessible from the reporting
+workflows but will gradually be phased out to accommodate newer, more
+integrated dashboard experiences. 
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Flamingo/Executive%20View.png"
+width="1017" height="487" /> 
+
+  
+While the exact deprecation date is yet to be announced, this change is
+part of our broader effort to streamline and modernize the PLEXOS Cloud
+experience.
+
+  
+If you have questions, concerns, or would like to discuss your use case,
+please reach out to your **Customer Success Manager (CSM)** for guidance
+and planning.  
+
+------------------------------------------------------------------------
+
+## <span id="AI" style="text-align:center;">★ Additional Improvements / Bug Fixes ★</span>
+
+### \[27\] Naming Restrictions for Playbooks and Reports from the Marketplace
+
+  
+The **PLEXOS Cloud Marketplace** now enforces stricter validation rules
+when cloning or adding **Playbooks** and **Reports** to your Cloud
+environment.
+
+  
+With this update, **special characters are no longer allowed** in the
+names of Playbooks and Reports when copying them from the Marketplace.
+
+  
+**❌ Disallowed Characters:** / : \* ? " \< \> \|
+
+  
+If any of these characters are included in the name, the system will
+display a clear error message prompting you to correct the naming before
+proceeding.
+
+  
+Refer to the following screenshot for an example:
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Kestrels/Special%20Character.png"
+width="999" height="482" />  
+   
+This enhancement helps maintain clean and compatible naming across all
+Playbooks and Reports shared through the Marketplace.
+
+ 
+
+**➡️ REFERENCE: **Refer to the following detailed articles to understand
+more about the Marketplace Content:
+
+ 
+
+- [PLEXOS Cloud
+  Marketplace](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Marketplace%2FPLEXOS_Cloud_Marketplace.htm)
+- [Publishing Playbooks to the
+  Marketplace](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Marketplace%2FPublishing_Playbooks_to_the_Marketplace.htm)
+- [Publishing Reports to the
+  Marketplace](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Marketplace%2FPublishing_Reports_to_the_Marketplace.htm)
+- [Frequently Asked
+  Questions](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Marketplace%2FFrequently_Asked_Questions.htm)
+
+  
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to all tier customers.
+
+------------------------------------------------------------------------
+
+### \[28\] Flag Inappropriate Content in PLEXOS Intelligence for Better Feedback and Control
+
+**PLEXOS Intelligence** now features a **Flag button,** enabling you to
+report and categorize inappropriate, irrelevant, or inaccurate
+responses.
+
+  
+This new **Flag** functionality empowers you to:
+
+ 
+
+- Select from a list of predefined reasons (e.g., inaccurate, confusing,
+  or inappropriate content).
+- Add optional comments to provide further context.
+- Allow **Energy Exemplar** to contact you for clarification, if needed.
+
+ 
+
+The Flag icon is available at the bottom of each generated response,
+giving you complete control to provide feedback at the answer level.
+
+ 
+
+This enhancement strengthens the overall quality of PLEXOS Intelligence
+by encouraging user participation in refining response accuracy. It also
+allows us to improve future answers, resolve inconsistencies faster, and
+ensure a trustworthy AI experience for all users.
+
+ 
+
+Refer to the GIF below to see how the flagging process works:
+
+<img
+src="../../assets/images/RN_2025/July%202025/Team%20Woodpeckers/Flag%20Button.gif"
+width="1019" height="501" />
+
+ 
+
+**➡️ REFERENCE:** Refer to the following detailed help articles for more
+information on the PLEXOS Intelligence:
+
+ 
+
+- [PLEXOS
+  Intelligence](../../PLEXOS_Intelligence/PLEXOS_Intelligence.htm)
+- [Example Prompts for PLEXOS
+  Intelligence](../../PLEXOS_Intelligence/Example_Prompts_for_PLEXOS_Intelligence.htm)
+- [PLEXOS Intelligence AI
+  Policy](../../PLEXOS_Intelligence/PLEXOS_Intelligence_AI_Policy.htm)
+
+  
+  
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to **all **tier customers.
+
+ 
+
+------------------------------------------------------------------------
+
+ 
+
+## <span style="text-align:center;"><span id="KI">★ Known Issues ★</span></span>
+
+### <span teams="true">\[29\] Known Issue: Loading Gets Stuck When Selecting Memberships <span teams="true">Excel Add-In </span></span>
+
+<span teams="true"></span>
+
+<span teams="true">You may encounter an issue where loading hangs or
+returns incomplete data when applying filters in the **Excel Add-In**
+while selecting Generator memberships.</span>
+
+ 
+
+#### <span teams="true">➤ **Symptoms:**</span>
+
+<span teams="true">When you open the Excel Add-In and:</span>
+
+1.  <span teams="true">Select a Study</span>
+2.  <span teams="true">Choose Generator and 4–5 Memberships</span>
+3.  <span teams="true">Click **Apply and Load**</span>
+
+<span teams="true">You may observe the following:</span>
+
+- <span teams="true">In the **first load**, only some files are fetched,
+  while others are blank.</span>
+- <span teams="true">In the **second load**, the Excel interface freezes
+  or becomes unresponsive.</span>
+- <span teams="true">In the **third attempt**, loading fails
+  completely.</span>
+
+ 
+
+#### <span teams="true">➤ **Root Cause:**</span>
+
+<span teams="true">The issue appears to be related to how multiple
+membership selections are processed during repeated loading attempts.
+File fetch behavior becomes inconsistent across subsequent loads.</span>
+
+ 
+
+#### <span teams="true">➤ **Recommended Action:**</span>
+
+- <span teams="true">Avoid repeated loading cycles with large membership
+  selections.</span>
+- <span teams="true">If loading gets stuck, close the Excel Add-In and
+  relaunch it before trying again.</span>
+- <span teams="true">Limit selection to fewer memberships until a fix is
+  available.</span>
+
+ 
+
+ 

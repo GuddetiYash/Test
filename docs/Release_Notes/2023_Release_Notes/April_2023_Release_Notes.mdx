@@ -1,0 +1,549 @@
+# April 2023 Release Notes
+
+### Highlights of the April 2023 Release: 
+
+- [PLEXOS Cloud Marketplace](#1one)
+- [Model Building and Editing (Desktop Integration and Excel)](#2two)
+  - Support Output Query Through Saved Layouts
+- [Solution Output Analysis](#3three)
+  - Properties Panel Enhancements
+  - Output Data Grid Enhancements
+- [Administration (Simulation Management and Storage
+  Management)](#4four)
+  - Export Storage Data for Studies and Solutions
+- [Integration and Automation - CLI/API](#5five)
+  - Improved Output Messaging
+- [Additional Improvements and Bug Fixes](#6six)
+- [Announcements](#7seven)
+
+ 
+
+The following video covers the overview of the features in the **April
+2023 **release:  
+ 
+
+ 
+
+For more detailed descriptions of the features and improvements
+available in the **April 2023** release, scroll through the topics
+below.  
+ 
+
+## PLEXOS Cloud Marketplace
+
+The PLEXOS Cloud Marketplace is a new feature that provides a library of
+content for users. It allows users to access pre-built Excel Add-in
+templates, BI Reports and Solution Reports that can be easily copied
+into their own tenant.
+
+  
+The Marketplace provides users with a convenient way to access pre-saved
+layouts for reports and templates, saving them time and effort in
+developing their own. New content will continue to be added, so make
+sure to check back frequently.
+
+ 
+
+<img src="../../assets/images/Marketplace_2.jpg"
+style="border-style: solid; border-color: rgb(0, 0, 0); border-width: 1px;"
+alt="Marketplace" />
+
+ 
+
+Learn more about
+<a href="../../Marketplace/PLEXOS_Cloud_Marketplace.htm"
+target="_blank">PLEXOS Cloud Marketplace</a>.
+
+ 
+
+## Model Building and Editing (Desktop Integration and Excel)
+
+### Support Output Data Query Through Saved Layouts 
+
+The latest update to the Excel Add-In enables the loading of large
+volumes of output data in a single operation, in the chosen layout or
+format. The user can select previously saved layouts built in the PLEXOS
+Cloud web interface to use in the Excel Add-In.  
+  
+**NOTE: **Output can only be queried from successful Solutions.
+
+  
+To learn more, refer to the detailed article
+on <a href="../../Data/Microsoft_Excel_Add-in.htm"
+target="_blank">Microsoft Excel Add-in</a>.  
+ 
+
+## Solutions Output Analysis
+
+### Filter Solutions by Model name, Status, and Date range 
+
+<div style="left: 20px;top: 1324.49px;">
+
+The **Solutions Panel Filter** has an updated look and feel to let users
+filter Solutions on a more granular basis. It allows you to filter the
+data by Model Name, Specific Status of Solutions (such as BI,
+Congestion, Latest, and Older version), and specific Date range.  
+  
+<img src="../../assets/images/RN_2023/April/Filters.jpg" width="840"
+height="313" alt="Filters" />  
+  
+Learn more about the
+<a href="../../Solutions/Overview__to_the_Enhanced_Solutions_Pane.htm"
+target="_blank">Enhanced Solutions Panel</a>.
+
+</div>
+
+###  
+
+### Properties Panel Enhancements
+
+- #### Transformers and Interfaces on the Properties Panel, Map and Congestion List
+
+<div style="margin-left: 40px;">
+
+In this release, PLEXOS Cloud has added support for Transformers and
+Interfaces in the Properties Panel, Map, and Congestion List. You can
+now view icons on the map that indicate the location of Transformers and
+Interfaces, as shown in the accompanying image.  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+![Properties
+Enhancement](../../assets/images/RN_2023/April/Properties%20Enhancement.jpg)
+
+</div>
+
+ 
+
+<div style="left: 20px;top: 2815.06px;margin-left: 40px;">
+
+Additionally, when there's congestion in the line, the indicator will
+turn red in color.
+
+</div>
+
+<div style="left: 20px;top: 2815.06px;margin-left: 40px;">
+
+  
+**Interface with Congestion** - The image below displays an interface
+icon turning red when there is congestion in the line.
+
+</div>
+
+ 
+
+<div style="left: 20px;top: 2815.06px;margin-left: 40px;">
+
+![Interface](../../assets/images/RN_2023/April/Interface.jpg)
+
+</div>
+
+ 
+
+<div style="left: 20px;top: 2815.06px;margin-left: 40px;">
+
+**Transformer with Congestion** - The image below displays a Transformer
+icon turning red when there is congestion in the line.
+
+</div>
+
+<div style="left: 20px;top: 2815.06px;">
+
+ 
+
+</div>
+
+<div style="left: 20px;top: 2815.06px;margin-left: 40px;">
+
+![Transformer
+Congestion](../../assets/images/RN_2023/April/Transformer%20Congestion.jpg)
+
+</div>
+
+ 
+
+- #### View all Properties for the selected Class on the Map
+
+<div style="left: 20px;top: 3249.08px;margin-left: 40px;">
+
+The Map Properties panel has been enhanced to show all the Objects and
+Properties for the Classes available on the map. You can now see all the
+Properties on both the Map and Grid views. Previously, users could only
+see a set of defined Properties for specific Classes in the Map view and
+all the properties in a Grid view.  
+  
+![Snapshot](../../assets/images/RN_2023/April/Snapshot.jpg)
+
+</div>
+
+<div style="left: 20px;top: 3249.08px;">
+
+ 
+
+</div>
+
+<div style="left: 20px;top: 3249.08px;margin-left: 40px;">
+
+  
+For some of the listed Properties, there are pre-configured
+visualization options that show you that Property in a specific view.
+For example, the screenshot below shows the SRMC and Outage Property
+selected. Red bubbles are shown on the map to visualize the property.:  
+  
+**NOTE:** The dark bubbles represent a grouping of properties. If you
+examine them more closely, you will see the individual property output
+within each group.  
+  
+<img src="../../assets/images/RN_2023/April/Snapshot%20England.jpg"
+width="816" height="510" alt="Snapshot England" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+For the Properties which do not have a pre-configured view, you will see
+these same red bubbles to show the data.
+
+ 
+
+### Output Data Grid Enhancements
+
+- #### Category Column in Output Data Grid
+
+<div style="margin-left: 40px;">
+
+The 'Category' column is now available in the grid for showing the
+category of the selected objects.  The ‘Category’ column will be shown
+in the List view pivot type only.   
+ 
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../../assets/images/RN_2023/April/Category%20Column.jpg"
+width="796" height="498" alt="Category Column" />  
+ 
+
+</div>
+
+- #### Save Output Data Grid Layout with all the selected settings
+
+<div style="margin-left: 40px;">
+
+In a previous release, the ability to save the objects and properties
+selected on the Properties Panel as a Layout has been added to PLEXOS
+Cloud. Now with this release, you can save the Layout with all available
+settings and filter options. This includes saving adjusted column height
+and width, pinned and resized columns, applied sorting/filtering, and
+more.  
+ 
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../../assets/images/RN_2023/April/Generator.jpg" width="797"
+height="406" alt="Generator" />
+
+</div>
+
+ 
+
+- #### Enable Drop Zeros by default
+
+<div style="margin-left: 40px;">
+
+Drop Zeros will now be enabled by default to save the number of records
+loaded at once. It will automatically discard the rows with zero values.
+
+</div>
+
+ 
+
+- #### Default Interval now set to Yearly
+
+<div style="margin-left: 40px;">
+
+The default Period type is now set to ‘Yearly. The grid will now show
+yearly data by default as shown in the image below. You can adjust it
+after the initial query or use a saved Layout.  
+  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+![Period](../../assets/images/RN_2023/April/Period.jpg)
+
+</div>
+
+ 
+
+### Enhancements to BI Reports
+
+<div style="left: 20px;top: 5875.26px;">
+
+We have continued enhancing the BI Reports interface to make it more
+user-friendly. In this release, we have updated the options to Publish
+BI Reports as well as Remove them directly from Solutions Card's Action
+menu. Additionally, support for Monte Carlo Solutions has also been
+implemented.   
+ 
+
+</div>
+
+<div style="left: 20px;top: 5875.26px;margin-left: 40px;">
+
+<img src="../../assets/images/RN_2023/April/Publish%20to%20BI.png"
+width="791" height="378" alt="Publish to BI" />
+
+</div>
+
+<div style="left: 20px;top: 6542.68px;">
+
+  
+Learn More <a
+href="../../Reports/How_BI_Analytics_Dashboard_Enhances_the_Reporting_Experience.htm"
+target="_blank">here</a>  
+ 
+
+</div>
+
+ 
+
+### Ability to Manually Archive/Delete Solutions from the Solutions Card to Manage Storage
+
+Users can now manually Delete and Archive Solutions from the Solutions
+card. This will help users manage storage and eliminate unnecessary
+Solutions so they can focus on the Solutions that matter. Previously,
+only Admins were able to Delete or Archive Solutions from the **Admin \>
+Storage Management** tab.  
+ 
+
+<div>
+
+![Archive
+Delete](../../assets/images/RN_2023/April/Archive%20Delete.jpg)
+
+</div>
+
+  
+Learn more about <a
+href="https://energyexemplar.my.site.com/customers/s/article/Managing-Storage-in-PLEXOS-Cloud"
+target="_blank"><strong></strong></a>[**Managing Storage in PLEXOS
+Cloud**](../../Admin/Managing_Storage.htm)[.](../../Admin/Managing_Storage.htm)
+
+###  Ability to manually Archive a Study from the Study dropdown
+
+<div>
+
+An Admin user or the Study Owner can use the Study dropdown to manually
+Archive a Study and delete its associated Solutions. This option is
+designed to make it faster for users to free up storage space.  
+ 
+
+</div>
+
+<div>
+
+<div>
+
+![Archive](../../assets/images/RN_2023/April/Archive.jpg)
+
+</div>
+
+  
+Learn more about [Managing Storage in PLEXOS
+Cloud.](../../Admin/Managing_Storage.htm)  
+ 
+
+</div>
+
+## Administration (Simulation Management and Storage Management) 
+
+### Renaming the Admin Study Management  tab to Storage Management 
+
+We have renamed the “Study Management” tab as “Storage Management”. This
+change was made to better align the tab name with its actual function.
+
+  
+Please note that this change only affects the name of the tab, and all
+of the features and functionalities within the tab remain the same.  
+  
+<img src="../../assets/images/RN_2023/April/Storage%20Management.jpg"
+width="781" height="363" alt="Storage Management" />
+
+###  Export Storage Data for Studies and Solutions
+
+<div>
+
+We added a new Export icon in the **Admin \> Storage Management** tab
+(Above the Action column). It allows Admins to export the data from the
+grid in either ".csv" or ".xlsx" format. It is helpful to get this data
+to sort filter, group, etc. Also, you can use these data as a backup for
+future reference or can share it within your internal teams for
+analytics purposes.   
+  
+**<span style="font-weight: bold;border-width: none;border-color: #000000;border-left-width: none;border-left-color: #000000;border-top-width: none;border-top-color: #000000;border-right-width: none;border-right-color: #000000;border-bottom-width: none;border-bottom-color: #000000"><img src="../../assets/images/Blue_Book_Closed.gif"
+style="border: none;" data-border="0" /> </span>NOTE**: You must switch
+between the Studies and Solutions tab to export data for each type of
+data.
+
+</div>
+
+  
+<img src="../../assets/images/RN_2023/April/Download.jpg" width="800"
+height="232" alt="Download" />
+
+###  Select more Studies and Solution at once in Storage Management tab 
+
+We have enhanced the Storage Management tab to allow Administrators to
+select up to 10 records (Studies or Solutions) at a time to perform bulk
+Archive, Unarchive, and Delete actions. This is done to save your time
+in performing bulk operations. Previously, the limit was 5 records at a
+time. If you exceed the maximum record selection limit, you will see a
+notification, “Only 10 Studies or Solutions can be selected at a time
+for any bulk action to be performed”. Refer to the image below for more
+understanding.  
+  
+<img src="../../assets/images/RN_2023/April/Select%20Study.jpg"
+width="640" height="465" alt="Select Study" />  
+ 
+
+## Integration and Automation - CLI/API
+
+### CLI Updates
+
+#### Improved Output Messaging
+
+The Command Line Interface (CLI) now provides clearer output messaging
+for the study changeset push command. If no changes are found, the CLI
+will output “Study has no changes to push”. This improves workflows and
+minimizes confusion if you are working with the most up-to-date version
+of your model.  
+  
+The study repair-local command attempts to repair the cloud sync of a
+local study when the data has been corrupted or the study has been
+moved. If you enter the command, and PLEXOS cannot find your database in
+the correct file path and there appears to be no corruption, the
+following message will be output by the CLI:   
+  
+  
+*“The local Study folder for Study Id “studyId” was found in location
+“FilePath”. The Study is an active study in cloud environment and is
+tied to input project file at location “FilePath”. If study is not
+working correctly, recommend using the study delete local command and
+recloning to a new folder, followed by replacing local study data.”*  
+ 
+
+#### New Options and Filtering Capabilities
+
+The **Simulation** list, **Solution** list, and **Study** list commands
+can now list 1000 records. These commands previously only reported '250'
+records each, but the new larger number of records presents users with
+more data that can then be filtered.  
+Two new options have been added to the simulation monitor command:  
+  
+***--Raw*** and ***--Utilization***. The ***--Raw*** option allows you
+to view live updates to the log file, and the ***--Utilization*** option
+updates on resource utilization in addition to outputting the parsed
+step data.The simulation monitor command previously only supported the
+***--StepData*** option.  
+  
+In this release, we have also added more flexibility to the
+"**FileFilter**" property in the SolutionData object by allowing only
+downloading desired files from a solution into a simulation's input
+data. This new feature works by allowing users to specify file name
+patterns to target only specific sets of matching files. For example, if
+a CSVOutput.zip file includes multiple folders with large quantities of
+data, but you only wanted to download the Daily Generator Generation
+files, you could specify the “FileFilter” as “\*Daily/ST
+Generator\*.Generation.csv”. This is especially useful for very large
+outputs where only a small subset of output files are needed.  
+  
+Read more about using the CLI and automating workflows with these new
+features in <a
+href="https://energyexemplar.my.site.com/customers/s/article/Introduction-to-PLEXOS-Cloud-CLI"
+target="_blank"><strong></strong></a>[**Introduction to the PLEXOS Cloud
+Toolkit
+(CLI)**](../../CLI/CLI_Toolkit.htm)[**.**](../../CLI/CLI_Toolkit.htm)  
+ 
+
+### API Updates
+
+#### Changes to Parquet Files 
+
+With this release, the partitioned Data Parquet files will pack multiple
+“seriesIds” (one or more) within a row group for all new solutions
+produced.  Earlier, each “seriesId” data was packed in a one-row group.
+The "info" data will now have “1:N” relation between
+“seriesId:rowgroupId”, instead of 1:1.   
+  
+ 
+
+## Additional Improvements and Bug Fixes
+
+In this release, we have continued to make improvements to the PLEXOS
+Cloud, with a focus on enhancing the user experience, stability, and
+performance.   
+  
+As part of these efforts, we have improved the usability of **Solutions
+Reports** by retaining Report selections when users switch between
+different Solutions.   
+  
+We have also added horizontal scroll arrows for **KPI Metrics cards** on
+the **Simulation Management page**, specifically on the tabs mentioned
+below: 
+
+- Admin \> Simulation Management 
+- Username \> Simulation Management 
+- Simulations (within a Study)
+- Admin \> Storage Management tab 
+
+You can use these arrows to view hidden metrics cards in the list and
+can easily navigate to the required metric.   
+  
+<img src="../../assets/images/RN_2023/April/Status%20Bar.jpg"
+width="741" height="76" alt="Status Bar" />  
+    
+The **Properties panel** now includes an indeterminate checkbox, which
+shows a partial selection of both properties and objects. This
+enhancement allows users to more easily identify which properties have
+selected fields.  
+ 
+
+## Announcements
+
+<div style="left: 20px;top: 6542.68px;">
+
+PLEXOS Cloud Help Center has undergone a significant update and now
+features a new look and feel. The changes aim to provide a more
+user-friendly experience for our valued customers, with improved
+navigation and accessibility features. If you have any feedback or
+encounter any issues while using the Help Center, please reach out to
+our **Support Team.  
+  
+NOTE: **The Knowledge Article search feature is currently unavailable
+while we work to build an even better search experience.  
+  
+<img src="../../assets/images/RN_2023/April/Announcement.jpg"
+style="cursor: nwse-resize;" width="439" height="424"
+alt="Announcement" />
+
+</div>
+
+    
+ 

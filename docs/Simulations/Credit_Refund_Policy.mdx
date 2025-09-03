@@ -1,0 +1,414 @@
+# Credit Refund Policy
+
+Table of Contents
+
+1.  [Overview](#1)
+2.  [Scenarios Where a Credit Refund Will Be Issued](#2)
+3.  [Scenarios Where a Credit Refund Will Not Be Issued](#3)
+4.  [Credit Refund Process](#4)
+    - [Before Raising the Support Ticket](#4.1)
+    - [Support Ticket Information](#4.2)
+    - [investigation and Refund Process](#4.3)
+    - [Examples of Issues Resulting in Refund or Non-Refund](#4.4)
+5.  [Best Practices to Avoid Non-Refundable Failures](#5)
+6.  [Disclaimer](#6)
+
+ 
+
+## 1. Overview
+
+Credits are consumed when you Run Models and the amount consumed depends
+on the selected Virtual Machine (VM) configuration and the resources
+required for the Simulation.  
+  
+The Credit Refund Policy outlines the specific conditions under which
+Energy Exemplar will issue Credit refunds, and it also provides clarity
+on the circumstances where Credit refunds will not be granted. When
+eligible, you will receive refunds for the Credits consumed during
+failed Simulations due to PLEXOS bugs or engine issues. By following
+these guidelines, you can prevent avoidable failures and optimize your
+Simulation configurations.
+
+ 
+
+------------------------------------------------------------------------
+
+## 2. Scenarios Where a Credit Refund Will Be Issued 
+
+Energy Exemplar offers Credit refunds in the following scenarios: 
+
+ 
+
+- **System Failure Scenarios:** If the Virtual Machines (VMs) running
+  the Simulations become unavailable due to failures in hardware,
+  networking, or other cloud infrastructure issues, the system will
+  automatically re-run the Simulation on a new VM. In this case, the
+  system will automatically refund the Credits consumed for the failed
+  Simulation to your tenant. 
+    
+- **PLEXOS Cloud Bugs or Engine Issues:** If any Simulation fails due to
+  a PLEXOS Cloud bug or an engine issue, Energy Exemplar will refund the
+  Credits consumed for that Simulation upon confirmation of the issue
+  through the Energy Exemplar support team. 
+    
+- **Refunds for First-Time Failures:** If you are aware of or notified
+  about a PLEXOS Cloud bug or an engine issue, have an open support
+  ticket, or continue running a Simulation after multiple failures on
+  the same configuration, a Credit refund will only be issued for the
+  first failed Simulation. Any additional attempts to Run the Simulation
+  with the same or a different Model using the same configuration,
+  without addressing the known issue, will not qualify for a refund. 
+    
+- **ETL Failures and Data Issues: **If a **Simulation completes
+  successfully** but fails during the **ETL (Extract, Transform, Load)**
+  process due to **data issues** or **ETL-related failures,** a
+  **partial credit refund** will be issued for the **ETL step only,**
+  not for the entire Simulation.
+  -   
+  - **ETL is an optional step** and can be re-executed using CLI without
+    running the full simulation again.
+      
+  - Since **ETL is a post-processing step,** it is recommended to** Run
+    a single Simulation first,** validate the Parquet file, and ensure
+    all configurations are correct before executing additional
+    simulations.
+
+ 
+
+For the Credit Refund process, you must raise a support ticket and
+contact the Energy Exemplar support team with details on the impacted
+Simulation, except in first scenario 2.1, where the Credits are
+automatically refunded by the system. 
+
+------------------------------------------------------------------------
+
+## 3. Scenarios Where a Credit Refund Will Not Be Issued 
+
+Energy Exemplar will not issue a Credit Refund in the following
+cases:   
+   
+The errors that caused the Simulation failure are generally listed in
+the respective **Log Files** or **Simulation Messages** of the failed
+Simulation. Refer to section 4.B.2 for the steps for accessing the
+Simulation Messages and Log Files.   
+ 
+
+1.  **Out-of-Memory Issues:** If a Simulation fails due to insufficient
+    memory, such as running a high-memory Model on a low-memory VM, the
+    failure is a configuration issue. Energy Exemplar will not issue a
+    Credit Refund in this case. 
+      
+2.  **Insufficient Core Allocation:** If a Simulation fails due to
+    insufficient cores allocated to the VM, Energy Exemplar will not
+    issue a Credit Refund. This issue stems from misconfiguration rather
+    than a fault with the system. 
+      
+3.  **Low Disk Space:** If a Simulation fails due to Low Disk space,
+    such as running a Model with a Low Disk VM, the failure is a
+    configuration issue. Energy Exemplar will not issue a Credit Refund
+    in this case. 
+      
+4.  **Infeasibility Issues:** If a Simulation fails due to
+    Modeling-related issues such as incorrect inputs or conflicting
+    constraints, etc., which may cause infeasibility in your Simulation.
+    Energy Exemplar will not issue a Credit Refund in this case.
+      
+5.  **Validation Issues:** If the Simulation fails due to Modeling
+    issues such as mismatches between the planning and chronological
+    horizon, duplicate data, missing supporting data files, or other
+    validation errors, Energy Exemplar will not issue a Credit refund.
+     These failures result from configuration or data errors within the
+    Model and fall outside the scope of refundable scenarios. 
+      
+6.  **Known Engine Issues or Multiple Failures:**  If you continue to
+    Run a Simulation on the same configuration after multiple failures
+    or if there is an open support ticket related to an engine issue,
+    Energy Exemplar will not issue a Credit refund for these subsequent
+    failed Simulations. A refund will only be provided for the first
+    failed Simulation, and further failures due to repeated attempts on
+    the same configuration will not qualify for the Credit refund. 
+      
+7.  **Version Mismatch:** If a bug has been fixed in the latest version
+    of PLEXOS but you are running an older version of the software and
+    encounter the same issue, Energy Exemplar will not issue a Credit
+    refund. It is important to update to the latest version of PLEXOS to
+    avoid known issues that have already been resolved.
+
+------------------------------------------------------------------------
+
+## 4. Credit Refund Process 
+
+Before proceeding with a refund request, it’s essential to follow a
+clear process to ensure the issue qualifies for a refund.
+
+### \[A\] Before Raising the Support Ticket 
+
+ Before creating a support ticket, follow these steps to identify
+whether your issue qualifies for a refund or not: 
+
+ 
+
+1.  **Check the Log file or Simulation Messages:** Review the log file
+    or error messages to identify the cause of the failure. Ensure the
+    issue aligns with scenarios that qualify for a refund. 
+      
+2.  **Review the known refund scenarios:** Compare your issues with the
+    scenarios listed in this policy to determine whether the failure
+    qualifies for a refund or not. 
+      
+3.  **Ensure proper resource allocation:** Confirm that the
+    configuration used for the Simulation was allocated with sufficient
+    memory, CPU cores, and disk space to avoid issues related to
+    out-of-memory errors, insufficient core allocation, or low disk
+    space, which are non-refundable scenarios. 
+
+ 
+
+Once you’ve completed this checklist, you can proceed with raising a
+support ticket if the issue qualifies for a refund. 
+
+ 
+
+### \[B\] Support Ticket Information
+
+To initiate the refund process, you must raise a support ticket and
+provide the following information:
+
+ 
+
+ Before creating a support ticket, follow these steps to identify
+whether your issue qualifies for a refund or not: 
+
+ 
+
+1.  **Model Name:** Model name of the Failed Simulation. 
+      
+
+2.  **A brief description of the issue:** Include a clear and concise
+    summary of the problem encountered during the Simulation. The errors
+    that caused the Simulation failure are generally listed in the
+    respective Log Files or Simulation Messages of the failed
+    Simulation.   
+     
+
+    Refer to the following steps to view the Log Files or Simulation
+    Messages: 
+
+     
+
+    1.  Navigate to the **Simulations** page. 
+          
+    2.  Go to the **Simulation History** table and locate the failed
+        Simulation.  
+          
+    3.  Click on the **Kebab Menu** (three-dot option) and select
+        **Simulation Messages.**  OR  Click on the **Kebab Menu**
+        (three-dot option) and select **Download Artifacts** to view and
+        download the Solution Log file.   
+          
+        Refer to the following GIF for an example of the **Simulation
+        Messages:**  
+        <img
+        src="../assets/images/Credit%20Refund%20Policy/Simulation%20Messages.gif"
+        width="934" height="461" />  
+          
+        Refer to the following screenshot for an example of the ****Log
+        File:**  
+        <img src="../assets/images/Credit%20Refund%20Policy/Log%20Files.png"
+        width="933" height="465" />**
+
+      
+
+3.  **The log file for the impacted Simulation:** The log file
+    containing the error details from the failed simulation. Refer to
+    the above point 1 to download the Log Files for the failed
+    Simulation.   
+     
+
+4.  **Simulation Diagnostics:** Include the Study ID, Simulation ID,
+    Execution ID, Changeset ID, and other relevant details present in
+    the Simulation Diagnostic.    
+       
+    First, ensure that you have enabled **Diagnostic** from the
+    **Preferences** page. If not, follow these steps to enable the
+    Diagnostic for your Simulations:   
+      
+    Refer to the following steps to view the Log Files or Simulation
+    Messages: 
+
+     
+
+    1.  Go to your **Profile Name** and select **Preferences. **
+          
+    2.  Scroll down and locate the **Diagnostic** section. 
+          
+    3.  Set the **Diagnostic** option to **Yes.**  
+          
+        <img src="../assets/images/Credit%20Refund%20Policy/Preferences.png"
+        width="933" height="465" />
+
+ 
+
+After enabling Diagnostic, follow these steps to view the Diagnostic for
+your failed Simulations.
+
+ 
+
+1.  Navigate to the **Simulations** page.
+      
+2.  Go to the **Simulation History** table and locate the failed
+    Simulation.
+      
+3.   Click on the **Kebab Menu** (three-dot option) and select
+    **Diagnostic.**  
+      
+    <img
+    src="../assets/images/Credit%20Refund%20Policy/Viewing%20Dignostic.gif"
+    style="cursor: nwse-resize;" width="888" height="436" />
+
+ 
+
+5.  ** Database details:** Provide information about the database
+    associated with the Simulation, such as the XML and supporting CSV
+    files, to help recreate the issue. These files can be found in your
+    local directory where the Study is located. Ensure that you attach
+    these files when submitting your support ticket to facilitate the
+    investigation.
+
+      
+
+6.  **Virtual Machine details:** The specifications and configuration of
+    the VM used to Run the Simulation, such as **Engine Version** and
+    **VM Type** \[2 Core - 16 GB - 120 GB Disk\]. You can view these
+    details in the Simulation History table on the Simulations page as
+    shown in the screenshot below:  
+      
+    <img
+    src="../assets/images/Credit%20Refund%20Policy/CPU%20and%20Version%20Details.png"
+    width="981" height="480" />
+
+### \[C\] Investigation and Refund Process
+
+Once the support ticket is raised, the following process will take
+place:
+
+ 
+
+1.  The Support Representative will coordinate with Energy Exemplar's
+    Development team to investigate the issue.
+      
+2.  If the Development team confirms that the issue is related to a
+    PLEXOS Engine bug, or a PLEXOS Cloud bug, Energy Exemplar will
+    refund the Credits consumed for that Simulation.
+      
+3.  If the Development team determines that the issue is related to
+    Modeling errors and not a PLEXOS Engine or PLEXOS Cloud issue, no
+    refund will be provided.
+
+ 
+
+### \[D\] Examples of Issues Resulting in Refund or Non-Refund
+
+This section provides a typical example of scenarios where Credits were
+refunded or not refunded after investigation. The error details will be
+mentioned in the Simulation Messages or the Log Files of the failed
+Simulation. Refer to section 4.2.2 for the steps for accessing the
+Simulation Messages and Log Files.
+
+ 
+
+1.  **Example: Stack Trace Issue \[Credits Refunded Upon
+    Investigation\]**  
+      
+    In this case, a refund was issued because the failure was caused by
+    a PLEXOS engine bug. After investigation, the root cause of the
+    error was identified, and the Credits consumed were refunded to the
+    tenant.  
+      
+    Refer to the following Log File screenshot for an example of the
+    stack trace issue:  
+    <img
+    src="../assets/images/Credit%20Refund%20Policy/Stack%20Trace%20Error%202.png"
+    width="954" height="492" />
+      
+
+2.  **Example: Out-of-Memory Issue \[Credits Not Refunded Upon
+    Investigation\]**
+
+      
+    The simulation failed due to insufficient memory allocation. The
+    User used a low-memory VM to Run a high-memory Model, resulting in a
+    non-refundable failure.
+
+    Refer to the following screenshot from the Simulation Messages for
+    an example of the out-of-memory issue:  
+    <img
+    src="../assets/images/Credit%20Refund%20Policy/Out%20of%20Memory%20Issue.png"
+    style="cursor: nwse-resize;" width="954" height="492" />
+
+      
+
+3.  **Example: Validation Issue \[Credits Not Refunded Upon
+    Investigation\]**
+
+      
+    In this case, the Simulation failed due to validation error.  After
+    investigation, the root cause of the error was identified as Local
+    setting mismatch, hence this case falls under the non-refundable
+    scenario.  
+    <img
+    src="../assets/images/Credit%20Refund%20Policy/Validation%20Error%20-%20Local%20Setting%20Mismatch.png"
+    width="954" height="492" />
+
+ 
+
+------------------------------------------------------------------------
+
+## 5. Best Practices to Avoid Non-Refundable Failures 
+
+Refer to the following best practices to minimize the Simulation
+failures that are not eligible for Credit refunds:
+
+ 
+
+1.  **Ensure Adequate Resource Allocation:** Before running a
+    Simulation, analyze the Model and select the correct engine version
+    and VM type with sufficient memory, CPU cores, and disk space. By
+    choosing resources that meet your Model’s requirements, you can
+    avoid common issues such as out-of-memory errors or insufficient
+    core allocation.
+      
+2.  **Avoid Configuration Errors:** Review the Model configuration
+    carefully to avoid infeasibility and validation errors. Double-check
+    all inputs, constraints, and settings to ensure that they are
+    aligned with the Simulation's requirements. Proper configuration
+    reduces the risk of errors that lead to non-refundable Simulation
+    failures.
+      
+3.  **Run a Small Test Simulation:** As a best practice, Run a small
+    test Simulation before enqueuing a large one. This allows you to
+    understand the memory usage and potential issues before committing
+    to a larger Run. By doing so, you can reduce the risk of consuming
+    excessive Credits due to configuration errors or resource
+    limitations.
+
+ 
+
+------------------------------------------------------------------------
+
+## 6. Disclaimer
+
+The scenarios outlined in this Credit Refund Policy are not exhaustive.
+Energy Exemplar reserves the right to evaluate each case on an
+individual basis. Refund eligibility for Simulations not explicitly
+covered in this policy will depend on further investigation and the
+specific circumstances surrounding the failure. 
+
+ 
+
+The final decision regarding the Credit refunds will be determined after
+a thorough review by the Energy Exemplar support and development
+teams.  
+ 
+
+------------------------------------------------------------------------

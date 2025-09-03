@@ -1,0 +1,744 @@
+Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">March 06, 2025</span>
+
+# January 2025 Release Notes
+
+# Highlights of the January 2025 Release:
+
+<span style="text-decoration:underline;"><span style="font-size: 20px; font-weight: bold;">Features
+and
+Enhancements</span><span style="font-weight:bold;font-size:20px"></span></span>
+
+[PLEXOS Intelligence](#1)
+
+1.  Save Time and Analyze Solutions with PLEXOS Intelligence Chat
+    Assistant
+
+ 
+
+[Solution Output Analysis (Map, Grid, and Solution Reports)](#2)
+
+2.  Improved Search Behavior on the Maps Tab
+
+ 
+
+[Model Execution](#3)
+
+3.  Maximize Grid View with Collapsible Plot in Simulation Analytics 
+4.  Extended Support for OData Resource Metrics
+5.  Improved Clarity for Solution Selection in the Run Configuration
+    Panel 
+
+ 
+
+[Administration (Simulation Management and Storage Management)](#4)
+
+6.  Enhanced Credit Tracking with Simplified Metrics and Transaction
+    View 
+
+ 
+
+[Integration and Automation - CLI/API](#5)
+
+7.  Introducing the Critical Electrical Infrastructure Information
+    (CEII) Role: Enhanced Security and Access Control in
+    CLM<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span>
+8.  Enhanced User Information Access via PLEXOS Cloud CLI
+
+ 
+
+[Marketplace](#6)
+
+7.  Expanded Playbook Details for Better Marketplace Navigation 
+
+ 
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span>
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">Announcements</span></span>
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span>
+
+[User Announcements](#7)
+
+9.  Ensure Session Refresh After CLI Upgrade 
+10. Important Update on Parquet File Compatibility 
+
+ 
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span>
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">Additional
+Improvements and Bug Fixes</span></span>
+
+[Additional Improvements and Bug Fixes](#8)
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span>
+
+11. Improved Run Button Functionality in the Configuration Panel
+12. Upgrade to .NET8 for Faster, Safer CLI
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span>
+
+ 
+
+------------------------------------------------------------------------
+
+## PLEXOS Intelligence
+
+### \[1\] Save Time and Analyze Solutions with PLEXOS Intelligence Chat Assistant 
+
+The PLEXOS Intelligence feature initially launched in **August 2024,**
+is now available to all users with an enhanced and intuitive user
+interface.   
+   
+PLEXOS Intelligence is an innovative AI-driven chat assistant designed
+to simplify and enhance your interaction with Solutions and
+PLEXOS-related queries. This tool provides data-driven insights in text,
+grid, or chart formats and includes direct links to the Output Grid tab
+for deeper analysis. 
+
+ 
+
+With PLEXOS Intelligence, you can ask questions related to the Solution
+data or general PLEXOS queries such as: 
+
+ 
+
+- What is the offtake for fuel?  
+- What is the production for emissions?  
+- What’s the difference between the MT and ST phases?  
+- What is the Parquet File Format? 
+
+ 
+
+The new **PLEXOS Intelligence Widget** is accessible from all pages of
+the PLEXOS Cloud, allowing you to access the information wherever you
+need it. You can select from predefined questions or enter custom
+queries to receive tailored responses that streamline your workflow and
+decision-making.   
+   
+<img
+src="../../assets/images/RN_2025/January%202025/Team%20Woodpeckers/PLEXOS%20Intelligence.gif"
+width="1030" height="500" />
+
+ 
+
+#### ➤ Key Benefits for Simulate Tier Users 
+
+Simulate tier users have access to the following features: 
+
+ 
+
+1.  **Accessible Across All Pages:** The PLEXOS Intelligence Widget is
+    available on every page of the PLEXOS Cloud, ensuring convenience
+    and accessibility at any time. 
+      
+2.  **Predefined and Custom Questions:** Choose from suggested
+    predefined questions or enter custom queries to access specific
+    information quickly. 
+      
+3.  **General Q&A Support:** The assistant supports a variety of general
+    queries related to PLEXOS, enhancing your understanding of the
+    platform and its features, such as; 
+    - How to Run a Model? 
+    - What is the Parquet file format? 
+
+      
+4.  **Integrated Help Center Documentation Links:** When you ask any
+    general questions related to the PLEXOS platform, PLEXOS
+    Intelligence provides answers that include direct links to the
+    relevant Help Center documentation. 
+
+   
+This integration ensures that you have immediate access to detailed
+resources, enabling you to explore topics more thoroughly and
+independently to improve your overall PLEXOS experience.    
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" />NOTE:**** Simulate
+tier users cannot query Solution-specific outputs. These capabilities,
+such as Solution data and congestion analysis, are exclusive to
+Analytics tier users. 
+
+ 
+
+#### ➤ Key Benefits for Analytics Tier Users  
+
+Analytics tier users enjoy all the benefits available to Simulate tier
+users, plus the following advanced capabilities: 
+
+ 
+
+1.  **Congestion Analysis Query Support:** PLEXOS Intelligence supports
+    queries related to Congestion Analysis. You can inquire about
+    specific congestion details for particular dates and times, such
+    as: 
+    - What are the top 5 lines by hours congested? 
+    - Provide the congestion status for XX line at XX time on XX date. 
+
+      
+2.  **Actionable Recommendations:**
+    - **To reduce Congestion:** After querying the initial congestion
+      data from PLEXOS Intelligence, you can leverage the actionable
+      recommendations received from PLEXOS Intelligence to reduce
+      congestion by adjusting generator injections on congested lines. 
+    - **To Reduce Emission:** For Model with the Emission property
+      enabled, PLEXOS Intelligence offers prompts to view
+      recommendations for reducing emissions from generators. This
+      feature suggests a list of generators contributing to congestion
+      and ranks them based on their emissions. 
+
+      
+3.  **What If Analysis:** After receiving congestion reduction
+    recommendations, the “What If” feature allows you to simulate the
+    impact of applying these strategies. This allows you to test
+    recommendations and visualize how changes will affect the broader
+    system before implementation. 
+      
+4.  **Data Presentation:** Responses are presented in a grid, chart, or
+    text format, with direct links to the Output Grid tab for further
+    exploration. 
+
+ 
+
+PLEXOS Intelligence streamlines your workflow by reducing the time spent
+navigating through data grids and tabs. It empowers you to ask targeted
+questions, gain insights, and identify areas requiring further analysis.
+ 
+
+ 
+
+Learn more about PLEXOS Intelligence capabilities in the detailed PLEXOS
+Intelligence help article. 
+
+ 
+
+******<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" />NOTE:******  This
+applies to both **Simulate** & **Analytics **Tier customers. 
+
+------------------------------------------------------------------------
+
+## Solution Output Analysis (Map, Grid and Solution Reports)
+
+### \[2\] Improved Search Behavior on the Maps Tab 
+
+The **Search** functionality on the **Maps** tab under the **Solutions**
+page is now updated to provide a smoother and more intuitive user
+experience. 
+
+ 
+
+With this update, when the map zooms into a searched object, other
+objects on the map will remain visible. Once you zoom out, the entire
+map view, including all objects, is restored, allowing for uninterrupted
+exploration and analysis. 
+
+ 
+
+This enhancement ensures that you can seamlessly navigate between
+searched objects and other elements on the map, removing previous
+limitations and improving your ability to analyze spatial relationships
+effectively. 
+
+## <img
+src="../../assets/images/RN_2025/January%202025/Team%20Canary/Search%20Function.gif"
+width="1028" height="497" />
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" />NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+## Model Execution
+
+### \[3\] <span contrast="none"><span ccp-parastyle="heading 1">Maximize Grid View with Collapsible Plot in Simulation Analytics</span></span><span ccp-props="{&quot;134245418&quot;:true,&quot;134245529&quot;:true,&quot;201341983&quot;:0,&quot;335559738&quot;:200,&quot;335559740&quot;:276}"> </span>
+
+<span contrast="none"></span><span ccp-props="{}"> </span><span contrast="none">The
+Simulation Analytics page, introduced in October 2024, provides a
+comprehensive, real-time overview of all simulations running across your
+tenant. It streamlines the way you manage and monitor simulations by
+consolidating critical data into a single, user-friendly
+interface.</span><span ccp-props="{}"> </span>
+
+<span contrast="none"></span><span ccp-props="{}"> </span>
+
+<span contrast="none">This release introduces a collapsible plot feature
+that allows you to hide sections like
+</span>**<span contrast="none">General
+Stats</span><span contrast="none"> and
+</span><span contrast="none">Simulation Triggered
+Stats</span>**<span contrast="none">**,** creating a larger space for
+the </span><span contrast="none">Grid View.</span><span contrast="none">
+This enhancement improves usability and offers a more focused analysis
+experience by maximizing the Grid View
+area.</span><span ccp-props="{}"> </span>
+
+<span contrast="none"></span><span ccp-props="{}"> </span>
+
+<span contrast="none">Refer to the following GIF for an
+example:</span><span ccp-props="{}"> </span>  
+  
+<img
+src="../../assets/images/RN_2025/January%202025/Team%20Thunderbird/Simulation%20Analytics.gif"
+width="1033" height="498" />
+
+ 
+
+Learn more about these metrics in the detailed [Simulation
+Analytics](../../Simulation_Analytics/Simulation_Analytics.htm) help
+article.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: ****This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[4\] Extended Support for OData Resource Metrics 
+
+This release extends support for **OData,** a standardized protocol for
+querying and retrieving data, to include detailed Simulation **Resource
+Metrics.** By leveraging OData, you can efficiently access, filter, and
+analyze Simulation data using a structured and scalable approach. 
+
+ 
+
+With the enhanced OData ResourceMetrics endpoint, you can now access
+critical Simulation information such as: 
+
+- **CpuAverage** and **CpuMax **
+- **MemoryAverage** and **MemoryMax **
+- **UsedSpaceInMB, AvailableSpaceInMB,** and **TotalSpaceInMB **
+
+  
+As part of this enhancement, the previous method of parsing resource
+metrics from the **Messages** endpoint will be deprecated, and the new
+**ResourceMetrics** implementation will be deployed after January 2025
+Release. This ensures a more streamlined and performance-driven approach
+to accessing simulation metrics. 
+
+#### **➤ Usage Examples **
+
+1.  Previous Method Command (Parsing from Messages - Not Recommended): 
+    - **Command:**
+      {{SimApi}}/1.0/odata/simulations?\$top=20&\$expand=Messages 
+    - **Result: **  
+      ![](../../assets/images/RN_2024/Dec%202024%20Release%20SS/Team%20Thunderbird/Old%20Method.png)
+
+      
+2.  New Method Command (Using ResourceMetrics - Recommended): 
+    - **Command:**
+      {{SimApi}}/1.0/odata/simulations?\$top=20&\$expand=ResourceMetrics 
+    - **Result:**  
+      ![](../../assets/images/RN_2024/Dec%202024%20Release%20SS/Team%20Thunderbird/New%20Method.png)
+
+#### Key Benefits of the New Method 
+
+- **Improved Performance:** Directly querying Resource Metrics
+  eliminates the overhead associated with parsing data from the Messages
+  endpoint, ensuring faster response times. 
+    
+- **Enhanced Insights:** Gain structured access to detailed metrics such
+  as memory usage, CPU performance, and storage capacity, enabling more
+  informed analysis. 
+    
+- **Tailored for Automation Analysts:** This enhancement is particularly
+  beneficial for automation analysts and clients who rely on automated
+  workflows. The streamlined method supports faster, more efficient data
+  retrieval for seamless integration into automation pipelines. 
+
+ 
+
+This enhancement improves usability and scalability, allowing you to
+seamlessly retrieve simulation resource metrics for better simulation
+performance monitoring and resource allocation. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: ****This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[5\] Improved Clarity for Solution Selection in the Run Configuration Panel 
+
+The **Select Solution** option in the **Solution Chaining** section of
+the **Run Configuration Panel** now includes a clear indication when no
+Solutions are available for selection for the respective Simulation. 
+
+ 
+
+The** Solution Chaining** section allows you to use Solutions from other
+Models as input for your current Model.  
+
+ 
+
+If no Solutions are available for the selected Simulation, the **Select
+Solution** option will be disabled, and a warning statement will appear
+as:   
+ 
+
+- **No Solutions Available for the selected Simulation. **
+
+ 
+
+This enhancement ensures that there is no ambiguity about the absence of
+available Solutions, streamlining the configuration process and
+providing a clearer user experience. 
+
+ 
+
+Refer to the following GIF for an example: 
+
+<img
+src="../../assets/images/RN_2025/January%202025/Team%20Thunderbird/Solution%20Chaining.gif"
+width="1031" height="494" />
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: ****This
+applies to both **Simulate** and **Analytics** tier customers.
+
+ 
+
+------------------------------------------------------------------------
+
+## Administration
+
+### \[6\] <span contrast="none"><span ccp-parastyle="heading 1">Enhanced Credit Tracking with Simplified Metrics and Transaction View </span></span><span ccp-props="{&quot;134245418&quot;:true,&quot;134245529&quot;:true,&quot;201341983&quot;:0,&quot;335559738&quot;:200,&quot;335559740&quot;:276}"></span>
+
+The **Administration \> Usage** page now offers a more organized and
+insightful view of Credit usage to support proactive Credit management
+and informed decision-making. This update provides Admins with a clear
+overview of Credit allocation, usage, and balance, making it easier to
+optimize Credit utilization and anticipate future needs. 
+
+<img
+src="../../assets/images/RN_2025/January%202025/Updated%20Harrier/Updated%20Harrier/Usage%20Page.png"
+width="1040" height="495" />
+
+ 
+
+Below are some key changes introduced in the Usage page: 
+
+#### \[A\] Credits Usage Metrics  
+
+The top section of the **Usage** page now features key metrics that give
+Admins immediate visibility into Credit allocation and consumption
+details, empowering better monitoring and forecasting. Refer to the
+following screenshot for more understanding:   
+  
+<img
+src="../../assets/images/RN_2025/January%202025/Updated%20Harrier/Updated%20Harrier/Usage%20Mterics%20(1).png"
+width="1015" height="150" />
+
+#### \[B\] Updated Transactions Tab 
+
+The **USAGE** and **TRANSACTION HISTORY** tabs have been merged and
+renamed **TRANSACTIONS**. This new tab provides you with the Credit
+usage and transaction-related details in one place, making it easier to
+track current transaction activity. 
+
+<img
+src="../../assets/images/RN_2025/January%202025/Updated%20Harrier/Updated%20Harrier/Transactions%20Tab.png"
+width="1013" height="150" />
+
+#### \[C\] Export Data 
+
+The **Export** icon now enables you to access historical data for your
+tenant's credit utilization. You can select from predefined date ranges,
+including 3 months, 6 months, 9 months, or the past year, or specify a
+custom date range to retrieve data up to one year. The data will be
+exported in .CSV format only. 
+
+<img
+src="../../assets/images/RN_2025/January%202025/Harrier%20Team/Harrier%20Team/Export%20Icon.png"
+width="1014" height="149" />
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: **This
+change is applicable for **Credit-based** customers only.   
+ 
+
+------------------------------------------------------------------------
+
+## Integration and Automation - CLI/API
+
+### \[7\] Introducing the Critical Electrical Infrastructure Information (CEII) Role: Enhanced Security and Access Control in CLM
+
+The Central License Manager (CLM) now includes a **CEII** role in the
+**Add Users** panel. This enhancement provides greater security and
+flexibility by enabling authorized users to access and view
+CEII-sensitive data, such as Playbooks and Reports available in the
+Marketplace. 
+
+ 
+
+This CEII role is available only for the following Licenses: 
+
+- Analyst 
+- Editor 
+- PLEXOS Cloud Analyst 
+- Reviewer 
+- Executive 
+
+<img
+src="../../assets/images/RN_2025/January%202025/Sarus%20Team/Sarus%20Team/CEII%20Role%20Type.png"
+width="330" height="525" />
+
+#### ➤ Key Benefits 
+
+- **Enhanced Security:** Restricts access to critical CEII data,
+  ensuring compliance and data protection. 
+    
+- **Improved Collaboration:** Empowers authorized users with the
+  resources needed for effective decision-making. 
+    
+- **Customizable Access Control:** Enables Admins to assign roles to
+  users individually, tailoring permissions to organizational needs. 
+
+#### ➤ Role Assignment 
+
+Tenant Admins can assign the CEII role by navigating to: 
+
+- **Central License Manager \> Users page \> Add New Users panel \> Add
+  Roles dropdown. **
+
+<img
+src="../../assets/images/RN_2025/January%202025/Sarus%20Team/CEII%20Role%20in%20CLM.png"
+width="1038" height="496" />  
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE:**** This
+applies to both **Simulate** and **Analytics** tier customers. 
+
+ 
+
+Learn more about the CEII role in the detailed [Central License Manager
+(CLM)](../../Admin/Central_License_Manager_(CLM).htm) article. 
+
+------------------------------------------------------------------------
+
+### \[8\] Enhanced User Information Access via PLEXOS Cloud CLI
+
+Managing a large number of users in PLEXOS Cloud has become
+significantly easier with an enhancement to the **pxc environment
+list-users** command in the Command Line Interface (CLI). Previously,
+this command only provided limited user information, such as names,
+email addresses, and User IDs. With the latest update, you can now
+access detailed user data programmatically, offering parity with the
+information available in the PLEXOS Cloud and Central License Manager
+(CLM).   
+  
+<img
+src="../../assets/images/RN_2025/January%202025/Flamingo/List%20Users.png"
+width="499" height="263" />
+
+#### ➤ Key Benefits 
+
+- **Expanded Command Output :** The pxc environment list-users command
+  now retrieves detailed user information. 
+    
+- **Detailed User Insight:** In addition to the current subset (Name,
+  Email Address, and User ID), the CLI provides: 
+  - User role assignments 
+  - License Type and Status (Active or Inactive) 
+  - Last usage details of PLEXOS 
+
+    
+- **Data Parity with PLEXOS Cloud or CLM:** The enhanced pxc environment
+  list-users command provides the same detailed user information
+  available in the CLM. This includes data from the CLM/Users table
+  (e.g., roles, license types, and statuses) and, in the future, the
+  upcoming CLM/Usage table (For example, user activity and last usage
+  details). 
+
+ 
+
+This enhancement streamlines user management by allowing you to access
+comprehensive user data in a single command programmatically. With
+detailed insights into roles, licenses, and usage activity, you can save
+time, reduce manual effort, and optimize license management, all
+directly from the CLI. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE:**** This
+applies to both **Simulate** and **Analytics** tier customers. 
+
+ 
+
+Learn more about accessing user information in the detailed [Command
+Line Interface (CLI)](../../CLI/CLI_Toolkit.htm) article. 
+
+------------------------------------------------------------------------
+
+## Marketplace
+
+### \[9\] Expanded Playbook Details for Better Marketplace Navigation 
+
+The **PLEXOS Cloud Marketplace** now includes a dedicated **Details
+Page,** providing a more comprehensive view of Playbook details. This
+new page is designed to offer detailed insights into **Playbooks,
+Reports, Templates, and Tools, i**mproving the overall user experience
+for navigating the Marketplace. 
+
+ 
+
+To access this **Details** page on the Marketplace, click the **Learn
+More** button available on each card for Playbooks, Reports, Templates,
+and Tools. 
+
+<img
+src="../../assets/images/RN_2025/January%202025/Team%20Kestrels/Marketplace%20-%20Learn%20More.png"
+width="1025" height="496" />
+
+ 
+
+The enhanced Details Page provides a larger, more organized space to
+view detailed Playbook information, making it easier to understand and
+interact with the content.  
+
+#### ➤ Key Features of the Details Page 
+
+- **Playbook Details:** View important information such as Playbook
+  Name, Version Number, Release Date, Publisher Date, and Visibility
+  Level. 
+    
+- **Feedback Option:** Share your feedback directly from the details
+  page for better collaboration. 
+    
+- **Release Notes:** Access and download detailed release notes to stay
+  informed about updates and changes. 
+    
+- **Miscellaneous Files Section:** Explore additional attachments and
+  resources related to the Playbook. 
+    
+- **Other Actions:** View key engagement metrics such as the number of
+  likes and the total number of times the Playbook has been copied. 
+
+ 
+
+Refer to the following GIF to view the Details page:
+
+ 
+
+<img
+src="../../assets/images/RN_2025/January%202025/Team%20Kestrels/Homepage.gif"
+width="1029" height="500" />
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" />NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+## User Announcements
+
+### \[11\] Ensure Session Refresh After CLI Upgrade 
+
+After upgrading the CLI, please log out and log in to ensure that all
+new features and updates are applied correctly. This step refreshes your
+session and establishes compatibility with the upgraded environment,
+preventing potential issues during usage.
+
+ 
+
+------------------------------------------------------------------------
+
+### \[12\] Important Update on Parquet File Compatibility 
+
+<span contrast="none">The </span>**<span contrast="none">Parquet
+v1</span>**<span contrast="none"> was officially deprecated in
+</span>**<span contrast="none">November
+2024</span>**<span contrast="none">**,** and Simulations Run using this
+format can no longer be directly viewed in PLEXOS Desktop. If you
+attempt to open these files, you may encounter the error:
+</span>**<span contrast="none">"Parquet format does not appear to be
+compatible with this version of
+PLEXOS"</span>**<span contrast="none">**.** This occurs due to
+structural differences in Parquet v1, where older files lack directories
+like
+</span>**<span contrast="none">classgroup</span><span contrast="none">. </span><span ccp-props="{}"> </span>**
+
+<span contrast="none"></span><span ccp-props="{}"> </span>
+
+<span contrast="none">To access these Solutions, you can view them in
+PLEXOS Cloud or download the solution as a ZIP file for use in PLEXOS
+Desktop. For future Simulations, ensure they are Run with the latest
+</span>**<span contrast="none">Parquet v2</span>**<span contrast="none">
+format to maintain compatibility.</span>
+
+ 
+
+![](../../assets/images/RN_2025/January%202025/Flamingo/Flamingo/Parquet%20File%20Loading%20Error.png)
+
+------------------------------------------------------------------------
+
+## Additional Improvements / Bug Fixes
+
+### \[13\] Improved Run Button Functionality in the Configuration Panel
+
+The **Run** button on the **Run Configuration Panel** will be inactive
+until all configuration cards are fully displayed. Previously, you could
+click the **Run** button before the configuration cards were fully
+loaded, potentially leading to incomplete or unintended simulation
+setups. 
+
+ 
+
+With this enhancement, the **Run** button becomes actionable only after
+all configuration cards have been fully loaded, ensuring you can review
+all settings before proceeding. This allows you to make informed
+decisions and avoid unnecessary or misconfigured Simulation runs.   
+  
+<img
+src="../../assets/images/RN_2025/January%202025/Team%20Thunderbird/Run%20Button.gif"
+width="1029" height="497" />
+
+------------------------------------------------------------------------
+
+### \[14\] Upgrade to .NET8 for Faster, Safer CLI 
+
+The CLI .NET version has been upgraded from version 6 to **version 8.**
+This upgrade improves performance, enhanced security features, and
+compatibility with the latest .NET standards. This upgrade will be
+automatically pushed to your machines, ensuring you have access to the
+latest enhancements without manual intervention. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE:**** This
+applies to both **Simulate** and **Analytics** tier customers. 
+
+ 
+
+------------------------------------------------------------------------
+
+ 

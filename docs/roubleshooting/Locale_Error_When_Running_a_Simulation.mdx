@@ -1,0 +1,130 @@
+# Locale Error When Running a Simulation
+
+This article explains how to resolve an issue caused by a locale error
+when running a simulation in PLEXOS Cloud. If a failed run shows the
+below error, the following steps will help to resolve the issue.
+
+### Locale Error
+
+**“Data File line \<value\> defines an invalid date ( \<value\> ) with
+\<value\> culture settings. File \<name\>.”**
+
+ 
+
+This error occurs when the date format in your project’s data files do
+not match the default date format used by the PLEXOS Cloud engine. When
+running a model, the PLEXOS Cloud engine first checks the locale setting
+within the model’s data files. If no locale is set, the engine will use
+its default locale setting, and the date formats may conflict.
+
+ 
+
+There are two possible ways to resolve this issue:
+
+- [If there is only one locale in the model](#one)
+- [If there are multiple locales in the model](#multiple)
+
+### If There is One Locale in the Model
+
+If there is only one locale used in the model’s data files, you can set
+the locale in PLEXOS Cloud’s Advanced Configuration settings.
+
+#### Update the Locale in Advanced Configuration
+
+1.  In PLEXOS Cloud, go to **Models**.  
+      
+    <img src="../assets/images/Models.png"
+    style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); margin-top: 7px; margin-bottom: 6px; cursor: nesw-resize;"
+    width="668" height="572" />
+      
+2.  Select a model from the Models pane.
+3.  Click **Run**.  
+      
+    <img src="../assets/images/Models%20Screen.jpg"
+    style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); margin-top: 5px; margin-bottom: 7px;"
+    width="778" height="506" />
+      
+4.  Click Advanced Configuration.  
+      
+    <img src="../assets/images/Basic%20Configuration.png"
+    style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); margin-top: 5px; margin-bottom: 7px;"
+    width="303" height="475" />
+5.  Choose the correct locale from the **Locale Setting** drop-down.
+    When this setting matches the locale used in the model’s data files,
+    the error will be resolved.
+      
+6.   
+
+ 
+
+ 
+
+ 
+
+### If There are Multiple Locales in the Model
+
+If there are multiple locales in the model’s data files, you must open
+the model in PLEXOS Desktop and set the locale property for each data
+file.
+
+ 
+
+#### Enable the Locale property
+
+1.  Open the model in PLEXOS Desktop.
+2.  In PLEXOS Desktop, click **Config** in the ribbon.  
+      
+    <img
+    src="https://portal.energyexemplar.com/help/walkme/SFKB/Locale%20error%20running%20a%20simulation%20in%20PLEXOS%20Cloud/config.jpg"
+    style="margin-top: 6px; margin-bottom: 2px;" width="250" />
+      
+3.  Go to **Data** \>\> **Data** **File** \>\> **Attributes**.
+4.  Check the box to enable **Locale**.  
+      
+    <img
+    src="https://portal.energyexemplar.com/help/walkme/SFKB/Locale%20error%20running%20a%20simulation%20in%20PLEXOS%20Cloud/config2.jpg"
+    style="margin-top: 11px; margin-bottom: 8px;" width="500" />
+      
+5.  Click **OK** to save and close Config. The locale property will now
+    be available to edit in the data pane.
+
+ 
+
+## Set the Locale Property
+
+1.  Under the System tab, go to **Data** \>\> **Data Files**. Your data
+    files will be listed in the Data Files folder. When the Data Files
+    folder is selected, all your data files will appear in the Data
+    pane.  
+      
+    <img
+    src="https://portal.energyexemplar.com/help/walkme/SFKB/Locale%20error%20running%20a%20simulation%20in%20PLEXOS%20Cloud/datafiles1.jpg"
+    style="margin-top: 8px; margin-bottom: 8px;" width="700" />
+      
+
+2.  In the data pane, select the **Properties** tab.
+
+3.  In the **Locale** column, enter the Locale code for your region.  
+     
+
+    **NOTE**: For a list of common locale codes, click inside of a cell
+    in the Locale column, then press F1 on your keyboard. A help article
+    will appear with information about locale codes.
+
+      
+      
+    <img
+    src="https://portal.energyexemplar.com/help/walkme/SFKB/Locale%20error%20running%20a%20simulation%20in%20PLEXOS%20Cloud/datafiles2.jpg"
+    style="margin-top: 7px; margin-bottom: 15px;" width="600" />
+
+      
+
+4.  Save the project and upload to PLEXOS Cloud. With the Locale
+    property now set, PLEXOS Cloud will use the correct date formats and
+    you will no longer get the error.
+
+<div style="left: 60px;top: 1182.86px;">
+
+ 
+
+</div>

@@ -1,0 +1,221 @@
+Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">November 15, 2024</span>
+
+# OpenId Connect (OIDC) Integration
+
+## Overview
+
+The OpenID Connect (OIDC) is a protocol built on the OAuth 2.0
+framework, designed to facilitate secure authentication and
+authorization between an Identity Provider (IdP) and a Relying Party
+(RP) typically the application or service a user wants to access. As an
+identity layer on top of OAuth 2.0, OIDC enables applications to verify
+a user's identity based on the authentication performed by the IdP,
+supporting authentication (verifying who the user is) and authorization
+(determining which resources the authenticated user is permitted to
+access). 
+
+ 
+
+The following image represents a breakdown of how OIDC works and the
+purpose of ID Token and Claims:
+
+ 
+
+<img src="../../assets/images/OIDC%20Integration/Infographic%201.png"
+width="884" height="418" />
+
+ 
+
+A key feature of OIDC is Single Sign-On (SSO), which allows users to
+authenticate once and then gain seamless access to multiple applications
+without needing to log in separately to each one. This unified process
+enhances user convenience and security, reducing password fatigue and
+supporting consistent authentication across services. Below are some key
+advantages of using OIDC:
+
+ 
+
+<img src="../../assets/images/OIDC%20Integration/Infographic%202.png"
+width="886" height="417" />
+
+ 
+
+Learn more about [how OIDC works and purpose of the ID token and
+claims.](https://openid.net/foundation/)
+
+ 
+
+## Prerequisites
+
+To get started with the Single Sign-On (SSO) setup, you need to complete
+some prerequisites. Refer to the following steps to setup Azure IdP
+configuration before setting up the SSO for PLEXOS Cloud:
+
+ 
+
+### Configure Azure IdP
+
+Azure IDP (Identity Provider) is a cloud-based service that enables
+authentication and authorization for users to access various
+applications and resources within the Azure ecosystem. It allows users
+to authenticate with their existing credentials, such as usernames and
+passwords and provides a single sign-on experience across multiple
+applications and services.
+
+  
+It supports various authentication protocols, including Security
+Assertion Markup Language (SAML), OpenID Connect (OIDC), and OAuth 2.0,
+allowing it to integrate with multiple applications and services.
+
+ 
+
+Refer to the following region-wise URLs for each environment in the
+Configuration table:
+
+|  |  |
+|----|----|
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span lang="EN-AU" style="color:white">Environment/Region</span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span lang="EN-AU" style="color:white;margin-right:auto;margin-left:0">URL</span>**</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**Australia**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">https://au.energyexemplar.com</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span lang="EN-AU" style="color:white">Europe</span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446"><span lang="EN-AU" style="color:white">https://eu.energyexemplar.com</span></span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**North America**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">https://cloud-web-eeprod-na.energyexemplar.com</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span lang="EN-AU" style="color:white">NABCS</span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446"><span lang="EN-AU" style="color:white">https://na-bcs.energyexemplar.com</span></span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**India**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">https://ind.energyexemplar.com</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span lang="EN-AU" style="color:white">South Africa</span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446"><span lang="EN-AU" style="color:white">https://sa.energyexemplar.com</span></span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**United Arab Emirates**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446;margin-right:auto;margin-left:0">https://uae.energyexemplar.com</span></span></span> |
+
+ 
+
+## Register New Application in Azure IdP
+
+Registering a new application in Azure Identity Provider (IdP) is
+essential for enabling secure authentication and authorization for
+applications and services.
+
+  
+To register a New Application in Azure IdP, perform the following steps:
+
+ 
+
+1.  Open the Azure Entra ID, switch to the App registration from the
+    primary (left) navigation menu and select New registration.  
+      
+    <img src="../../assets/images/OIDC%20Integration/New%20Registration.png"
+    width="774" height="379" />
+2.  In the **Name** field, enter **PLEXOS Cloud.**  
+      
+    <img src="../../assets/images/OIDC%20Integration/Name%20Field.png"
+    width="868" height="291" />
+3.  Select **Account in this organizational directory only (Default
+    Directory only – Single tenant)** in the Supported account types.  
+      
+    <img
+    src="../../assets/images/OIDC%20Integration/Account%20in%20this%20Organizational%20Directory.png"
+    width="869" height="291" />
+4.  After the User is created, open the **Overview tab** from the
+    primary (left) navigation menu, capture the **client ID** and
+    **tenant ID**.  
+      
+    <img
+    src="../../assets/images/OIDC%20Integration/Client%20ID%20and%20Tenant%20ID.png"
+    width="910" height="475" />
+5.  Navigate to the Authentication tab and ensure that the ID Tokens
+    option is selected.  
+      
+    ![](../../assets/images/OIDC%20Integration/Authentication%20tab.png)
+6.  Navigate to the Token configuration tab and open Add optional
+    claim.  
+      
+    <img
+    src="../../assets/images/OIDC%20Integration/Token%20Configuration%20tab.png"
+    width="904" height="696" />
+7.  Select **ID** under the **Token Type field**.  
+      
+    <img
+    src="../../assets/images/OIDC%20Integration/Token%20Type%20Field.png"
+    width="450" height="220" />
+8.  Enable **email, family_name,** and **given_name** under Token Types,
+    then click the **Add**.  
+      
+    <img
+    src="../../assets/images/OIDC%20Integration/Enable%20Email,%20Family%20Name,%20etc.png"
+    width="446" height="565" />
+9.  Navigate to the **API permissions tab** and click **Add a
+    permission**.  
+      
+    <img
+    src="../../assets/images/OIDC%20Integration/API%20Permission%20tab.png"
+    width="452" height="374" />
+10. Enable email, openid, and profile under Microsoft Graph, then click
+    the Add permissions button.  
+      
+    <img
+    src="../../assets/images/OIDC%20Integration/Request%20API%20Permissions.png"
+    width="595" height="606" />
+
+ 
+
+## Configure and Enable Single Sign-On (SSO) in the Central License Manager (CLM)
+
+Single Sign-On (SSO), is a mechanism for logging in to multiple
+applications or systems using a single set of credentials. Enabling SSO
+involves several steps and can vary depending on the specific
+technologies and applications involved.
+
+  
+To enable SSO in PLEXOS Cloud, you must integrate the Energy Exemplar
+Identity Web Server URL and configure the OIDC Identity Provider (IdP),
+PLEXOS Cloud SSO, and Validation.
+
+  
+**NOTE:**  Ensure you meet Okta and Azure IdP Configuration
+prerequisites before proceeding with the SSO setup.
+
+ 
+
+1.  Open the Central License Manager (CLM) and switch to the SSO page
+    from the primary (left) navigation menu.     
+      
+    <img src="../../assets/images/OIDC%20Integration/SSO%20button.png"
+    width="931" height="381" />
+2.  In the **Protocol** field or dropdown, select the **OIDC** option.  
+      
+    <img src="../../assets/images/OIDC%20Integration/Protocol%20field.png"
+    width="931" height="381" />
+3.  In the Authority field, enter the **OIDC Metadata URL** given by the
+    OIDC provider.  
+      
+    **NOTE:** The **OIDC Metadata URL** is one of the prerequisites
+    mentioned above under Okta/IdP Configurations.  
+      
+    <img
+    src="../../assets/images/OIDC%20Integration/OIDC%20Metadata%20URL.png"
+    width="940" height="499" />
+4.  In the **Client ID** field, enter the valid Client ID provided by
+    the OIDC.    
+      
+    <img
+    src="../../assets/images/OIDC%20Integration/Client%20Id%20Field.png"
+    width="462" height="261" />  
+     
+5.  Set the **Post Logout Redirect URI, Redirect URI**, and **Scope** as
+    NA.  
+      
+    **NOTE:** The **Client ID** can be found in the prerequisites
+    mentioned above under Okta/IdP Configurations.  
+      
+    <img src="../../assets/images/OIDC%20Integration/Post%20Logout.png"
+    width="477" height="195" />
+
+ 
+
+## Validation
+
+You can validate your SSO using the following steps:
+
+1.  Log out and return to the Central License Manager.
+2.  Enter your Email Address, which will redirect you to the OIDC IdP.
+3.  Log in to the IdP and you will be redirected back to the Central
+    License Manager.
+
+ 

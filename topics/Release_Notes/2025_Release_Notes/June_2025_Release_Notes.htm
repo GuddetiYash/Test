@@ -1,0 +1,654 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="generator" content="Adobe RoboHelp 2022" />
+  <title>June 2025 Release Notes</title>
+  <meta name="topic-status" content="Draft" />
+  <link rel="stylesheet" type="text/css" href="../../assets/css/default.css" />
+  <meta name="rh-authors" content="" />
+  <meta name="rh-index-keywords" content="Jan 2024 Release,January 2024 Release Notes" />
+  <meta name="topic-comment" content="This article includes details about the June-2025 Release changes." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="topic-notes" content="" />
+</head>
+<body onload="displayLastModifiedDate()">
+  <p style="color: white; font-size:10px; text-align: right;">Last updated on: <span data-field="date" data-format="MMMM DD, YYYY" style="color: white; font-size: 10px;">June 18, 2025</span></p>
+  <h1>June 2025 Release Notes</h1>
+  <h1>Highlights of the June 2025 Release:</h1>
+  <p><span style="text-decoration:underline;"><span style="font-size: 20px; font-weight: bold;">Features and Enhancements</span></span></p>
+  <p> </p>
+  <p><a href="#PI">PLEXOS Intelligence</a></p>
+  <ol class="Decimal" start="1">
+    <li>Deeper Insights with Key Factors Analysis in PLEXOS Intelligence Solution Differencing Skill</li>
+  </ol>
+  <p> </p>
+  <p><span style="text-decoration:underline;"><span style="font-size: 20px; font-weight: bold;"></span></span></p>
+  <p><a href="#M">Marketplace</a></p>
+  <ol class="Decimal" start="2">
+    <li>Marketplace Access Now Available for Simulate Tier Users</li>
+    <li>View and Access Previous Versions with the New Version History Tab in Marketplace    </li>
+    <li>Add Excel Files to Playbooks for Richer, More Actionable Content</li>
+    <li>Customize Your Marketplace View with a Movable Left-Side Navigation Panel</li>
+  </ol>
+  <p> </p>
+  <p><a href="#SOA">Solution Output Analysis (Map, Grid, and Solution Reports)</a></p>
+  <ol class="Decimal" start="6">
+    <li>Track Branch Flow Contributions with the Induced Flow Report in the Nodal Analytics Tab</li>
+  </ol>
+  <p> </p>
+  <p><a href="#ME">Model Execution</a></p>
+  <ol class="Decimal" start="7">
+    <li>Smarter Simulation Configuration Recommendations Based on Model</li>
+    <li>Group Distributed Runs for Better Clarity in Simulation History [Beta]</li>
+  </ol>
+  <p> </p>
+  <p><a href="#MBE">Model Building and Editing (Desktop Integration and Excel)</a></p>
+  <ol class="Decimal" start="9">
+    <li>Restrict Study Access to Privileged Users in PLEXOS Cloud</li>
+    <li>Revamped User Interface for Excel Add-In with New Workflow Enhancements</li>
+    <li>Configure and Manage Multiple Timeseries Files with New Data File Query Configuration Sheet</li>
+    <li>Stay Focused with Background Data Loading in Excel Add-In</li>
+    <li>Better Error Tracking and Data Load Validation in the Excel Add-In</li>
+  </ol>
+  <p> </p>
+  <p><a href="#DH">Datahub</a></p>
+  <ol class="Decimal" start="14">
+    <li>Interact with Datahub via User Interface for Easier File Management</li>
+  </ol>
+  <p> </p>
+  <p><span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">Announcements</span></span></p>
+  <p><a href="#UA">User Announcements</a></p>
+  <ol class="Decimal" start="15">
+    <li>Using Datahub with Service Principal Authentication via CLI<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span><span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span></li>
+    <li>PLEXOS Cloud Toolkit (CLI) Upgrade Failure When Authenticator Is Running</li>
+  </ol>
+  <p> </p>
+  <p><span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px"><a href="#KI">Known Issues</a></span></span></p>
+  <ol class="Decimal" start="17">
+    <li>Known Issue: License Not Refreshed Across Environments</li>
+  </ol>
+  <hr />
+  <h2 id="PI" style="text-align: center"><span style="text-align:center;"><a>★ PLEXOS Intelligence ★</a></span></h2>
+  <h3>[1] Deeper Insights with Key Factors Analysis in PLEXOS Intelligence Solution Differencing Skill</h3>
+  <p>The PLEXOS Intelligence Solution Differencing skill now includes a new <strong>Key Factors Analysis</strong> section to provide deeper and more actionable insights when comparing your current and previous Solution. </p>
+  <p> </p>
+  <p>Previously, this skill allowed you to identify high-level differences between two Solutions, such as observed trends, notable anomalies, and general patterns, by asking natural language questions like: </p>
+  <p> </p>
+  <ul class="Disc">
+    <li><em>Compare the current solution and previous solution at interval level. </em></li>
+    <br />
+    <li><em>What’s the difference between current and previous solution? </em></li>
+  </ul>
+  <p> </p>
+  <p>With this release, PLEXOS Intelligence now adds <strong>Key Factors Analysis </strong>to further enrich the Solution comparison, helping you understand the root cause of key differences. </p>
+  <h4><br />
+    <img height="505" src="../../assets/images/RN_2025/June 2025/Team Woodpeckers/Key Factors Analysis.gif" style="cursor: nwse-resize;" width="1038" /> ➤ What’s Included in Key Factors Analysis? 
+  </h4>
+  <p>When comparing two Solutions, PLEXOS Intelligence now checks and displays the following: </p>
+  <p> </p>
+  <ol class="Decimal">
+    <li><strong>Input Property Changes:</strong> Detects modifications in properties or values between the two Solutions, for example, changes in generator capacity, fuel costs, or operational constraints. </li>
+    <br />
+    <li><strong>Virtual Machine Configuration Differences:</strong> Identifies VM-level changes, such as shifting from Windows to Linux or modifications in core/memory configuration. </li>
+    <br />
+    <li><strong>Engine Version Changes:</strong> If no significant differences are found in input properties or VMs, PLEXOS Intelligence checks for changes in engine versions (e.g., from 9.2 R09 to 11.0 R01) that may explain variation in outputs. </li>
+  </ol>
+  <h4><br />
+    ➤ Why This Matters?  </h4>
+  <p>This enhancement enables a more intelligent and structured comparison between Solutions. Instead of only showing what changed, PLEXOS Intelligence now helps identify <strong>why </strong>the results may differ, empowering you to: <br />
+     </p>
+  <ul class="Disc">
+    <li>Make informed decisions based on root causes </li>
+    <br />
+    <li>Detect unintended input changes or environment shifts </li>
+    <br />
+    <li>Save time manually analyzing differences </li>
+  </ul>
+  <p><br />
+    This smarter differencing workflow helps streamline your analysis and improves the transparency of simulation changes over time. <br />
+     <br />
+    Refer to the detailed <a href="../../PLEXOS_Intelligence/PLEXOS_Intelligence.htm">PLEXOS Intelligence</a> help article for more information. <br />
+     <br />
+    <strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong>NOTE: </strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier Customers. 
+  </p>
+  <hr />
+  <h2 id="M" style="text-align: center"><span style="text-align:center;"><a>★ Marketplace ★</a></span></h2>
+  <h3>[2] Marketplace Access Now Available for Simulate Tier Users</h3>
+  <p><strong>Simulate Tier </strong>users can now access and download a wide range of Marketplace content, including Playbooks, Insights, Reports, Templates, and Tools, directly from the <strong>PLEXOS Cloud Marketplace.</strong></p>
+  <p> </p>
+  <p>Previously, access to copy content from the Marketplace to a tenant was limited to Analytics Tier users.</p>
+  <p> </p>
+  <p>This enhancement primarily supports use cases where Simulate Tier users want to<strong> reuse changesets from shared Studies</strong> for their own modeling and analysis needs. By copying Marketplace content to their tenant, they can efficiently adopt validated data configurations and study structures.</p>
+  <p><img height="509" src="../../assets/images/RN_2025/June 2025/Team Kestrels/Simulate Users - Marketplace.gif" width="1033" /></p>
+  <p> </p>
+  <p><strong>⚠️ IMPORTANT: </strong>BI Analytics Reports, Executive Views, and Playbooks that include such content require an <strong>Analytics Tier license</strong> and cannot be copied by <strong>Simulate Tier</strong> users. If attempted, the system will display the following message:</p>
+  <p> </p>
+  <p><img src="../../assets/images/RN_2025/June 2025/Team Kestrels/image (22).png" /></p>
+  <p> <br />
+    Key Benefits for Simulate Tier Users:</p>
+  <p> </p>
+  <ul class="Disc">
+    <li>Re-use validated content: Use existing changesets from published Studies without rebuilding configurations.</li>
+    <br />
+    <li>Accelerate study setup: Jumpstart modeling with ready-made templates and Insights.</li>
+    <br />
+    <li>Learn best practices: Access expert-created materials and sample tools for reference and adaptation.</li>
+  </ul>
+  <p> </p>
+  <p>To learn more about available content types and usage, refer to the detailed <a href="../../Marketplace/PLEXOS_Cloud_Marketplace.htm">Marketplace</a> Help Article.</p>
+  <p> </p>
+  <p><br />
+    <strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong>NOTE: </strong>This applies to <strong>Simulate </strong>tier customers only.
+  </p>
+  <hr />
+  <h3>[3] View and Access Previous Versions with the New Version History Tab in Marketplace  </h3>
+  <p>The PLEXOS Cloud Marketplace now includes a <strong>Version History</strong> tab in each detailed content card for content with multiple versions.</p>
+  <p> </p>
+  <p>This new tab offers complete visibility into the evolution of a given Playbook, Report, Insight, Template, or Tool, ensuring that you can easily track changes, understand version-specific updates, and access any previous version as needed.</p>
+  <p><img height="499" src="../../assets/images/RN_2025/June 2025/Team Kestrels/Version History.gif" width="1029" /></p>
+  <p> </p>
+  <p><strong>🧾 What&#39;s Included in the Version History Tab:</strong></p>
+  <p> </p>
+  <ul class="Disc">
+    <li>✔️ Descriptions of each previous version.</li>
+    <br />
+    <li>✔️ One-click access or download for past versions.</li>
+    <br />
+    <li>✔️ Hyperlinks to relevant documentation such as Release Notes, Learn More articles, or user guides.</li>
+  </ul>
+  <p> </p>
+  <p>This enhancement helps you maintain consistency, improve collaboration, and make informed decisions when working with evolving content.</p>
+  <p><br />
+    <strong><strong></strong></strong><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nwse-resize;" width="17" /></strong>NOTE: </strong>This applies to all tier customers.
+  </p>
+  <hr />
+  <h3>[4] Add Excel Files to Playbooks for Richer, More Actionable Content</h3>
+  <p>PLEXOS Cloud now allows you to include<strong> Excel Files </strong>when creating and publishing <strong>Playbooks,</strong> enabling more complete, informative, and actionable content bundles for your team or stakeholders.</p>
+  <p> </p>
+  <p>The Excel Files feature, introduced in <strong>April 2025, </strong>supports saving, linking, and managing Excel Files directly within the PLEXOS Cloud, tied to specific Studies. It eliminates the need for manual sharing by ensuring consistent access to the latest files, with built-in version control and cloud-based collaboration.</p>
+  <p><img height="497" src="../../assets/images/RN_2025/June 2025/Team Kestrels/Select Excel Files.png" width="1033" /></p>
+  <p> </p>
+  <p>With this release, you can now attach these Excel Files to your Playbooks, making your Playbooks more robust by:</p>
+  <p> </p>
+  <ul class="Disc">
+    <li>Including calculation models, input references, or supplementary analysis.</li>
+    <br />
+    <li>Providing context that complements BI Reports, Insights, and Executive Views.</li>
+    <br />
+    <li>Improving reusability by packaging all essential Study resources in one place.</li>
+  </ul>
+  <p> </p>
+  <p>This enhancement simplifies collaboration and ensures that critical files and supporting materials travel together with your Playbook, boosting clarity, usability, and efficiency across teams.</p>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong>NOTE: </strong> This applies to <strong>Analytics </strong>tier Customers only. </p>
+  <hr />
+  <h3>[5] Customize Your Marketplace View with a Draggable  Left-Side Navigation Panel</h3>
+  <p>The PLEXOS Cloud Marketplace now features a<strong> movable left-side navigation panel, </strong>giving you the flexibility to rearrange sections such as <strong>Global, Tenant Content, </strong>and <strong>Private </strong>to match your workflow.</p>
+  <p> </p>
+  <p>This enhancement enables you to personalize your browsing experience by adjusting the hierarchy of the navigation menu. Whether you want quick access to tenant-specific content or prioritize your private assets, you can now reorder the panel vertically to suit your needs.</p>
+  <p> </p>
+  <p>By aligning the layout with your usage patterns, this feature improves accessibility and helps you navigate Marketplace content more efficiently.</p>
+  <p><img height="497" src="../../assets/images/RN_2025/June 2025/Team Kestrels/Movable Left Side Menu.gif" width="1033" /></p>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nwse-resize;" width="17" /></strong>NOTE: </strong> This applies to all Tier Customers. </p>
+  <hr />
+  <h2 id="PI" style="text-align: center"> </h2>
+  <h2 id="SOA" style="text-align: center"><span style="text-align:center;"><a>★ Solution Output Analysis (Map, Grid, and Solution Reports) ★</a></span></h2>
+  <h3>[6] Track Branch Flow Contributions with the Induced Flow Report in the Nodal Analytics Tab</h3>
+  <p>The <strong>Nodal Analytics </strong>tab under the <strong>Solutions </strong>page now includes the ability to view the <strong>Induced Flow report </strong>for each Branch in the <strong>List View </strong>format.</p>
+  <p> </p>
+  <p>The <strong>Induced Flow report, </strong>which is known colloquially as the “Helpers &amp; Harmers” report by practitioners, provides a thorough accounting of the impact of different injections and withdrawals throughout the network to the flow on a given transmission branch, thereby providing vital clues on potential congestion mitigation strategies.</p>
+  <p> </p>
+  <p>The report includes the following columns:</p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Name: </strong>Name of the contributing element.</li>
+    <br />
+    <li><strong>Node:</strong> Name of the node associated with the flow.</li>
+    <br />
+    <li><strong>Type:</strong> Classification of the node (e.g., Generator, Load).</li>
+    <br />
+    <li><strong>Injection (MW): </strong>Power injected at the node.</li>
+    <br />
+    <li><strong>Available Capacity (MW):</strong> Available capacity at the node.</li>
+    <br />
+    <li><strong>Load (MW):</strong> Load value at the node.</li>
+    <br />
+    <li><strong>PTDF Value:</strong> Power Transfer Distribution Factor, indicating how a unit injection at the node affects the branch flow.</li>
+    <br />
+    <li><strong>Contribution (MW): </strong>The actual contribution of the node to the flow on the branch, based on PTDF and injection.</li>
+  </ul>
+  <p> </p>
+  <p>Additionally, you can <strong>download the Induced Flow report in CSV or Excel format </strong>for offline analysis or record keeping.</p>
+  <p> </p>
+  <p>Refer to the following GIF for an example:</p>
+  <p><img height="503" src="../../assets/images/RN_2025/June 2025/Team Starling/Induced Flow Report.gif" width="1035" /></p>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nwse-resize;" width="17" /> </strong></strong><strong>NOTE:</strong> This applies to <strong>Analytics</strong> tier customers only.<strong></strong></p>
+  <hr />
+  <h2 id="ME" style="text-align: center"><span style="text-align:center;"><a>★ Model Execution ★</a></span></h2>
+  <h3>[7] Smarter Simulation Configuration Recommendations Based on Model History</h3>
+  <p>The <strong>Recommendation card </strong>on the <strong>Run Configuration Panel </strong>is now enhanced to deliver smarter, more relevant suggestions when configuring your simulation run, especially when working with multiple Models. <br />
+     <br />
+    The Recommendation Card shows system-generated recommendations based on the first run of the selected Model.  These recommendations aim to help you save cores and optimize resource usage. If there are no previous runs, the default recommendation is a <strong>Single Run Type </strong>and <strong>8 Core – 64 GB VM Type</strong>. <br />
+     <br />
+    With this release, a new logic has been implemented to ensure even more accurate recommendations when <strong>five or more Models</strong> are selected for Simulation. </p>
+  <h4><img height="488" src="../../assets/images/RN_2025/June 2025/Team Thunderbird/Recommendation Card.png" style="cursor: nwse-resize;" width="1024" /><br />
+     <br />
+    🔍 How the Enhanced Logic Works?</h4>
+  <p>If five or more Models are selected: <br />
+     </p>
+  <ol class="Decimal">
+    <li><strong>Study-Level Analysis: </strong>The system first looks within the current Study to identify the most successful VM configuration previously used for the selected models and recommends it. </li>
+    <br />
+    <li><strong>Tenant-Level Fallback:</strong> If no relevant simulation history is found in the Study, the system checks across your entire Tenant to find the most successful VM configuration for those Models.  </li>
+    <br />
+    <li><strong>Optimal VM Selection:</strong> If multiple VMs qualify as the most successful, the system recommends the one with higher specifications (e.g., more cores, higher memory) for better performance and reliability. </li>
+  </ol>
+  <h4> <br />
+    ✅ Why This Helps?</h4>
+  <p>This enhancement ensures that the recommended simulation setup is based on actual success patterns, reducing the likelihood of failure and helping you avoid unnecessary trial-and-error. It enables more confident simulation execution by leveraging the full history of what has worked well for your Models. <br />
+     <br />
+    Refer to the detailed<a href="../../Models/Run_Configuration_Panel.htm"> Run Configuration Panel</a> help article for more information. <br />
+     <br />
+    <strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /> </strong></strong><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics</strong> tier customers.
+  </p>
+  <hr />
+  <h3>[8] Group Distributed Runs for Better Clarity in Simulation History [Beta]</h3>
+  <p>The <strong>Simulation History</strong> table on the <strong>Simulation </strong>page now includes a new toggle: <strong>Group by Distributed Runs. </strong> </p>
+  <p><br />
+    This feature improves readability and organization for Distributed Run types by allowing you to group related simulation entries in a more meaningful and user-friendly format. </p>
+  <p><br />
+    This grouping feature only applies to <strong>Distributed Run Types,</strong> such as Split and Monte Carlo runs. </p>
+  <h4><img height="488" src="../../assets/images/RN_2025/June 2025/Team Thunderbird/Simulation Groupping.gif" width="1024" /><br />
+     <br />
+    ➤ How Grouping Works?</h4>
+  <p>When the <strong>Group by Distributed Runs</strong> toggle is turned on: <br />
+     </p>
+  <ol class="Decimal">
+    <li><strong>Primary Grouping by Execution ID: </strong>Simulations are grouped by their execution ID, helping you easily identify and analyze all runs related to the same execution. </li>
+    <br />
+    <li><strong> Secondary Grouping by Simulation Type:</strong> Within each execution ID, runs are further categorized into Split or Monte Carlo, offering a cleaner, structured view. </li>
+    <br />
+    <li><strong>Pinned Columns for Context:</strong> The Models and Status columns are pinned to the left, making them always visible during horizontal scrolling, ensuring clarity on what was run and its current state. </li>
+  </ol>
+  <p> <br />
+    This enhancement streamlines the experience of reviewing distributed simulations by improving navigation, readability, and contextual awareness. <br />
+     <br />
+    Refer to the detailed <a href="../../Models/Run_Configuration_Panel.htm">Run Configuration Panel</a> help article for more information. <br />
+     <br />
+    <strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /> </strong></strong><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics</strong> tier customers.
+  </p>
+  <hr />
+  <h2 id="MBE" style="text-align: center"><span style="text-align:center;"><a>★ Model Building and Editing (Desktop Integration and Excel) ★</a></span></h2>
+  <h3>[9] Restrict Study Access to Privileged Users in the PLEXOS Cloud</h3>
+  <p>PLEXOS Cloud now provides the ability to <strong>mark a Study as Privileged, </strong>allowing access only to users with designated <strong>Privileged Roles. </strong>This new option is designed to help you protect Studies containing <strong>Confidential or CEII-classified data.</strong></p>
+  <h4>🔒 Who Are Privileged Users?</h4>
+  <p>Privileged users are those assigned the <strong>CEII (Critical Energy Infrastructure Information)</strong> Role via the <strong>Central License Manager (CLM). </strong>This role is specifically created to safeguard sensitive information and is managed at the tenant level.</p>
+  <p> </p>
+  <h4>⚙️ Where to Configure it?</h4>
+  <p>Study owners who themselves hold the<strong> Privileged Role</strong> can restrict access by enabling this setting from the <strong>Overview &gt; Members &gt; Manage Team</strong> section.</p>
+  <p><img height="509" src="../../assets/images/RN_2025/June 2025/Team Falcon/Priviledged User.png" width="1026" /></p>
+  <h4>⚙️ Why This Helps?</h4>
+  <ul class="Disc">
+    <li><strong>Enhanced Data Security: </strong>Helps protect sensitive or critical modeling data by limiting access only to authorized users with CEII roles.</li>
+    <br />
+    <li><strong>Controlled Collaboration:</strong> Ensures only vetted team members with the appropriate clearance can access, edit, or run simulations tied to privileged studies.</li>
+    <br />
+    <li><strong>Streamlined Access Management: </strong>Easily manage privileged access from the Overview page without needing to leave the PLEXOS Cloud interface.</li>
+  </ul>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nwse-resize;" width="17" /> </strong></strong><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics</strong> tier customers.</p>
+  <hr />
+  <h3>[10] Revamped User Interface for Excel Add-In with New Workflow Enhancements </h3>
+  <p>The <strong>PLEXOS Cloud Excel Add-In</strong> now features a <strong>revamped user interface</strong> designed to improve usability, streamline workflows, and provide more control over how you manage your simulation input and output data in Excel. </p>
+  <p> </p>
+  <p>With this update, you’ll notice several key enhancements across the<strong> Input Data, Output Data, and Simulation Run </strong>workflows. </p>
+  <h4>✨ What’s New? <strong></strong></h4>
+  <p><strong>[1] Dedicated Run Tab</strong><br />
+     <br />
+    A new <strong>Run </strong>tab has been introduced, providing a cleaner, more spacious interface for executing simulations. Previously, the <strong>Run Simulation </strong>functionality was part of the Input Data tab. This new tab allows you to concentrate solely on running models, free from the clutter of data editing. </p>
+  <p><br />
+    <img height="437" src="../../assets/images/RN_2025/June 2025/Team Flamingo/Run Tab.png" width="554" /><br />
+     <br />
+    <strong>[2] Bulk and One-Time Load for Input Data </strong>     
+  </p>
+  <p> </p>
+  <p>The <strong>Input Data</strong> tab supports both <strong>Database </strong>and <strong>Datafile </strong>inputs. In this release, the interface for Datafiles has been revamped to offer two distinct options for loading timeseries files more efficiently:<br />
+     </p>
+  <ul class="Disc">
+    <li><strong>One-Time Load:</strong> Add and load individual timeseries files as needed, ideal for selective, file-by-file loading. </li>
+    <br />
+    <li><strong>Bulk Load: </strong>Use the new <strong>Data File Query Configuration </strong>sheet to save a set of timeseries files that require frequent or iterative loading. The Bulk Load functionality allows you to load all added timeseries files from the Data File Query Configuration table to an Excel sheet in a single action, saving time and simplifying setup when working with multiple files. </li>
+  </ul>
+  <p> </p>
+  <p>These new options streamline the data loading process, <strong>boosting analyst productivity </strong>and enabling faster model setup by supporting bulk actions directly from a centralized configuration table.</p>
+  <p><img height="399" src="../../assets/images/RN_2025/June 2025/Team Flamingo/Input Data.gif" width="1029" /><br />
+      <br />
+    <strong>[3] Bulk and One-Time Extract for Output Data </strong><br />
+     <br />
+    The Output Data tab now includes separate options to extract Solution data: <br />
+     
+  </p>
+  <ul class="Disc">
+    <li><strong>One-Time Extract: </strong>Select and extract individual Solution Layouts to the Output Query Configuration table and Excel sheet. This is helpful for reviewing specific outputs and extracting a single sheet at a time. </li>
+    <br />
+    <li><strong>Bulk Extract:</strong> Load all added layouts from the Solution Output Query Configuration sheet in one click, automatically exporting each layout to a dedicated Excel sheet. This method saves time by eliminating the need to extract each layout individually and processes all added sheets in the background. </li>
+  </ul>
+  <p><img height="399" src="../../assets/images/RN_2025/June 2025/Team Flamingo/Output Data.gif" width="1029" /><br />
+     <br />
+    <strong>[4] Link Excel File to Study—Now a Standalone Option </strong><br />
+     <br />
+    The Link Excel File to Study feature has been moved out of the Input Data tab and is now presented as a standalone option. This improves visibility and gives you easier access to manage your Excel file integration with the associated Study in PLEXOS Cloud. <br />
+     <br />
+    Linking your Excel file ensures it is accessible via the PLEXOS Cloud interface and tied to the appropriate Study for end-to-end model lifecycle management. 
+  </p>
+  <p><img height="457" src="../../assets/images/RN_2025/June 2025/Team Flamingo/Link Excel File to Study.png" width="877" /></p>
+  <h4>✅ Key Benefits </h4>
+  <ul class="Disc">
+    <li><strong>Improved Usability:</strong> Cleaner layout and separation of functions reduce visual clutter. </li>
+    <br />
+    <li><strong>Faster Workflows:</strong> Bulk loading and extraction options significantly reduce time spent on repetitive tasks. </li>
+    <br />
+    <li><strong>Greater Clarity:</strong> Clearer control over when and how data is loaded and extracted. </li>
+  </ul>
+  <p> <br />
+    Refer to the detailed <a href="../../Data/Microsoft_Excel_Add-In.htm">PLEXOS Cloud Excel Add-In</a> help article for more information. <br />
+     </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /> </strong></strong><strong>NOTE:</strong> This applies to <strong>Analytics</strong> tier customers only.<strong></strong></p>
+  <hr />
+  <h3>[11] Configure and Manage Multiple Timeseries Files with New Data File Query Configuration Sheet </h3>
+  <p>The <strong>PLEXOS Cloud Excel Add-In</strong> now includes a new <strong>Data File Query Configuration</strong> sheet that enables you to manage and extract multiple timeseries files within the same Study more efficiently. </p>
+  <p><img height="511" src="../../assets/images/RN_2025/June 2025/Team Flamingo/Data File Query Configuration Sheet Image.png" width="1022" /><br />
+     <br />
+    This new configuration table streamlines how you work with timeseries files by allowing you to add and manage multiple files in a single, centralized view. It enables you to selectively extract specific files or load all of them at once into Excel using the Bulk Load functionality, removing the need to process each timeseries file individually. </p>
+  <h4><br />
+    ➤ What It Does?</h4>
+  <p>The <strong>Data File Query Configuration</strong> sheet lists your timeseries files in a structured, editable table and works seamlessly with the <strong>Bulk Load </strong>functionality.  </p>
+  <p><img height="446" src="../../assets/images/RN_2025/June 2025/Team Flamingo/Data File Query Configuration Sheet.gif" width="1032" /><br />
+     <br />
+    The table consists of the following columns: </p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Row ID:</strong> Auto-generated row number for tracking individual file entries. </li>
+    <br />
+    <li><strong>Timeseries:</strong> Name of the selected timeseries file from your Study. </li>
+    <br />
+    <li><strong>Sheet Name: </strong>The target Excel sheet where data from the timeseries file will be loaded. </li>
+    <br />
+    <li><strong>Extract: </strong>Set to YES or NO to determine whether the file should be loaded when using the <strong>Load All</strong> option in the <strong>Bulk Load</strong> section. </li>
+  </ul>
+  <p> </p>
+  <h4>➤ How This Helps? </h4>
+  <ul class="Disc">
+    <li>Enables you to configure multiple file extractions in one place. </li>
+    <br />
+    <li>Saves time by automating the bulk loading process based on extract flags. </li>
+    <br />
+    <li>Provides better visibility and control over which timeseries files are processed. </li>
+  </ul>
+  <p> <br />
+    This enhancement ensures a more flexible and user-friendly way to manage large sets of input data files when working with complex models. <br />
+     <br />
+    Refer to the detailed <a href="../../Data/Microsoft_Excel_Add-In.htm">PLEXOS Cloud Excel Add-In</a> help article for more information. <br />
+     </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /> </strong></strong><strong>NOTE:</strong> This applies to <strong>Analytics</strong> tier customers only.<strong></strong></p>
+  <hr />
+  <h3>[12] Stay Focused with Background Data Loading in Excel Add-In </h3>
+  <p>The<strong> PLEXOS Cloud Excel Add-In </strong>now supports <strong>background data loading </strong>for both <strong>input </strong>and <strong>output </strong>operations, allowing you to remain on your active worksheet while data loads in the background. </p>
+  <h4>➤ What Changed?  </h4>
+  <p>Previously, when loading a <strong>timeseries data file </strong>(via the Input Data tab) or <strong>extracting output data </strong>(via the Output tab), the Add-In would automatically switch your view to the newly created or updated sheet. This constant shifting disrupted the workflow, especially when working with large data sets or configuring multiple sheets in parallel. </p>
+  <h4>➤ What’s New? </h4>
+  <p>With this update: </p>
+  <p> </p>
+  <ul class="Disc">
+    <li>✅ Input and Output data loading now happens in the background. </li>
+    <br />
+    <li>✅ You remain on your current active sheet, even when loading multiple files or layouts.   </li>
+    <br />
+    <li>✅ Applies to both one-time and bulk load/extract operations. </li>
+  </ul>
+  <h4><img height="446" src="../../assets/images/RN_2025/June 2025/Team Flamingo/Input Data.gif" width="1032" /><br />
+    <br />
+    ➤ Why This Matters? 
+  </h4>
+  <p>This enhancement eliminates unnecessary screen shifts, improves focus, and boosts productivity, especially for users managing multiple configurations or working with large simulation datasets. </p>
+  <p> </p>
+  <p>Now, you can continue working without interruption while your data is being processed in the background. <br />
+     </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nwse-resize;" width="17" /> </strong></strong><strong>NOTE:</strong> This applies to <strong>Analytics</strong> tier customers only.<strong></strong></p>
+  <hr />
+  <h3>[13] Better Error Tracking and Data Load Validation in the Excel Add-In </h3>
+  <p>The <strong>Logs </strong>sheet in the <strong>PLEXOS Cloud Excel Add-In</strong> has been enhanced with additional validations and error messages, providing clearer insights into input/output operations and helping you troubleshoot issues more efficiently. <br />
+     <br />
+    These updates improve visibility into data loading behaviors and support the recently introduced <em><strong>Study-Agnostic Output Query Configuration</strong></em> feature.<em></em> </p>
+  <h4>➤ New Validation Messages for Input and Output Data Loading </h4>
+  <p>When loading data using the Input or Output tabs, the Add-In now logs specific status messages to help you quickly assess the result of the operation: </p>
+  <p> </p>
+  <p>✅ Success </p>
+  <ul class="Disc">
+    <li><strong>Message:</strong> <strong><em>Output Data loaded successfully. </em></strong></li>
+    <li>Indicates that the data was loaded completely without any issues. </li>
+  </ul>
+  <p> </p>
+  <p>⚠️ No Data Loaded </p>
+  <ul class="Disc">
+    <li><strong>Message:</strong> <strong><em>No Data loaded. Check the Logs sheet for more details. </em></strong></li>
+    <li>Triggered when the data could not be loaded due to a configuration or connection issue. </li>
+  </ul>
+  <p> </p>
+  <p>⚠️ Partial Load </p>
+  <ul class="Disc">
+    <li><strong>Message:</strong> <strong><em>Output Data loaded partially. Check the Logs sheet for more details. </em></strong></li>
+    <li>Indicates that only some of the data was loaded into the Excel sheet, and further investigation is needed. </li>
+  </ul>
+  <p> </p>
+  <h4>➤ Logs for Study-Agnostic Output Query Errors </h4>
+  <p>As of the <strong>May 2025 Release, </strong>the Output Query Configuration sheet now supports Study-Agnostic behavior, allowing you to retain diagnostic settings when switching between Studies.</p>
+  <p> </p>
+  <p>To support this functionality, the <strong>Logs </strong>sheet now displays validation messages when invalid or unmatched configurations are detected during a Study switch. <br />
+     <br />
+    <strong>Example: </strong><br />
+     <br />
+    If you previously added a Solution from <strong>Model A, </strong>and upon switching to a new Study,<strong> Model A</strong> does not exist: 
+  </p>
+  <p> </p>
+  <ul class="Disc">
+    <li>The <strong>Model </strong>and <strong>Solution </strong>columns in the Output Query Configuration sheet will be left blank. </li>
+    <br />
+    <li>The Logs sheet will display the following error message: 
+      <ul>
+        <li><em><strong>&quot;Model Name &#39;X&#39; from the previous Study was not found in the selected Study. It has been left blank. Please fill in the correct details.&quot; </strong></em></li>
+      </ul>
+    </li>
+  </ul>
+  <p> </p>
+  <p><img height="431" src="../../assets/images/RN_2025/June 2025/Team Flamingo/Study Agnostic Logs.gif" width="1029" /></p>
+  <p> </p>
+  <p>These validations help ensure you’re always aware of data load status and potential mismatches when working across multiple Studies, reducing confusion and improving overall reliability within your Excel-based workflows. <br />
+     <br />
+    Refer to the detailed <a href="../../Data/Microsoft_Excel_Add-In.htm">PLEXOS Cloud Excel Add-In</a> help article for more information. <br />
+     <br />
+    <strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /> </strong></strong><strong>NOTE:</strong> This applies to <strong>Analytics</strong> tier customers only.
+  </p>
+  <hr />
+  <h2 id="DH" style="text-align: center"><span style="text-align:center;"><a>★ Datahub ★</a></span></h2>
+  <h3>[14] Interact with Datahub via User Interface for Easier File Management [BETA]</h3>
+  <p>In the <strong>May 2025 </strong>Release, PLEXOS Cloud introduced <strong>Datahub,</strong> Energy Exemplar’s cloud-native, tenant-based collaborative storage system designed for managing simulation-related files and artifacts in a secure, scalable way.</p>
+  <p> </p>
+  <p>Datahub offers simplified version control, streamlined access, and centralized file management across your organization. Until now, it was accessible only via the PLEXOS CLI, enabling file uploads, downloads, and referencing through command-line operations. </p>
+  <p> </p>
+  <p>With this release, you can now interact with<strong> Datahub through a dedicated User Interface, </strong>making file management more visual and intuitive.</p>
+  <h4>➤ How to Access the Datahub:</h4>
+  <p>Refer to the following table to access the Datahub links for your environment:</p>
+  <table border="1" cellpadding="1" cellspacing="1" class="borderonly" style="border-collapse:collapse; width:100%">
+    <colgroup>
+      <col style="width:50%" />
+      <col style="width:50%" />
+    </colgroup>
+    <tbody>
+      <tr>
+        <th>Enviornment</th>
+        <th>Datahub Link</th>
+      </tr>
+      <tr>
+        <td>AU Prod</td>
+        <td><a href="https://datahub-web-au.energyexemplar.com">https://datahub-web-au.energyexemplar.com</a></td>
+      </tr>
+      <tr>
+        <td>AU-BCS Prod</td>
+        <td><a href="https://datahub-web-au-bcs.energyexemplar.com">https://datahub-web-au-bcs.energyexemplar.com</a></td>
+      </tr>
+      <tr>
+        <td>NA Prod</td>
+        <td><a href="https://datahub-web-eeprod-na.energyexemplar.com">https://datahub-web-eeprod-na.energyexemplar.com</a></td>
+      </tr>
+      <tr>
+        <td>NA-BCS Prod</td>
+        <td><a href="https://datahub-web-wu3-bcs.energyexemplar.com">https://datahub-web-wu3-bcs.energyexemplar.com</a></td>
+      </tr>
+      <tr>
+        <td>EU Prod</td>
+        <td><a href="https://datahub-web-eu.energyexemplar.com">https://datahub-web-eu.energyexemplar.com</a></td>
+      </tr>
+      <tr>
+        <td>AEMO Prod</td>
+        <td><a href="https://datahub-web-aemo-aue.energyexemplar.com">https://datahub-web-aemo-aue.energyexemplar.com</a></td>
+      </tr>
+      <tr>
+        <td>INDIA Prod</td>
+        <td><a href="https://datahub-web-ind.energyexemplar.com ">https://datahub-web-ind.energyexemplar.com</a> </td>
+      </tr>
+      <tr>
+        <td>SA Prod</td>
+        <td><a href="https://datahub-web-sa.energyexemplar.com">https://datahub-web-sa.energyexemplar.com</a></td>
+      </tr>
+      <tr>
+        <td>UAE Prod</td>
+        <td><a href="https://datahub-web-uae.energyexemplar.com ">https://datahub-web-uae.energyexemplar.com </a></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4>➤ What You Can Now Do in the Datahub UI:</h4>
+  <ol class="Decimal">
+    <li><strong>Create Folders:</strong> Use the <strong>New Folder</strong> button to organize your files with folder structures.<br />
+      <br />
+      <strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nwse-resize;" width="17" /> </strong></strong><strong>NOTE: </strong>When creating folders/files in the <strong>Datahub </strong>via the <strong>UI </strong>or <strong>CLI,</strong> ensure the folder names do not include special characters such as <strong>| * &lt; &gt; / | I am running a few minutes late; my previous meeting is running over. ? : &quot;</strong>  and do not begin with an <strong>exclamation mark (!),</strong> as these are restricted to maintain consistency and prevent pathing issues.
+    </li>
+    <br />
+    <li><strong>Upload Files or Folders: </strong>Upload files directly into Datahub using the <strong>Upload </strong>functionality. Currently, you can upload one <strong>file at a time with a maximum file size of 800 MB,</strong> ensuring secure and efficient data transfer to your tenant&#39;s storage.</li>
+    <br />
+    <li><strong>Search Files or Folders: </strong>Use the Search Bar at the top to quickly locate specific files or folders by name, helping you navigate large file structures with ease.</li>
+    <br />
+    <li><strong>Delete Files or Folders:</strong> Select one or more files/folders and click the Delete icon to remove them.</li>
+    <br />
+    <li><strong>Download Files: </strong>Easily download one or multiple files using the Download button in the top-right toolbar.</li>
+    <br />
+    <li><strong>Copy File Path:</strong> Copy the relative path of a selected file for use in CLI references or for sharing within your team.</li>
+    <br />
+    <li><strong>Switch Views:</strong> Toggle between Grid or Tile View to suit your preference for navigating content.</li>
+    <br />
+    <li><strong>Refresh File List:</strong> Use the Refresh icon to instantly update the view and reflect new additions or changes made to your tenant storage.</li>
+  </ol>
+  <p> </p>
+  <p>Refer to the following GIF for an example:</p>
+  <p><img height="494" src="../../assets/images/RN_2025/June 2025/Team Sandpiper - Datahub/Datahub UI.gif" width="1020" /></p>
+  <p> </p>
+  <p>This update empowers you to manage and organize your simulation files with greater ease, with no CLI commands required, allowing faster onboarding, better team collaboration, and improved overall usability.</p>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nwse-resize;" width="17" /> </strong></strong><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics</strong> tier customers.</p>
+  <hr />
+  <h2 id="UA" style="text-align: center"><span style="text-align:center;"><a>★ User Announcements ★</a></span></h2>
+  <h3>[15] Using Datahub with Service Principal Authentication via CLI</h3>
+  <p>If you are using <strong>Service Principal Authentication </strong>to access PLEXOS Cloud CLI, typically used for automated or headless processes, you may need to take additional steps to access Datahub.</p>
+  <h4>🛠 Why This Matters?</h4>
+  <p>Service Principal clients created in <strong>Central License Manager (CLM) </strong>are currently assigned the <strong>Application role </strong>by default. However, the Datahub permission system does <strong>not yet recognize the Application role</strong> for automatic access. As a result, these clients do not inherit access to Datahub folders unless permissions are explicitly granted.</p>
+  <h4>🔐 How to Grant Datahub Access to a Service Principal?</h4>
+  <p>To ensure your Service Principal client can access Datahub, you must manually assign read/write permissions using the CLI:</p>
+  <p> </p>
+  <p>pxc datahub permission add-update --remote-path &quot;/&quot; --permissionType &quot;User&quot; --id &quot;xxx-xxx-xxx-xxx-xxx&quot; --read true --write true </p>
+  <p> </p>
+  <ul class="Disc">
+    <li>Replace <strong><em>&lt;clientId&gt; </em></strong>with the actual Client ID of your Service Principal.</li>
+    <li>The <strong><em>remote-path &quot;/&quot; </em></strong>refers to the root of the Datahub directory, but you can specify subfolders if needed.</li>
+    <li>This command gives the client permission to read and write within the defined Datahub path.</li>
+  </ul>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nwse-resize;" width="17" /> </strong></strong><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics</strong> tier customers.</p>
+  <hr />
+  <h3>[16] PLEXOS Cloud Toolkit (CLI) Upgrade Failure When Authenticator Is Running</h3>
+  <p>If you’re attempting to upgrade the <strong>PLEXOS Cloud Toolkit (CLI)</strong> and the process fails midway, this will help you avoid the issue and recover if needed.</p>
+  <p> </p>
+  <h4>⚠️Why This Matters:</h4>
+  <p>When you start a <strong>PLEXOS Cloud Toolkit (CLI)</strong> upgrade, the installer tries to replace key components such as <strong>EnergyExemplar.Authenticator.Common.dll.</strong> </p>
+  <p><br />
+    If the <strong>Authenticator</strong> or <strong>PLEXOS Cloud Toolkit (CLI)</strong> is running in the background, the upgrade installer cannot replace the installer files that are already in use by another process, such as the authenticator. This causes the upgrade to fail, and in some cases, the <strong>PLEXOS Cloud Toolkit (CLI)</strong> is removed entirely, which means you will not be able to run any <strong>pxc</strong> commands.</p>
+  <p> </p>
+  <h4>🛠 What You Might See:</h4>
+  <p>During the upgrade, you might see an error like:</p>
+  <p> </p>
+  <ul class="Disc">
+    <li>&quot;<strong>System.IO.IOException: The process cannot access the file because it is being used by another process</strong>.&quot;</li>
+  </ul>
+  <p><br />
+    Afterward, if you try to use the PLEXOS Cloud Toolkit (CLI), you may also see:</p>
+  <p> </p>
+  <ul class="Disc">
+    <li>&quot;&#39;<strong>pxc&#39; is not recognized as an internal or external command</strong>&quot;</li>
+  </ul>
+  <p> </p>
+  <h4>✅ What You Should Do</h4>
+  <p>Before starting the upgrade perform the following steps:</p>
+  <p> </p>
+  <ol class="AlphaNumeric">
+    <li>Open <strong>Task Manager</strong>.</li>
+    <br />
+    <li>Go to the <strong>Details</strong> tab.</li>
+    <br />
+    <li><span style="font-size:12.0pt"><span style="line-height:115%"><span style="font-family:&quot;Objektiv Mk1&quot;,sans-serif">Check if <strong>EnergyExemplar.authenticator.exe</strong> is running in the list. If it is, right-click it and select <strong>End Task</strong> to close it completely</span></span></span></li>
+    <br />
+    <li>Then run the upgrade using:
+      <ul class="Disc">
+        <li><strong>pxc upgrade install</strong></li>
+      </ul>
+    </li>
+  </ol>
+  <p> </p>
+  <p>If the upgrade has already failed and the <strong>PLEXOS Cloud Toolkit (CLI)</strong> is no longer recognized:</p>
+  <ul class="Disc"><br />
+    <li>Download the latest installer from the PLEXOS Cloud Marketplace.</li>
+    <br />
+    <li>Install the PLEXOS Cloud Toolkit (CLI) again manually.<br />
+       </li>
+  </ul>
+  <hr />
+  <h2 style="text-align: center"><span style="text-align:center;"><a id="KI">★ Known Issues ★</a></span></h2>
+  <h3>[17] Known Issue: License Not Refreshed Across Environments</h3>
+  <p>You may encounter an issue where your license appears valid after logging in, but still fails to refresh, preventing you from running commands in the <strong>PLEXOS CLI</strong> or <strong>Desktop</strong>.</p>
+  <p> </p>
+  <h4>➤ Symptoms:</h4>
+  <p>After running login commands like <strong>pxc auth login</strong>, you might see a message saying “<strong>Login successful</strong>”. However, when you try to execute any command (e.g., cloning a study or refreshing the license), the following error appears:</p>
+  <p> </p>
+  <p>“<strong>Cloud license found but appears corrupt. Please authenticate against your selected environment to refresh the license.</strong>”</p>
+  <p><br />
+    In the log, you’ll also find a message like:</p>
+  <p><br />
+    “<strong>Cloud license issued by PreProd, but current environment set to Aquila. Must use original environment to retrieve license.</strong>”</p>
+  <p> </p>
+  <h4>➤ Root Cause:</h4>
+  <p>Your license is tied to the environment where it was fetched initially (e.g., PreProd, Aquila, or another). If you log in to a different environment than the one where the license was issued, <strong>PLEXOS</strong> cannot validate or refresh it, even if your login was successful.</p>
+  <p> </p>
+  <h4>➤Recommended Action:</h4>
+  <ul class="Disc">
+    <li>Always log in and refresh your license in the same environment where you initially activated it.</li>
+    <li>For example, if you fetched <strong>AU Prod</strong>, you must log back into <strong>AU Prod</strong> for any license refresh actions.</li>
+    <li>Avoid switching between environments (e.g., BCS and non-BCS) for license operations. Doing so may lead to corrupt or unrecognized licenses.</li>
+    <li>Clear cached license data and re-authenticate cleanly using the correct environment if needed.<br />
+       </li>
+  </ul>
+  <p> </p>
+  <p> </p>
+</body>
+</html>

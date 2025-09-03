@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <meta name="generator" content="Adobe RoboHelp 2022"/>
+  <title>April 2024 Release Notes</title>
+  <meta name="topic-status" content="Draft"/>
+  <link rel="stylesheet" type="text/css" href="../../assets/css/default.css"/>
+  <meta name="rh-authors" content="Nageshwar"/>
+  <meta name="rh-index-keywords" content="Jan 2024 Release,January 2024 Release Notes"/>
+<meta name="robots" content="noindex, nofollow"/></head>
+<body onload="displayLastModifiedDate()">
+  <p style="color: white; font-size:10px; text-align: right;">Last updated on: <span data-field="date" data-format="MMMM DD, YYYY" style="color: white; font-size: 10px;">May 03, 2024</span></p>
+  <h1>April 2024 Release Notes</h1>
+  <p> </p>
+  <h1>Highlights of the April 2024 Release:</h1>
+  <ul>
+    <li><a href="#1one">Solution Output Analysis (Map, Grid, and Solution Reports)</a>
+      <ul>
+        <li>Analyze Output Using Configurable Charts on the Solutions Page <br/>
+           
+          <ul>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li><a href="#3three">Model Execution </a>
+      <ul>
+        <li>Simplified Study Management: Ensure Consistency with Study Level Simulation Preferences</li>
+        <li>Enhanced Distribution Run Analysis with the Monte Carlo Outage Distribution Method </li>
+        <li>Enhanced Distribution Run Analysis with the Planning Distribution Method </li>
+        <li>Export Up To a Year of Compute Credit Usage Data at Once</li>
+        <li>Redesigned Welcome Email for Central License Manager</li>
+      </ul>
+    </li>
+  </ul>
+  <p> </p>
+  <ul>
+    <li><a href="#2two">BI Analytics</a>
+      <ul>
+        <li>Enhanced BI Analytics: Analyze Custom Column Calculations in BI Analytics </li>
+      </ul>
+    </li>
+  </ul>
+  <ul><br/>
+    <li><a href="#4four">Model Building and Editing (Desktop Integration and Excel)</a>
+      <ul>
+        <li>Install the PLEXOS Cloud Excel Add-In in One Click from the Microsoft Store</li>
+        <li>Easily Switch Between Different Tenants Within Excel Add-In, CLI, PLEXOS Desktop, and PLEXOS Cloud</li>
+        <li>Change the Variable Object in Any Property Sheet of Excel Add-In</li>
+        <li>Refresh the Excel Add-In Data in One Click</li>
+        <li>Easily Access Simulation Data in PLEXOS Desktop</li>
+        <li>Repair Study in PLEXOS Desktop<br/>
+           </li>
+      </ul>
+    </li>
+    <li><a href="#5five">Administration (Simulation Management and Storage Management)</a>
+      <ul>
+        <li>Generate Login Keys and Secrets within the Access Keys Page in the Central License Manager<br/>
+           </li>
+      </ul>
+    </li>
+  </ul>
+  <ul>
+    <li><a href="#5five">Additional Improvements and Bug Fixes</a>
+      <ul>
+        <li>Bug Fix: Automatic Deletion of Solutions in March Release<br/>
+           </li>
+      </ul>
+    </li>
+  </ul>
+  <h2 id="1one">Solution Output Analysis (Map, Grid and Solution Reports)</h2>
+  <h3>Analyze Output Using Configurable Charts on the Solutions Page </h3>
+  <p>The <strong>CHART VIEW</strong> feature is almost here! <br/>
+     </p>
+  <p>We are fine-tuning a few internal aspects to ensure the best possible experience for you. As a result, the Chart View functionality has been extended from its originnally scheduled date.</p>
+  <p> </p>
+  <p>Please be assured that the Chart View functionality will be made accessible to customers in the <strong>upcoming May Release</strong>. Your understanding and patience during this period are greatly appreciated.</p>
+  <p> </p>
+  <p>Learn more about the Chart View in the <a href="../../Solutions/Maps_Tab/Output_Data_Grid_Page.htm">Output Data Grid tab</a> article.</p>
+  <p> </p>
+  <p> </p>
+  <h2 id="3three">Model Execution</h2>
+  <h3>Simplified Study Management: Ensure Consistency with Study Level Simulation Preferences</h3>
+  <p>The Overview page now includes Study level <strong>Simulation Preferences</strong> where Analysts can set the default <strong>Engine Version, </strong>default <strong>Virtual Machine, </strong>and default <strong>Locale </strong>settings for the selected Study. These preferences are only applicable for the <strong>Single </strong>Run type. The Study level Simulation Preferences offer the following benefits: </p>
+  <p> </p>
+  <ul class="Disc">
+    <li>Reduces the need to repeatedly adjust common settings for the selected Study. </li>
+    <li>Ensures uniformity in the Engine Version, Virtual Machine, and Locale settings across all Models within the Study. </li>
+    <li>This enhancement simplifies workflow, saving time and effort for users.</li>
+  </ul>
+  <p><img height="369" src="../../assets/images/RN_2024/Apr 2024 Release SS/Thunderbird/Simulation Level Settings/Overview.png" width="743"/></p>
+  <p> </p>
+  <p>Once the Analysts have set the Study level Simulation preferences on the Overview page, users can view those preferences labelled as <strong>Study Default</strong> in the Run Configuration for easier identification. </p>
+  <p> </p>
+  <p>For example, </p>
+  <p> </p>
+  <p><img height="377" src="../../assets/images/RN_2024/Apr 2024 Release SS/Thunderbird/Simulation Level Settings/Study Level Label.png" width="745"/></p>
+  <p> </p>
+  <p>Learn more about <a href="../../Simulations/Manage_Study_Level_Simulation_Preferences.htm">Manage Study Level Simulation Preferences.</a></p>
+  <p> </p>
+  <h3>Enhanced Distribution Run Analysis with the Monte Carlo Outage Distribution Method</h3>
+  <p>The Run Configuration panel includes the <strong>Monte Carlo Outage </strong>Distribution Method as a new <strong>Distribution </strong>Run type. The Monte Carlo Outage Distribution Method operates on Outage sample draws and enables users to split their Simulation based on Outage sample draws defined in the Stochastic Object of Model. </p>
+  <p> </p>
+  <p>This method is beneficial when users wish to divide the Simulation into outage samples, executing each outage sample concurrently on separate Virtual Machines (VMs), rather than running all outage samples on a single VM.</p>
+  <p> </p>
+  <p><strong>NOTE: </strong>To use the Monte Carlo Outage method, ensure that you have a <strong>Stochastic Object</strong> enabled in your model.</p>
+  <p> </p>
+  <p><img height="372" src="../../assets/images/RN_2024/Apr 2024 Release SS/Thunderbird/Monte Carlo Outage/Overview - Monte Carlo Outage.png" width="751"/></p>
+  <p> </p>
+  <p>Users can select the Monte Carlo Outage from the Distribution Method dropdown and specify the required Number of Divisions to Run the Monte Carlo Outage for their respective Simulations. </p>
+  <p> </p>
+  <p>For example, if the Model is defined with 30 outage sample draws and a user requests 3 for the Number of Divisions, then each Virtual Machine will Run only 10 Outage samples, with the total being 30  <br/>
+    Outage samples. </p>
+  <p> </p>
+  <p>Please refer to GIF below to access the Monte Carlo Outage Distribution Method: </p>
+  <p> </p>
+  <p><img height="372" src="../../assets/images/RN_2024/Apr 2024 Release SS/Thunderbird/Monte Carlo Outage/Monte Carlo Outage GIF.gif" width="751"/></p>
+  <p> </p>
+  <p>Users can stitch the Solutions in two ways: </p>
+  <p> </p>
+  <ol class="Decimal">
+    <li>Before the Simulation Run, on the Run Configuration panel, users can click the checkbox of Stitch Solutions once Simulation completes to stitch the generated solutions.  </li>
+    <li>Alternatively, after the Simulation Run, users can navigate to the Simulations page, locate the respective model, and use the Stitch Solutions option from the Kabab Menu. Please refer to the detailed article <a href="../../Models/Distributed_(Monte_Carlo_Chronological_Split_Execution)_Runs.htm">Distributed Runs (energyexemplar.com)</a> for more details. </li>
+  </ol>
+  <p> </p>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers. <br/>
+     </p>
+  <p>Learn more about <a href="../../Models/Distributed_(Monte_Carlo_Chronological_Split_Execution)_Runs.htm">Distributed Runs (energyexemplar.com).</a> </p>
+  <p> </p>
+  <p> </p>
+  <h3>Enhanced Distribution Run Analysis with the Planning Distribution Method</h3>
+  <p>The Run Configuration panel now includes the <strong>Planning </strong>distribution method for a <strong>Distribution </strong>Run type. The Planning Distribution Method is beneficial when users want to split the Planning Horizon of the Model with Horizon Units such as Year, Month, Week, and Day.</p>
+  <p> </p>
+  <p><img height="375" src="../../assets/images/RN_2024/Apr 2024 Release SS/Thunderbird/Planning/Plannig.png" width="754"/></p>
+  <p> </p>
+  <p>Users can now select the Planning method from the Distribution Method dropdown and specify the required Number of Divisions and Horizon Units such as Year, Month, Week and Day to Run the Planning method for their respective Simulations.    </p>
+  <p> </p>
+  <p>For example, if the Planning Horizon for a Model is set to 10 years, and a user requests 2 Divisions with Horizon Units set to Years, then each Virtual Machine will Run for 5 years. </p>
+  <p> </p>
+  <p>Please refer to GIF below to access the Planning Distribution Method: </p>
+  <p> </p>
+  <p><img height="376" src="../../assets/images/RN_2024/Apr 2024 Release SS/Thunderbird/Planning/Planning Steps.gif" width="756"/></p>
+  <p> </p>
+  <p>Users can stitch the Solutions in two ways: </p>
+  <p> </p>
+  <ol class="Decimal">
+    <li>Before the Simulation Run, on the Run Configuration panel, users can click the checkbox of Stitch Solutions once Simulation completes to stitch the generated solutions.  </li>
+    <li>Alternatively, after the Simulation Run, users can navigate to the Simulations page, locate the respective model, and use the Stitch Solutions option from the Kabab Menu. Please refer to the detailed article <a href="../../Models/Distributed_(Monte_Carlo_Chronological_Split_Execution)_Runs.htm">Distributed Runs (energyexemplar.com)</a> for more details. </li>
+  </ol>
+  <p> </p>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers. <br/>
+     </p>
+  <p>Learn more about <a href="../../Models/Distributed_(Monte_Carlo_Chronological_Split_Execution)_Runs.htm">Distributed Runs (energyexemplar.com).</a> </p>
+  <p> </p>
+  <p> </p>
+  <h3>Export Up To a Year of Compute Credit Usage Data at Once</h3>
+  <p>Cloud Admins can now review their Credit usage for up to one year by exporting Compute Credits usage data from the <strong>Admin &gt; Subscription page &gt; USAGE tab</strong>.</p>
+  <p> </p>
+  <p>Admins can utilize the <strong>Export </strong>icon to download Credit usage data for various durations including 3 Months, 6 Months, 9 Months, a Year, or a Custom Date Range (not exceeding 1 year). The exported data will be in CSV format, ensuring compatibility with analysis tools like Excel. This provides Admins with a more efficient approach to analyze Compute Credit usage data. </p>
+  <p> </p>
+  <p><img height="361" src="../../assets/images/RN_2024/Apr 2024 Release SS/Harrier/Export Compute Credit usage data for a year.gif" width="759"/></p>
+  <p> </p>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers.</p>
+  <p> </p>
+  <p> </p>
+  <h3>Redesigned Welcome Email for Central License Manager</h3>
+  <p>We have refreshed the appearance of the Welcome Email that users receive upon being added to the Central License Manager. The new design includes a more visually appealing layout and incorporates additional information to enhance user understanding.</p>
+  <p><br/>
+    Users will now find the name of the Tenant they&#39;ve been added to prominently displayed in the Welcome Email. This will keep users informed about the specific Tenant they&#39;ve been added to right from the start.</p>
+  <p> </p>
+  <p><img height="404" src="../../assets/images/RN_2024/Apr 2024 Release SS/Sarus/Updated Welcome email.png" width="344"/><br/>
+     </p>
+  <p><b><span style="font-size:11.0pt"><span style="line-height:107%"><span style="font-family:&quot;Calibri&quot;,sans-serif">NOTE: </span></span></span></b><span style="font-size:11.0pt"><span style="line-height:107%"><span style="font-family:&quot;Calibri&quot;,sans-serif">This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers.</span></span></span><span style="font-size:11.0pt"><span style="line-height:107%"><span style="font-family:&quot;Calibri&quot;,sans-serif"></span></span></span></p>
+  <p> </p>
+  <h2 id="2two">BI Analytics</h2>
+  <h3>Enhanced BI Analytics: Analyze Custom Column Calculations in BI Analytics </h3>
+  <p> </p>
+  <p>Previously users could not do calculations like multiplication, division, addition, and subtraction on data within BI Analytics. Now, users can leverage their existing or new calculations in Solution Reports in BI Analytics as well. This provides more flexibility in presenting dashboards and reports to stakeholders with BI Analytics and Executive Views.  </p>
+  <p>Solution Reports allows users to take output properties and create custom columns with calculated values. For example, a user could create a Total Emission Cost column and customize the column formula to define their own formulas and conduct any further calculations within their reports. This calculation can now be leveraged inside BI Analytics. <br/>
+     <br/>
+    Previously, while users could perform custom column calculations on Solution Reports accessible from <strong>Reports &gt; My Reports</strong> under the Solutions page, viewing these values in BI Analytics was not supported. With this enhancement, users can now view any <strong>custom column calculations</strong> made on <strong>Solution Reports</strong> in<strong> BI Analytics. </strong></p>
+  <ol class="Decimal">
+    <li><strong>Custom Column Calculated Values in BI Analytics:</strong> This enhancement benefits users to view custom calculated values alongside the existing Solution data in a robust BI reporting and dashboarding tool. It empowers managers and stakeholders to analyze outputs through customizable dashboards.<br/>
+      <img height="342" src="../../assets/images/RN_2024/Apr 2024 Release SS/Bluejay/Latest Custom Column Calculation image.png" width="685"/>
+    </li>
+    <li><strong>Option to select Solution Reports from the Run Configuration:  </strong>Users can select their <strong>Solution Reports</strong> from the <strong>Run Configuration &gt; Custom Run Configuration &gt; Advanced Configuration</strong> panel to include custom column calculations for their Solutions.<br/>
+      <img height="343" src="../../assets/images/RN_2024/Apr 2024 Release SS/Bluejay/Solution Report.png" width="689"/>
+    </li>
+  </ol>
+  <p>Refer to the example below to understand the custom column calculation:  </p>
+  <ul class="Disc">
+    <li>For instance, in the screenshot below, the Build Cost is defined with the formula <strong>&quot;Generator_Generators_Annualized Build Cost + Battery_Batteries_Annualized Build Cost&quot;.</strong> If users wish to convert this cost into Gigawatt (GW) units or perform any other custom calculation, they can edit the existing formula to include simple mathematical operations such as Multiplication, Division, Addition, or Subtraction. In this scenario, to convert Build Cost to GW units, users can simply add the Division method to obtain the desired value: <strong>&quot;Generator_Generators_Annualized Build Cost + Battery_Batteries_Annualized Build Cost / 1000&quot;.  <br/>
+        <img height="390" src="../../assets/images/RN_2024/Apr 2024 Release SS/Bluejay/Example Latest.png" width="693"/></strong></li>
+    <li>Example of Custom Column Calculation from <strong>Reports &gt; My Reports</strong> under <strong>Solutions </strong>page: <br/>
+      <img height="347" src="../../assets/images/RN_2024/Apr 2024 Release SS/Bluejay/Edit the Report.gif" width="694"/><br/>
+       
+    </li>
+  </ul>
+  <p>Refer to the workflow summary below to understand how to view custom column calculated values in BI Analytics: </p>
+  <ol class="RoundSquare">
+    <li>Users can use the above-mentioned custom column calculations to update the generated Solution Reports from <strong>Reports &gt; My Reports</strong> under the Solutions page. Then, they can Run the Models by selecting these custom <strong>Solution Reports</strong> from the Run Configuration panel. After generating the Solution, users need to add the latest Solution to BI Analytics. Once BI Analytics is generated for the latest Solution, users can add new reports in BI Analytics to view their custom column values by selecting the required data points. </li>
+  </ol>
+  <p> </p>
+  <p><strong></strong><strong>NOTE:</strong> Please note that the <strong>custom column calculation in BI Analytics</strong> feature is currently in the <strong>BETA </strong>stage. <br/>
+     </p>
+  <p> </p>
+  <h2 id="4four">Model Building and Editing (Desktop Integration and Excel)</h2>
+  <h3>Install the PLEXOS Cloud Excel Add-In in One Click from the Microsoft Store</h3>
+  <p>Users now have the convenience of adding the Excel Add-In to their Excel web or Excel desktop versions directly through the Microsoft Store. This installation is fully automated and offers users a fast and easy way to install the Excel Add-In in one click on their machine. This eliminates the need for manual downloads and configuration, enabling integration of PLEXOS Cloud functionalities directly within the user&#39;s Excel environment. Previously, users had to follow a series of steps to configure the Excel for installing Add-In.</p>
+  <p> </p>
+  <p><img height="360" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Add Excel Add-In from Microsoft Store.gif" width="734"/></p>
+  <p> </p>
+  <p><strong>NOTE:</strong> This applies to <strong>Analytics </strong>Tier customers only.</p>
+  <p> </p>
+  <p>Learn more about adding <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm">Excel Add-In from the Microsoft Store</a>.</p>
+  <p> </p>
+  <p> </p>
+  <h3>Easily Switch Between Different Tenants Within PLEXOS Cloud, CLI, PLEXOS Desktop, and Excel Add-In</h3>
+  <p>Users now have the flexibility to switch between different tenants within a single environment using the same email ID. During the log in process, users will now get redirected to the <strong>Select a tenant to continue page</strong> (If their email has access to more than one tenant) to choose the desired tenant to work with. Users who belong to a single tenant will be logged in to their respective tenant without being prompted to select a tenant. This eliminates the need for users to create and manage multiple test accounts for each tenant. </p>
+  <p> </p>
+  <p>Once logged in, users can switch to a different tenant without the need to log out and log in again. An active license is required for each tenant. This feature can be leveraged in the PLEXOS Cloud interface, the Command Line Interface (CLI), PLEXOS Desktop, and the Excel Add-In.<br/>
+     </p>
+  <p><img height="329" src="../../assets/images/RN_2024/Apr 2024 Release SS/Harrier/Select a tenant screen.png" width="691"/></p>
+  <p> </p>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers.</p>
+  <p> </p>
+  <p>Learn more about switching between different tenants within <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Getting_Started%2FGetting_Started_Using_PLEXOS_Cloud.htm&amp;rhtocid=_0_2">PLEXOS Cloud</a>, <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=CLI%2FCLI_Toolkit.htm">Command Line Interface (CLI)</a>, <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Cloud_Integration_with_PLEXOS_Desktop%2FPLEXOS_Cloud_Integration_with_PLEXOS_Desktop.htm">PLEXOS Desktop</a>, <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm">Excel Add-In</a>.</p>
+  <p> </p>
+  <p> </p>
+  <h3>Change the Variable Object in Any Property Sheet of Excel Add-In</h3>
+  <p>Excel Add-In users can now change the Variable Object tagged to the Properties of other Classes in the new <strong>Expression Tag</strong> column. When a user Loads the Input Data from the Database, an <strong>Expression Tag</strong> column gets created in the [ClassNameProperty] sheet to the imported dataset. </p>
+  <p><br/>
+    To change a Variable Object for any PLEXOS Property, a dropdown with the list of Variable Objects in the Model will be available. Users can select from the existing Variable in the dropdown and click on the <strong>SAVE DATA</strong> button to save the changes. </p>
+  <p> </p>
+  <p><img height="305" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Edit Variable in the Property sheet.gif" width="737"/></p>
+  <p> </p>
+  <p><strong>NOTE: </strong>This applies to <strong>Analytics </strong>Tier customers only.</p>
+  <p><br/>
+    Learn more about the<a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm"> Microsoft Excel Add-In.</a><br/>
+     </p>
+  <p> </p>
+  <h3>Refresh the Excel Add-In Data in One Click</h3>
+  <p>We have added the new <strong>Refresh </strong>button in the Excel Add-In interface. Users can now easily refresh the data on the page whenever required without restarting the application or manually refreshing the entire worksheet, even if the Excel Add-In comes under any error loop. This feature improves the data reloading experience and reduces the page loading time for users. <br/>
+      <br/>
+    Clicking the Refresh button starts reloading the current page data. Once refreshed successfully, the page shows the updated data from connected sources, ensuring that unsaved changes remain intact.</p>
+  <p> </p>
+  <p><img height="311" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Refresh button.png" width="531"/></p>
+  <p> </p>
+  <p> </p>
+  <p><img height="320" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Refresh button_uses.gif" width="869"/></p>
+  <p> </p>
+  <p><strong>NOTE: </strong>This applies to <strong>Analytics </strong>Tier customers only.</p>
+  <p><br/>
+    Learn more about the<a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm"> Microsoft Excel Add-In.</a></p>
+  <p> </p>
+  <p> </p>
+  <h3>Easily Access Simulation Data in PLEXOS Desktop</h3>
+  <p>The Version History panel in PLEXOS Desktop version <strong>10.0 R03</strong> now includes a new <strong>Simulations </strong>tab, allowing users to view Simulation lists and download Solutions or Solution Log Files directly from the PLEXOS Desktop. The Simulations tab provides easy access to Simulation-related data in one place and a Refresh button to fetch the updated Simulation data. It includes the following columns to provide users with all the Simulation information for the currently selected Study: </p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Model Name</strong> - Shows the list of all executed Simulations.</li>
+    <li><strong>Status</strong> - Shows the state of the Simulation upon completion, categorized as Successful, Failed, Cancelled, or Completed with Error.</li>
+    <li><strong>Started </strong>- Shows the start date and time of the Simulation execution.</li>
+    <li><strong>User </strong>- Shows the name of the user who executed the Simulation.</li>
+    <li><strong>Actions </strong>- Allow users to Download Solution File, Log File, and View in Cloud option for each Simulation.</li>
+  </ul>
+  <p> </p>
+  <p><img height="429" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Simulations tab.png" width="439"/></p>
+  <p> </p>
+  <p><strong>NOTE: </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers.</p>
+  <p> </p>
+  <p>Learn more about the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Cloud_Integration_with_PLEXOS_Desktop%2FPLEXOS_Cloud_Integration_with_PLEXOS_Desktop.htm">PLEXOS Cloud Integration with PLEXOS Desktop.</a></p>
+  <p><br/>
+     </p>
+  <h3>Repair Study in PLEXOS Desktop</h3>
+  <p><strong>NOTE:</strong> The Repair Study option is available in the <strong>PLEXOS Desktop 10.0 R03</strong> and above.</p>
+  <p> </p>
+  <p>When a user changes the Study path or renames the Study folder, it causes a synchronization error between PLEXOS Desktop and Cloud resulting in Study corruption. To address this issue, we have introduced the new <strong>Repair Study</strong> option in PLEXOS Desktop. </p>
+  <p><br/>
+    The Repair Study option enables users to define a new path where the Study exists. This allows users to continue working with Local Studies without the need for manual deletion and download. It effectively resolves corruption issues in Study data files or situations where the folder of a Cloud Study was modified or renamed. </p>
+  <p> </p>
+  <p>Users can easily identify Studies requiring repair by observing a red dot on the Study icon within the <strong>Open an Existing Database</strong> panel in the Welcome Window.<br/>
+     </p>
+  <p><img height="319" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Study Repair_Welcome Window.png" width="355"/></p>
+  <p> </p>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers.</p>
+  <p> </p>
+  <ol class="UpperAlpha">
+    <li><strong>Welcome Window</strong><br/>
+      <br/>
+      Follow the steps mentioned below to repair a Study that has a red dot on the Study icon within the <strong>Open an Existing Database</strong> panel in the Welcome Window: <br/>
+      <br/>
+      1.  To repair this Study, click on the kebab menu next to the Study name.<br/>
+      <br/>
+            <img height="206" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Welcome Window_Repair option.png" width="480"/><br/>
+      <br/>
+      2.  Click on the <strong>Repair </strong>option.<br/>
+      <br/>
+      3.  A window opens on your machine that allows you to select and open the Study from the path where the Study is available now.<br/>
+      <br/>
+            <img height="253" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Select Study file_Study Repair.png" width="480"/><br/>
+      <br/>
+            -OR-<br/>
+      <br/>
+      4.  If you click on the Study Name and the <strong>File not found</strong> error dialog appears as shown below. Click on the <strong>Repair </strong>option to continue.<br/>
+      <br/>
+            <img height="300" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Study click to repair.png" width="442"/><br/>
+      <br/>
+            <img height="143" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/File not Found error.png" width="449"/><br/>
+      <br/>
+      5.  The Repairing process starts, and the status will be shown at the bottom left of the PLEXOS Desktop interface.<br/>
+      <br/>
+            <img height="331" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Repairing Study Status.png" width="451"/><br/>
+      <br/>
+      6.  After the Study is repaired successfully, the status gets changed to Success and the red dot on the Study icon will get disabled.<br/>
+      <br/>
+           <strong> NOTE:</strong> If the Study doesn’t repair, delete the Study from your machine and Clone the same Study from PLEXOS Cloud using the Cloud tab.<br/>
+      <br/>
+            <img height="336" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Repair success.png" width="455"/><br/>
+      <br/>
+       
+    </li>
+    <li><strong>Cloud dropdown</strong><br/>
+       
+      <p>Follow the steps below to repair the Study, when you open a Study directly from the <strong>Open </strong>dropdown in the PLEXOS Desktop and notice the Study repair error:<br/>
+        <br/>
+        1.  Open the Study in PLEXOS Desktop that needs a repair.<br/>
+         
+      </p>
+      <p>2.  An error message, <strong>This Study needs repair </strong>appears at the bottom left of the interface as shown below:<br/>
+        <br/>
+              <img height="423" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Cloud dropdown_study repair.png" width="467"/><br/>
+        <br/>
+        3.  Click on the Cloud dropdown and select the Repair Study option.<br/>
+        <br/>
+              <img height="182" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/cloud dropdown_repair study option.png" width="305"/><br/>
+        <br/>
+        4.  The Study Repair process starts and after successful Repair, the below-shown dialog appears along with the success status at the bottom left of the interface:<br/>
+        <br/>
+        <br/>
+              <img height="359" src="../../assets/images/RN_2024/Apr 2024 Release SS/Flamingo/Study repair_success_cloud dropdown.png" width="398"/>
+      </p>
+    </li>
+  </ol>
+  <p> </p>
+  <p>Learn more about the<a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Cloud_Integration_with_PLEXOS_Desktop%2FPLEXOS_Cloud_Integration_with_PLEXOS_Desktop.htm"> PLEXOS Cloud Integration with PLEXOS Desktop</a>.<br/>
+     </p>
+  <p> </p>
+  <h2 id="5five">Administration (Simulation Management and Storage Management</h2>
+  <h3>Generate Login Keys and Secrets within the Access Keys Page in the Central License Manager</h3>
+  <p>Admins of the Central License Manager (CLM) have access to the new <strong>Access Keys</strong> page, enhancing their capabilities within the system. This page allows Admins to generate or regenerate essential login keys, such as <strong>Client ID, Primary Secret, and Secondary Secret</strong>. These keys enable seamless access to Energy Exemplar services without requiring users to log in to PLEXOS Cloud directly.</p>
+  <p><br/>
+    Located on the Access page, these keys are generic and can be utilized to access Energy Exemplar services like PLEXOS Connect, Command Line Interface (CLI), and Application Programming Interface (API), etc. Admins can regenerate and copy these login keys and secrets multiple times, ensuring smooth access to services.<br/>
+     </p>
+  <p><img height="356" src="../../assets/images/RN_2024/Apr 2024 Release SS/Sarus/Access Keys page.png" width="659"/></p>
+  <p> </p>
+  <p><strong>NOTE: </strong>This applies to any customer who uses PLEXOS Connect, CLI, and API. For Cloud customers, this applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers.</p>
+  <p> </p>
+  <p>Learn more about <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FCentral_License_Manager_(CLM).htm&amp;rhsearch=clm&amp;rhhlterm=clm">generating or regenerating Keys and Secrets using the Access Keys page of the Central License Manager.</a></p>
+  <p> </p>
+  <p> </p>
+  <h2 id="5five">Additional Improvements and Bug Fixes</h2>
+  <h3>Bug Fix: Automatic Deletion of Solutions in March Release</h3>
+  <p>In the March release, we introduced a change where certain Simulations with chained Solutions included an additional entry for the chained Solution in the Model identifiers. This addition inadvertently triggered the auto-archival process, leading to the unnecessary Archiving of older Solutions. Upon review, we determined that this extra entry added no value to the Solution or Model identifier lists. So, we have removed it in the April update to streamline the process and avoid unnecessary Archiving.</p>
+  <p> </p>
+  <p> </p>
+  <p> </p>
+  <p> </p>
+
+</body></html>

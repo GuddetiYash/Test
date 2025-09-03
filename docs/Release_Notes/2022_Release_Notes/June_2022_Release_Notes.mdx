@@ -1,0 +1,210 @@
+# June 2022 Release Notes
+
+### In this article:
+
+- [In-App Reporting](#1one)
+- [Study Management](#7seven)
+- [SAML 2.0 Support](#4four)
+- [Event Detection (Beta Release)](#5five)
+- [Additional Bug Fixes and Improvements](#6six)
+
+ 
+
+For more detailed descriptions of the improvements available in the June
+release, scroll through the topics below.
+
+ 
+
+## **In-App Reporting**
+
+**Calculating Net Present Value (NPV)  **  
+ 
+
+This new feature carries NPV calculation capabilities over to the IRP
+report.  
+ 
+
+With this setting, the report is able to support the formula for NPV
+calculation, Cost/(1+DF)^(Year – FY), where DF is the Discount Factor,
+Cost is the costs incurred in a given year, and FY is the first year in
+the study. Note: Eventually users may be allowed to specify the CY year.
+
+To go to the NPV report, from the Solutions tab, click on the
+**Reports** icon displayed in the top right corner of the screenshot. It
+displays the NPV for years in the Study's horizon.  
+ 
+
+ ![](../../assets/images/RN_2022/June/NPV.jpg)
+
+ 
+
+**Reporting by Category  **  
+ 
+
+This new feature allows you to report the generation by category in the
+LT in the IRP report.
+
+To report by Category, from the Solutions tab, click on the **Reports**
+icon displayed in the top right corner of the screenshot. You can then
+select **Generation by Category - LT Monthly** and/or **Generation by
+Category - LT Yearly** from under EE Reports to view the generation in
+MW by category.
+
+ 
+
+![](../../assets/images/RN_2022/June/ByCateg.jpg)  
+ 
+
+  
+
+## **Study Management  ** 
+
+Administrators can manage access to Studies, as well as manage storage
+by archiving and deleting Studies. In the new Study Management page, an
+Admin can view all Studies along with their owners, members, and
+archival status. Archived Studies can be restored or deleted. Once
+deleted they are permanently removed from the system with no ability to
+undo this action.  
+  
+To change an owner of a Study, double-click on the **Owner** of the
+desired study. A dropdown menu will then appear where you can then
+select the **Owner** of the Study.
+
+![](../../assets/images/RN_2022/June/OwnerChange.jpg)  
+ 
+
+To Archive a Study, find the study in the dropdown list and click
+the **Archive** button as shown below.  
+ 
+
+![](../../assets/images/RN_2022/June/Archive.jpg)  
+ 
+
+To delete a Study first archive it. You can then can go to the **Study
+Management** page under Administration and click to **Delete** under
+Action. You can also find the Study by filtering the Action column to
+find Archived studies.  
+ 
+
+![](../../assets/images/RN_2022/June/Delete.jpg)
+
+##  **SAML 2.0 Support**
+
+SAML is a standard protocol that allows integration with an
+authentication provider for Single Sign-On. This supports Okta and other
+tools that leverage SAML.
+
+ 
+
+Refer to the following article for more information on
+<u><a href="/articles/KB_Article/SAML-2-0-Integration" target="_self"><span
+style="color: #3498db;">SAML 2.0 Integration</span></a></u> for PLEXOS
+Cloud. You can also find more detail
+on<u><span style="color: #3498db;"> </span><a href="/articles/KB_Article/Okta-Integration" target="_self"><span
+style="color: #3498db;">Okta Integration for SAML 2.0 id</span></a></u>
+ here.
+
+##  **Event Detection (Beta Release)**
+
+Event detection aims to reduce the manual efforts of users to identify
+any event/data issues and to reduce iteration to reach desirable
+simulation results. Periods of typical output data are called Events.
+Ideally, after a successful simulation, the user wants to quickly
+validate the outputs.  
+ 
+
+Event Detection can speed up this process by identifying and
+prioritizing time periods that may be of interest for further
+confirmation. We want to make it easier and faster to identify periods
+of time where output data falls outside of the normal range.  
+ 
+
+Using Artificial Intelligence and Machine Learning (AI/ML) techniques,
+PLEXOS Cloud supports Event Detection. From the Solution Summary on any
+successful Solution, you can view a heat map of Events and drill into
+them. This allows you to identify interesting events that may need
+further study such as Price Spikes, Price Drops, and Unserved and Dump
+Energy.  
+
+ 
+
+### Event Detection View
+
+To go to Event detection view, from Solutions tab, click on the **Event
+detection icon** in the top far right as displayed in the screenshot
+below. It will show you the list of events detected along with all the
+possible streams together like variations in Price, Dump Energy and
+Unserved Energy.  
+ 
+
+![](../../assets/images/RN_2022/June/EventDetectionMain.jpg)  
+ 
+
+###  **Solution Summary view**
+
+To see the solution summary, from the Solutions tab, click on the
+**Solution Summary icon** in the top right as shown in the screenshot
+below (highlighted icon).
+
+  
+It will show you the color-coded tabular view of the number of events
+detected, where a 'reddish-pink' color denotes the highest number of
+events, 'yellow' denotes a smaller number of events, and grey (no color)
+denotes there are no events detected during that period of time.  
+ 
+
+![](../../assets/images/RN_2022/June/EventDetection3.jpg)  
+ 
+
+  
+**Navigating from the Solution Summary to view selected properties:**  
+ 
+
+To see the events associated with a selected property and month, you can
+click on any color-coded cell from the Solution Summary view. As you can
+see in the example below, it only displays from the selected month of
+August.  
+ 
+
+![](../../assets/images/RN_2022/June/Navigating.jpg)
+
+ 
+
+### Available Properties
+
+The following is a list of properties for which you can use Event
+Detection:
+
+- Region.UnservedEnergy
+- Region.DumpEnergy
+- Region.Price
+- Region.GenerationCapacityCurtailed
+- Region.ShadowPrice
+- Region.ForcedOutage
+- Region.Maintenance
+- Region.CapacityReserveMargin
+- Region.Generation
+- Region.Load
+- Fuel.Price
+
+  
+******<img src="../../assets/images/Blue_Book_Closed.gif"
+style="cursor: nesw-resize;" />  ****NOTE:** The Event Detection feature
+is still in the beta phase. Please feel free to reach out to EE support
+with any questions or feedback.
+
+##  
+
+## ****Additional Bug Fixes and Improvements****
+
+We have continued to fix bugs affecting user experience, stability, and
+performance, including fixes related to Cloud Bridge. We have also
+continued to make improvements to Congestion Analysis within this
+release.  
+  
+******<img src="../../assets/images/Blue_Book_Closed.gif"
+style="cursor: nesw-resize;" />  ****NOTE:** The Admin Integrations page
+has been removed. This feature will be replaced with new integration
+options in upcoming releases.
+
+****

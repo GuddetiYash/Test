@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="generator" content="Adobe RoboHelp 2022" />
+  <title>September 2023 Release Notes</title>
+  <meta name="topic-status" content="Draft" />
+  <link rel="stylesheet" type="text/css" href="../../assets/css/default.css" />
+  <meta name="rh-authors" content="Jigyasa" />
+  <meta name="rh-index-keywords" content="September 2023" />
+<meta name="robots" content="noindex, nofollow" /></head>
+<body>
+  <h1>September 2023 Release Notes</h1>
+  <p> </p>
+  <h1>Highlights of the September 2023 Release: </h1>
+  <ul>
+    <li><a href="#1one">Solution Output Analysis (Map, Grid and Reports)</a>
+      <ul>
+        <li>View Management: Manage Executive Views</li>
+        <li>Executive View UI Enhancements</li>
+        <li>Support for the Preview Phase in Solutions (Grid, Map, Solution Report, Chart Analysis, and BI Report) (Beta)</li>
+        <li>Introducing Band ID and Timeslice Columns for Improved Visualization</li>
+        <li>Displaying Non-Geocoded Objects in the Congestion Panel</li>
+        <li>Enhanced Study Insight: View PLEXOS Version and Culture on the Overview Page</li>
+      </ul>
+    </li>
+    <li><a href="#2two">Model Execution</a>
+      <ul>
+        <li>Enhanced Solution Stitching with Auto Stitch Option</li>
+        <li>Streamlined Input Phase Value Editing via PLEXOS Cloud and Models Page</li>
+      </ul>
+    </li>
+    <li><a href="#3three">Model Building and Editing (Desktop Integration and Excel)</a>
+      <ul>
+        <li>View the Output Data with the latest Solution file every time</li>
+        <li>View and Edit Dynamic properties in Excel Add-In</li>
+      </ul>
+    </li>
+    <li><a href="#4four">BI Analytics</a>
+      <ul>
+        <li>Solution Comparison: BI Solution Management</li>
+      </ul>
+    </li>
+    <li><a href="#5five">Administration (Simulation Management and Storage Management)</a>
+      <ul>
+        <li>Expanding Logo Upload Options with JPG and PNG Formats</li>
+        <li>Manage Email Notifications for Storage Alerts</li>
+        <li>Admins can Prevent Tenant Users by Triggering new Simulations when all Credits are used</li>
+        <li>Revising &#39;Modeler&#39; into &#39;Analyst&#39; and &#39;Read-only&#39; into &#39;Reviewer&#39; Licenses</li>
+      </ul>
+    </li>
+    <li><a href="#6six">Additional Improvements and Bug Fixes</a></li>
+    <li><a href="#7seven">Announcements</a></li>
+    <li><a href="#8eight">Known Issues</a></li>
+  </ul>
+  <p> </p>
+  <h2 id="1one">Solution Output Analysis (Map, Grid and Reports) </h2>
+  <h3>View Management: Manage Executive Views</h3>
+  <p>Executive View management is now available for users to see a detailed list of Views published within a Study. The Study Overview page contains a new Views tab which displays a complete list of all the Executive Views published for the Study . View management allows users to better manage already shared Views and provide more control to perform further actions on Views. From Actions menu, the already published Views can be deleted from the list.</p>
+  <p> </p>
+  <p><img height="438" src="../../assets/images/RN_2023/September 2023 Release SS/ViewMgtHome.png" style="border-style: solid;" width="818" /></p>
+  <p> </p>
+  <p>Learn more about<a href="../../Reports/Executive_View_in_PLEXOS_Cloud.htm"> Executive Views : View Management</a>.</p>
+  <p> </p>
+  <h3>Executive View UI Enhancements</h3>
+  <ul>
+    <li><strong>Bookmark a View URL</strong>: With this feature, you can now bookmark a View URL in your browser. When you revisit the bookmarked URL, it will automatically display the most recently published View as the default View .</li>
+    <li><strong>Created On</strong>: Now the “Created on” Date of a published View will show the Timestamp along with the Date when the View was created.</li>
+    <li><strong>Enhanced Solution Visibility for Analysts</strong>: Analysts can now see the Solution added to BI for the selected Model and Report during the publishing process.<br />
+      This ensures that users are aware of the solution being used to load the report and minimizes the risk of sharing the wrong report. Currently, users can only see the solution name used; they cannot select the desired Solution.</li>
+  </ul>
+  <p> </p>
+  <p>Learn more about<a href="../../Reports/Executive_View_in_PLEXOS_Cloud.htm"> Executive Views : View Management</a>.</p>
+  <p> </p>
+  <h3>Support for the Preview Phase in Solutions (Grid, Map, Solution Report, Chart Analysis, and BI Report) (Beta)</h3>
+  <p>The &quot;Preview&quot; phase serves a unique purpose distinct from other phases like LT, MT, ST, or PASA . Unlike those phases, Preview doesn’t focus on optimization; instead, it’s all about handling data in its raw form.<br />
+    The Preview feature makes sure that all the important data needed for the current model is kept safe in the Solution. This makes it much easier and faster to review this data. For example, when you have data from different sources or files, which can be hard to look at all at once, Preview lets you easily see everything in one place using the Solution&#39;s view.<br />
+    <br />
+    &#39;Preview&#39; is now added in the Phase selection dropdown for the Grid, Map, and BI Reports pages. This new feature allows users to easily explore further into their data when working with any Solution. They can choose different filters, objects, and details to focus on what&#39;s most important for their analysis. Users can also organize the data by sorting it into columns and easily export or save it.
+  </p>
+  <p> </p>
+  <p><strong>To see the Preview Phase, follow the below steps-</strong></p>
+  <p> </p>
+  <ol>
+    <li>Navigate to a Solution</li>
+    <li>Select the desired Objects and Properties, then click APPLY</li>
+    <li>In the PHASE dropdown menu within the Grid, select PREVIEW as your phase.</li>
+  </ol>
+  <p> </p>
+  <p><img height="432" src="../../assets/images/RN_2023/September 2023 Release SS/PreviewPhase.png" style="border-style: solid;" width="741" /></p>
+  <p> </p>
+  <p> </p>
+  <h3>Introducing Band ID and Timeslice Columns for Improved Visualization</h3>
+  <p>To enable Pivot by Band ID and Timeslice within the Grid, these two columns have been added to the Data Grid and Reports section in PLEXOS Cloud . These columns are available by default in the grid.</p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Band ID:</strong> The Band ID column empowers users to segment data according to different bands which will enhance the depth of analysis and customization.</li>
+    <li><strong>Timeslice</strong><strong>: </strong>Similarly, the Timeslice column enables users to segment data based on distinct time slices to provide a granular view of information.</li>
+  </ul>
+  <p> </p>
+  <p><img height="392" src="../../assets/images/RN_2023/September 2023 Release SS/BandId.png" style="border-style: solid;" width="739" /></p>
+  <p> </p>
+  <p> </p>
+  <h3>Displaying Non-Geocoded Objects in the Congestion Panel</h3>
+  <p>Non-geocoded object support is available in the Congestion panel and Object Inspector. Now, non-geocoded objects can be displayed and managed with the same level of functionality as their geocoded counterparts. This improvement provides a more consistent and seamless experience when working with both geocoded and non-geocoded data.</p>
+  <p><br />
+    To see the Non-Geocoded Objects in the Congestion panel,</p>
+  <p> </p>
+  <ol>
+    <li>Choose a Solution that includes congestion data.</li>
+    <li>Within the Properties Panel, navigate to &quot;Transmission.&quot; (Interface, Line or Transformers)</li>
+    <li>Select the Congestion properties and click Apply.<br />
+       
+      <p><img height="568" src="../../assets/images/RN_2023/September 2023 Release SS/NonGeoProperties.png" style="border-style: solid;" width="513" /></p>
+      <p><br />
+         </p>
+    </li>
+    <li>At the bottom of the map, enable the Output Trend to view the Congestion trend for the selected time period.<br />
+       
+      <p><img height="125" src="../../assets/images/RN_2023/September 2023 Release SS/OutputTrend.png" width="841" /></p>
+    </li>
+    <br />
+    <li>Click on a spike on the line chart.<br />
+       
+      <p><img height="568" src="../../assets/images/RN_2023/September 2023 Release SS/SpikeOnLine.png" style="border-style: solid;" width="513" /></p>
+      <p> </p>
+    </li>
+    <br />
+    <li>It will display the Congestion Data for both geocoded and Non-Geocoded Objects in the Congestion Panel. <br />
+       
+      <p><img height="568" src="../../assets/images/RN_2023/September 2023 Release SS/CongestionData.png" style="border-style: solid;" width="513" /></p>
+      <p> </p>
+    </li>
+  </ol>
+  <h3> </h3>
+  <h3>Enhanced Study Insight: View PLEXOS Version and Culture on the Overview Page</h3>
+  <p>PLEXOS users can now view the PLEXOS Version and Culture for the currently selected Study on the Overview page. These two metrics, available below your Username, help identify which PLEXOS Desktop version the Study was created and the language in which the Study was uploaded.</p>
+  <p>See the screenshot below for an example, the Study&#39;s PLEXOS Desktop version is indicated as 9.200, and the uploaded language is en-US, delivering additional context for the Study.</p>
+  <p> </p>
+  <p><img height="568" src="../../assets/images/RN_2023/September 2023 Release SS/PLEXOS Desktop Version and Culture on Overview page.png" style="border-style: solid;" width="713" /></p>
+  <p> </p>
+  <p> </p>
+  <p><strong>NOTE:</strong> This change is applicable for both Simulate and Analytics tier customers.</p>
+  <p> </p>
+  <p> </p>
+  <h2 id="2two">Model Execution</h2>
+  <h3>Enhanced Solution Stitching with Auto Stitch Option</h3>
+  <p>In this release, we introduced the Auto Stitch feature which automatically stitches the output of a parallel run together after the simulations complete.<br />
+    Previously, Solution Stitching without Auto Stitch could lead to additional steps in linking new and original executions .</p>
+  <p>With the latest development, stitching is now seamless, as the stitching process is automatically initiated when configured from the Run Configuration panel Simulation. The stitched solution is integrated into the same execution as the original, eliminating the need to track separate SimulationIds or ExecutionIds.</p>
+  <p> </p>
+  <p>To turn on the Automatic Stitching feature select the Auto Stitch Checkbox within the Run Configuration Panel when configuring a simulation.</p>
+  <p> </p>
+  <p> </p>
+  <p><img height="522" src="../../assets/images/RN_2023/September 2023 Release SS/AutoStitchCheckbox.png" style="border-style: solid;" width="405" /></p>
+  <p> </p>
+  <p> </p>
+  <h3>Streamlined Input Phase Value Editing via PLEXOS Cloud and Models Page</h3>
+  <p>To empower users with the capability to modify the Input Phase values directly from PLEXOS Cloud through Model management, a new Input Phase column was added under the <strong>Models &gt; CLASSES</strong> tab.</p>
+  <p>The Input phase column enables users to observe how PLEXOS interprets input data for a given Model. It consolidates scenarios, patterns, etc. into a single value for each input property per time period, so the user can view and analyze Input data without running a Simulation. Users can also activate the Input Phase on the Models page in the PLEXOS Cloud. This will help them validate inputs before running a Simulation, preventing unnecessary consumption of Simulation Credits.</p>
+  <p> </p>
+  <p>Being distinct from other phases, such as LT, MT, etc. Its primary function is to serve as a data repository phase, exclusively responsible for gathering and recording all unprocessed input data into the Solution Database. The key advantage of this implementation is that it facilitates swift and efficient validation or auditing of all input data. This will help analysts to make early adjustments and improve the expected Solution Output.</p>
+  <p> </p>
+  <p><img height="172" src="../../assets/images/RN_2023/September 2023 Release SS/Preview Phase column.png" width="630" /></p>
+  <p> </p>
+  <p> </p>
+  <p><strong>NOTE</strong>: This change is applicable for both Simulate and Analytics tier customers.</p>
+  <p> </p>
+  <h2 id="3three">Model Building and Editing (Desktop Integration and Excel)</h2>
+  <h3>View the Output Data with the latest Solution file every time</h3>
+  <p>In the OUTPUT DATA tab of the Excel Add-In, users can now query the Output Data with the latest Solution file rendered automatically after a user refreshes a page or closes and re-opens the Excel file. This functionality existed previously only for Data Files and Timeseries Files.</p>
+  <p> </p>
+  <p>The Solution query feature enables users to link the PLEXOS Cloud Solution data and their workbooks. Users can configure Excel workbooks to download Solutions from PLEXOS Cloud into a target worksheet, enabling them to perform further analysis using Excel&#39;s analysis and reporting features. This allows users to create comprehensive workflows for editing, running, analyzing, and reporting on solutions within a single Excel workbook.</p>
+  <p> </p>
+  <p><img height="172" src="../../assets/images/RN_2023/September 2023 Release SS/Output Data Query_Latest Solution file rendered automatically.png" width="630" /></p>
+  <p> </p>
+  <p>Also, users will now see the Model Name in addition to the other details in the Output Query table as shown below:</p>
+  <p> </p>
+  <p> </p>
+  <p><img height="238" src="../../assets/images/RN_2023/September 2023 Release SS/Output Query table.png" width="507" /></p>
+  <p> </p>
+  <p>Learn more about <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm" target="_blank">Microsoft Excel Add-in</a></p>
+  <p> </p>
+  <h3>View and Edit Dynamic properties in Excel Add-In</h3>
+  <p>The updated Template format in the Excel Add-In allows users to view Dynamic properties along with Static properties in any [ClassName] Property Sheet. This will eliminate the need for users to specify Dynamic properties (those Properties with a Datafile, DateFrom, DateTo, Timeslice, or Scenario), as these will now be automatically determined based on the PLEXOS input database.</p>
+  <p> </p>
+  <p>Static and dynamic properties will be imported into tables in separate worksheets. Like PLEXOS Desktop, users can choose to specify the &quot;allDynamic&quot; flag in the Template configuration table, which will import all properties into a single worksheet using the dynamic property schema. This update simplifies the template configuration process and provides a method that is more familiar to PLEXOS Analysts for constructing their templates.</p>
+  <p> </p>
+  <p><img height="464" src="../../assets/images/RN_2023/September 2023 Release SS/Dynamic Properties sheet.png" width="368" /></p>
+  <p> </p>
+  <p>Learn more about <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm" target="_blank">Microsoft Excel Add-in</a></p>
+  <p><br />
+     </p>
+  <h2 id="4four">BI Analytics</h2>
+  <h3>Solution Comparison: BI Solution Management</h3>
+  <p>The Solution Comparison tab now displays a list of Solutions/Groups added to BI.<br />
+    This feature allows users to review their added Solutions, assisting them in selecting which Solutions to remove using the &#39;REMOVE FROM BI&#39; feature . This functionality aids in optimizing space and restoring the ability to add new Solutions to BI.</p>
+  <p> </p>
+  <p> </p>
+  <p><img height="293" src="../../assets/images/RN_2023/September 2023 Release SS/ManageBI.png" width="862" /></p>
+  <p> </p>
+  <p>Learn more about <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Reports%2FBI_Solution_Comparison.htm">BI Solution  Comparison</a>.</p>
+  <p> </p>
+  <h2 id="5five">Administration (Simulation Management and Storage Management)</h2>
+  <h3>Expanding Logo Upload Options with JPG and PNG Formats</h3>
+  <p>We have expanded the tenant Logo Compatibility in PLEXOS Cloud with the Support of additional Image Formats.<br />
+    You can now upload your company logo in more formats than before. In addition to the widely used SVG format, we&#39;ve expanded our support to include ‘JPG’, ‘JPEG’, and ‘PNG’ formats. This enhancement provides greater flexibility and makes it even easier to align PLEXOS Clod with your company brand.</p>
+  <p> </p>
+  <p><img height="354" src="../../assets/images/RN_2023/September 2023 Release SS/Logo.png" style="cursor: nesw-resize;" width="798" /></p>
+  <p> </p>
+  <p>Learn more about this feature in  the article for  <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FTenant_Preferences_Page.htm">Tenant Preferences Page</a></p>
+  <p> </p>
+  <h3>Manage Email notifications for Storage alerts</h3>
+  <p><strong>NOTE:</strong> Only the Tenant Admin will have access to this notification.</p>
+  <p> </p>
+  <p>Tenant Admins now have an option to manage Storage Usage Alerts via Email for their tenant. So, they can Archive or Delete old Studies and Solutions to free up space or purchase additional storage in advance if required by contacting the Support Team. The Preferences page, available by clicking on your username at the top right of the interface, allows Admins to set email notifications when their tenant storage reaches 70%, 80%, and 90% of their allocated threshold.</p>
+  <p> </p>
+  <p> </p>
+  <p><img height="258" src="../../assets/images/RN_2023/September 2023 Release SS/Email Preferences for Storage Alerts.png" width="782" /></p>
+  <p> </p>
+  <p>By default, the Storage Usage Alert button is enabled. Tenant Admins can enable the button and select one or all thresholds to start receiving email alerts on Storage Usage. Admins will receive an email notification when the storage reaches 100% regardless of this setting.</p>
+  <p> </p>
+  <h3>Admins can Prevent Tenant Users by Triggering new Simulations when all Credits are used</h3>
+  <p><strong>NOTE: </strong>This feature is only applicable for Compute Credit-based tenants.</p>
+  <p> </p>
+  <p>A new GENERAL tab available under the ADMIN &gt; Tenant Preferences page, allows Admins to restrict users from triggering new Simulations when the Available Compute Credits are less than or equal to zero. This helps the Administrator to control the organization&#39;s budget by preventing overruns.</p>
+  <p> </p>
+  <p><img height="368" src="../../assets/images/RN_2023/September 2023 Release SS/Prevent users from triggering Simulations.png" width="735" /></p>
+  <p> </p>
+  <p>By default, the toggle button is enabled, allowing users to trigger new Simulations even after the Available Compute Credits are less than or equal to zero. In this case, any overages are required to be paid based on the terms of the contract.<br />
+    To prevent all tenant users from triggering new Simulations when the Available Compute Credits are 0 or less, the Tenant Admin must disable the setting and click on the SAVE button to apply the changes.</p>
+  <p> </p>
+  <p> </p>
+  <h3>Revising &#39;Modeler&#39; into &#39;Analyst&#39; and &#39;Read-only&#39; into &#39;Reviewer&#39; Licenses</h3>
+  <p>NOTE: This change is applicable for both Simulate and Analytics tier customers. In this release, we&#39;ve revised the license names to provide users with a clearer understanding of the meaning and purpose of their roles. Look at the revised license names below:</p>
+  <p> </p>
+  <ul>
+    <li>Analyst License (formerly Modeler)</li>
+    <li>Reviewer License (formerly Read-Only)</li>
+    <li>Executive License (unchanged)</li>
+  </ul>
+  <p> </p>
+  <p><img height="254" src="../../assets/images/RN_2023/September 2023 Release SS/Renewed License names.png" width="645" /></p>
+  <p> </p>
+  <p>With this adjustment, users will encounter the updated license names primarily on the subsequent pages:</p>
+  <p> </p>
+  <p> </p>
+  <ul>
+    <li>Admin &gt; Subscription</li>
+    <li>Admin &gt; Users</li>
+  </ul>
+  <p> </p>
+  <p> </p>
+  <p><strong>NOTE</strong>: Access to PLEXOS Cloud for these license types remains unchanged.</p>
+  <p> </p>
+  <p> </p>
+  <h2 id="6six">Additional Improvements and Bug Fixes</h2>
+  <p>We have continued to make improvements to PLEXOS Cloud, with a focus on enhancing the user experience, stability, and performance.</p>
+  <p> </p>
+  <p>With <strong>Custom Icons</strong> users can now edit multiple icons and save their changes. Previously users could only edit one icon at a time and perform a save to have the changes updated.</p>
+  <p> </p>
+  <p>In the <strong>Study</strong> dropdown, PLEXOS Cloud automatically truncates the larger Study Name or Username. Users can hover over the Study name or Username to view its full name as shown below:</p>
+  <p> </p>
+  <p><img height="345" src="../../assets/images/RN_2023/September 2023 Release SS/Truncated Study names.gif" width="424" /></p>
+  <p> </p>
+  <p>In <strong>Solution Reports</strong>, modification options have been removed from the Action menu for shared Reports. This enhancement has been implemented to prevent other users from making edits to shared Reports . </p>
+  <p> </p>
+  <p>Within the <strong>Simulation Group</strong>, users can now refresh the list of groups by clicking on the dedicated refresh icon. This enhancement ensures that the list is always up-to-date and accurate with just a single click.</p>
+  <p> </p>
+  <p><img src="../../assets/images/RN_2023/September 2023 Release SS/SimGrpRefresh.png" style="cursor: nesw-resize;" /></p>
+  <p> </p>
+  <h2 id="7seven">Announcements</h2>
+  <h3>Cloud Bridge End of Support</h3>
+  <p>Starting January 2024, Energy Exemplar will no longer support Cloud Bridge. This means the end of technical support, security updates, and ensured compatibility of Cloud Bridge with new releases of PLEXOS Cloud and related products.</p>
+  <p><br />
+    To facilitate a smooth transition, we encourage you to leverage the PLEXOS Cloud toolkit (CLI) with the desktop-to-cloud integration. This offers a seamless experience for users to build and edit their models on the PLEXOS desktop while running simulations and analyzing output in the PLEXOS Cloud.</p>
+  <p>Click to learn more about the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Getting_Started%2FPLEXOS_Cloud_Integration_with_PLEXOS_Desktop.htm">PLEXOS Desktop to Cloud integration</a>.</p>
+  <p> </p>
+  <h2 id="8eight">Known Issues</h2>
+  <p>Simulation group not expanding when the last successful run of the model in it is a Parquet Solution Stitch.</p>
+  <p> </p>
+  <p> </p>
+</body>
+</html>

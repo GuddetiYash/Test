@@ -1,0 +1,799 @@
+# Pre and Post-Simulation Tasks
+
+**Table of Contents**
+
+1.  [Overview](#1)
+2.  [Pre-requisites](#2)
+3.  [Script Environment](#3)
+4.  [Executing Tasks on the Cloud](#4)
+5.  [Using Energy Exemplar Cloud CLI or Cloud Python SDK](#5)
+6.  [Accessing or Querying Model Data](#6)
+7.  [Script Examples](#7)
+
+ 
+
+------------------------------------------------------------------------
+
+## Overview
+
+**Pre- and Post-Simulation Tasks** enable users to execute arbitrary
+logic on Energy Exemplar's compute infrastructure before or after a
+simulation. This significantly reduces run times by eliminating file
+transfers and leveraging cloud computing at scale. Pre- and
+post-simulation tasks are currently supported only on Linux
+environments. Multiple pre- and post-simulation tasks can be executed
+simultaneously, and several valuable tasks are already available on the
+Energy Exemplar Marketplace.  
+All tasks are executed independently, ensuring a secure Energy Exemplar
+infrastructure and maintaining a consistent user environment. Tasks are
+executed according to the Execution Order property and can be configured
+to be skipped if the simulation fails or if any errors occur.
+
+ 
+
+------------------------------------------------------------------------
+
+## Pre-requisites
+
+Before setting up and executing scripts, users must familiarize
+themselves with essential tools and environment concepts that ensure
+scripts function consistently across simulations. Energy Exemplar
+supports standalone Linux binaries or Python scripts as long as all
+required dependencies are explicitly listed in a **requirements.txt**
+file.
+
+ 
+
+### Suggested Tools and Resources
+
+1.  **[Cloud CLI](../CLI/CLI_Toolkit.htm)**  
+    The **Energy Exemplar Cloud CLI** is pre-configured with the
+    **Energy Exemplar Python API**. Users do not need to configure
+    environment variables or enter credentials manually, as these steps
+    are pre-configured within the Cloud CLI setup. However, they should
+    verify dependencies are correctly loaded before execution.
+2.  **Datahub**  
+    **Energy Exemplar Datahub** is the primary storage system for
+    simulation-related files and artifacts in the cloud. All
+    task-related data must be stored and referenced within **Datahub**
+    to ensure seamless access and retrieval during script execution.
+    Familiarity with **Datahub** is essential for the effective use of
+    cloud-based workflows.
+3.  [**DuckDB**](https://duckdb.org/)  
+    **DuckDB** and its [DuckDB Python
+    library](https://duckdb.org/docs/stable/clients/python/overview.html)
+    enable high-performance querying and aggregation of structured data.
+    **DuckDB** supports multiple tabular file formats, including
+    Parquet, SQLite, and CSV, making it a powerful tool for analyzing
+    and processing simulation data.
+
+ 
+
+### Requirements.txt
+
+For Python-based scripts, users must create a requirements.txt file
+listing all additional dependencies required for execution. Only one
+requirements.txt file is allowed per Simulation, meaning dependencies
+from multiple scripts must be consolidated into a single file.  
+  
+**Example Requirements File:**
+
+<div class="code-container">
+
+Copy
+
+    duckdb
+    pandas
+    matplotlib
+        
+
+</div>
+
+ 
+
+These dependencies ensure necessary Python libraries are available
+throughout the script execution process.
+
+------------------------------------------------------------------------
+
+## Script Environment
+
+Scripts are executed in a virtual environment based on **Ubuntu Linux
+24.01 LTS**, with **Python 3.11**, **Pip**, and **Wheel** preinstalled.
+Including Python dependencies in a requirements.txt file ensures they
+are available for scripts. A single requirements.txt file is supported
+per simulation, so if multiple scripts require different dependencies,
+they must be combined into one file.  
+Each task runs in a separate container image but shares the same virtual
+disk mounts.
+
+### File System
+
+The Linux container consists of two key directories:
+
+1.  **/simulation**
+    1.  This serves as the root directory for study data, including XML
+        files, time-series data, and other artifacts. 
+    2.  It is Read/Write for pre-simulation tasks but is Read-Only for
+        post-simulation tasks to maintain data integrity.
+2.  **/output**
+    1.  This is designated for user-generated data. 
+    2.  Any files remaining in this directory at the end of the
+        simulation are automatically uploaded as part of the solution.
+
+ 
+
+### Environment Variables
+
+The following environment variables set up system paths and values that
+assist tasks during execution:
+
+|  |  |
+|----|----|
+| **Environment Variable Name** | **Description** |
+| tenant_id | Stores your Tenant ID. |
+| simulation_id | Stores the current Simulation ID. |
+| study_id | Represents the current study ID. |
+| execution_id | Represents the current Execution ID. |
+| simulation_path | Specifies the root path for PLEXOS XML and study files (Read-Only in post-simulation tasks). |
+| output_path | Defines the working directory for scripts (Read/Write). Files left here are uploaded automatically. |
+| cloud_cli_path | Stores the full path to the PLEXOS Cloud CLI tool, which is also used by the Python SDK Cloud Toolkit. |
+| auth_path | Represents a file containing the raw user access token. This is useful for automating workflows. |
+| duck_db_path | Defines the default DuckDB project path, simplifying solution data queries. |
+| directory_map_path | It contains a JSON manifest that shows the directory structure for input and solution folders, including IDs. |
+
+ 
+
+Using standard formatting, common variables like **tenant_id**,
+**simulation_id**, **study_id**, and **execution_id** can also be used
+in command parameters. They are resolved at script runtime.
+
+ 
+
+#### Examples
+
+1.  **Logging Environment Variables**  
+      
+    <div class="code-container">
+
+    Copy
+        {
+            "Name": "Printing variables to log",
+            "TaskType": "Post",
+            "Arguments": "echo Tenant: {tenant_id} Simulation: {simulation_id} Study: {study_id} Execution: {execution_id}",
+            "ContinueOnError": true,
+            "ExecutionOrder": 1
+        }
+            
+
+    </div>
+
+      
+2.  **Retrieving Environment Variables in Python**  
+      
+    <div class="code-container">
+
+    Copy
+        import os
+        # Get environment variables for simulation, output, and duckdb file paths.
+        simulation_path = os.environ.get('simulation_path', "/simulation")
+        output_path = os.environ.get('output_path', "/output")
+            
+
+    </div>
+
+####  
+
+ 
+
+### Task Output
+
+Any files remaining in the **/output** directory are automatically
+uploaded at the end of the simulation. These artifacts can be downloaded
+using the CLI as they will not appear on Cloud Web. 
+
+#### Examples
+
+1.  **Listing Solution Files Using CLI  
+      **
+    <div class="code-container">
+
+    Copy
+        plexos-cloud solution files list --solutionId b8737512-0375-439f-9260-9db7f8d77ec0 --type TaskArtifacts
+            
+
+    </div>
+
+      
+2.  **Downloading Files Using CLI  
+      **
+    <div class="code-container">
+
+    Copy
+        pxc solution files download --solutionId b8737512-0375-439f-9260-9db7f8d77ec0 --type TaskArtifacts -d c:\Path\ --overwrite
+            
+
+    </div>
+
+ 
+
+------------------------------------------------------------------------
+
+## Executing Tasks on the Cloud
+
+The CLI supports enqueuing simulations with tasks by providing paths to
+Datahub artifacts and passing arguments in the JSON body.
+
+The **SimulationTasks** property in the JSON request defines tasks. Each
+task includes the following properties:
+
+1.  **Name:** A descrip tive name for the task. This appears in logs and
+    on the Cloud Web after the simulation.
+2.  **TaskType:** Pre or Post - Pre executes before the simulation
+    engine, while Post executes after the engine and ETL processes.
+3.  **Files:** Defines the input files for the task.
+    1.  **Path:**
+        1.  **Explicit:** Full path to the required file.
+        2.  **Wildcard:** A globbing pattern to download one or more
+            files.
+    2.  **Version:**
+        1.  **Null:** Downloads the latest available version.
+        2.  **Explicit:** Downloads a specific numeric version.
+        3.  **SnapshotDate:** Downloads files matching the path as of a
+            specified date.
+4.  **Arguments:** The command-line argument for executing the script.
+    When using Python, python3 must precede the script name. Additional
+    arguments are supported.
+5.  **ExecutionOrder:** The order in which tasks are executed. Users
+    must specify an explicit and unique order to avoid ambiguity.
+
+ 
+
+#### Examples
+
+1.  **Configuring Files and Running a Python Script  
+      **
+    <div class="code-container">
+
+    Copy
+        {
+            "Name": "DESCRIPTIVE NAME OF YOUR TASK",
+            "TaskType": "Post",
+            "Files": [
+                {
+                    "Path": "Path/SubPath/My_Python_File.py",
+                    "Version": 1
+                },
+                {
+                    "Path": "Path/OtherPath/**",
+                    "SnapshotDate": '2025-01-01'
+                },
+                {
+                    "Path": "Path/SubPath/requirements.txt",
+                    "Version": null
+                }
+            ],
+            "Arguments": "python3 My_Python_File.py arg1 arg2",
+            "ContinueOnError": true,
+            "ExecutionOrder": 0
+        }
+            
+
+    </div>
+
+      
+     
+2.  **Defining Multiple Simulation Tasks  
+      **
+    <div class="code-container">
+
+    Copy
+        {
+            "StudyId": "5ec77945-2b44-496d-8e0e-57fb68402a6a",
+            "ChangeSetId": "5ec77945-2b44-496d-8e0e-57fb68402a6a",
+            "Models": ["YOUR MODEL NAME"],
+            "SimulationOptions": {
+                "Locale": 1033,
+                "SimulationTasks": [
+                    {
+                        "Name": "Writing membership data to disk for post simulation analysis",
+                        "TaskType": "Pre",
+                        "Files": [
+                            {
+                                "Path": "Team/User/query_write_memberships.py",
+                                "Version": 1
+                            },
+                            {
+                                "Path": "Team/User/**",
+                                "Version": null
+                            }
+                        ],
+                        "Arguments": "python3 query_write_memberships.py",
+                        "ContinueOnError": true,
+                        "ExecutionOrder": 1
+                    },
+                    {
+                        "Name": "Setting query context using CloudCLI",
+                        "TaskType": "Post",
+                        "Arguments": "plexos-cloud solution query configure-views --model-name 'YOUR MODEL NAME'",
+                        "ContinueOnError": true,
+                        "ExecutionOrder": 2
+                    },
+                    {
+                        "Name": "Post Simulation querying of parquet data",
+                        "TaskType": "Post",
+                        "Files": [
+                            {
+                                "Path": "Team/User/**",
+                                "Version": null
+                            }
+                        ],
+                        "Arguments": "python3 query_lmp_data.py",
+                        "ContinueOnError": true,
+                        "ExecutionOrder": 3
+                    },
+                    {
+                        "Name": "Delete Post simulation script artifacts",
+                        "TaskType": "Post",
+                        "Arguments": "python3 clean_workflow_files.py",
+                        "ContinueOnError": true,
+                        "ExecutionOrder": 4
+                    }
+                ]
+            },
+            "SimulationData": [
+                {
+                    "Uri": "Https://studies-api-aquila.energyexemplar.com/1.0/downloads/studies/5ec77945-2b44-496d-8e0e-57fb68402a6a/changesets/5ec77945-2b44-496d-8e0e-57fb68402a6a/input-data",
+                    "Type": "ChangesetDatabase"
+                }
+            ],
+            "SimulationEngine": {
+                "EngineId": "52b42700-3d98-46ca-8ed6-a544d9129281",
+                "Version": "10.000.003.20515"
+            },
+            "Source": "Automation",
+            "Priority": 1,
+            "RequestedCpuCores": 1,
+            "MinimumMemoryInGb": 4.00
+        }
+            
+
+    </div>
+
+      
+     
+3.  **Querying SQLite Data Using DuckDB in Python  
+      **
+    <div class="code-container">
+
+    Copy
+        # Import required modules
+        import duckdb
+        import os
+        def export_sqlite_query_to_csv() -> None:
+            try:
+                simulation_path = os.environ.get('simulation_path', "/simulation")
+                output_path = os.environ.get('output_path', "/output")
+                database_file_path = os.path.join(simulation_path, "reference.db")
+                memberships_file_path = os.path.join(output_path, "memberships_data.csv")
+                with duckdb.connect(database_file_path) as con: # No file locks
+                    con.execute("INSTALL sqlite;")
+                    con.execute("LOAD sqlite;")
+                    print(f"Configuring Duck to look at existing sqlite database: {database_file_path}")
+                    con.execute(f"ATTACH '{database_file_path}' (TYPE SQLITE);")
+                    con.execute("USE reference;")
+                    print(f"Reading membership data from {database_file_path}")
+                    query_text = """
+                        SELECT
+                            cl1.Name AS parent_class,
+                            cl2.Name AS child_class,
+                            col.Name AS collection,
+                            obj1.Name AS parent_object,
+                            obj2.Name AS child_object,
+                            '' AS subcollection_name
+                        FROM t_membership mem
+                        INNER JOIN t_object obj1 ON obj1.object_id = mem.parent_object_id
+                        INNER JOIN t_object obj2 ON obj2.object_id = mem.child_object_id
+                        INNER JOIN t_collection col ON col.collection_id = mem.collection_id
+                        INNER JOIN t_class cl1 ON cl1.class_id = mem.parent_class_id
+                        INNER JOIN t_class cl2 ON cl2.class_id = mem.child_class_id
+                    """
+                    con.execute(f"COPY ({query_text}) TO '{memberships_file_path}' WITH (HEADER, DELIMITER ',');")
+                    print(f"Membership information written to {memberships_file_path}")
+            except Exception as e:
+                print('Exporting Sqlite data to csv failed due to an exception:')
+                print(e)
+        if __name__ == "__main__":
+            export_sqlite_query_to_csv()
+            
+
+    </div>
+
+ 
+
+ 
+
+------------------------------------------------------------------------
+
+## Using Energy Exemplar Cloud CLI or Cloud Python SDK
+
+The latest Cloud CLI is available by default for all tasks. The CLI
+binary is configured in **/usr/local/bin**, allowing users to run
+commands without specifying a full path. If the **Cloud Python SDK** is
+used, no additional setup is required.
+
+ 
+
+### Authentication
+
+The user credentials that enqueue a simulation is automatically used for
+all CLI commands. Authentication against the current environment is
+already handled.
+
+#### Example
+
+1.  **Listing Recent Simulations Using CLI**  
+      
+    <div class="code-container">
+
+    Copy
+        {
+            "Name": "List last 10 simulations", # Descriptive name for this task
+            "TaskType": "Post", # Pre and Post currently allowed
+            "Arguments": "plexos-cloud simulation list --top 10 --orderBy LastUpdatedAt --descending", # CLI command
+            "ContinueOnError": true, # Setting this to false will result in any failure of a script failing the simulation
+            "ExecutionOrder": 0 # Order is important to ensure tasks run in sequence
+        }
+            
+
+    </div>
+
+ 
+
+ 
+
+------------------------------------------------------------------------
+
+## Accessing or Querying Model Data
+
+**DuckDB** enables users to generate views, making it easier to query
+Parquet files on disk. To simplify this process, a new CLI command
+extends this functionality, reducing the need for users to locate files
+on the disk manually.
+
+ 
+
+### Directory Mapping File
+
+A special directory mapping file stores paths to commonly used files,
+eliminating the need for manual directory inspection. This JSON-based
+file contains model names and well-defined paths to the Simulation Root
+(solution directory) and Output paths. The file location persists in the
+**directory_map_path** variable.
+
+ 
+
+#### Examples
+
+1.  **Directory Mapping JSON File  
+      **
+    <div class="code-container">
+
+    Copy
+        [
+            {
+                "Name": "Simulation",
+                "Path": "/simulation",
+                "Id": "a3457ef3-4b7a-4312-81a5-8cae550b9de2"
+            },
+            {
+                "Name": "Output",
+                "Path": "/output"
+            },
+            {
+                "Name": "MODEL NAME",
+                "Path": "/simulation/Model MODEL NAME Solution",
+                "ParquetPath": "/simulation/Model MODEL NAME Solution/version2/ParquetUploads",
+                "Id": "8d28ee05-8618-489b-b38a-52ed00dba4ab"
+            }
+        ]
+            
+
+    </div>
+
+      
+2.  **Configuring SQL Views Using CLI  
+      **
+    <div class="code-container">
+
+    Copy
+        # Use CLI to create or update SQL views that look at solution data present on the file system.
+        plexos-cloud solution query configure-views --name 'YOUR MODEL NAME'
+            
+
+    </div>
+
+      
+3.  **JSON Task Definition for Configuring Views  
+      **
+    <div class="code-container">
+
+    Copy
+        {
+            "Name": "Configure query views for YOUR MODEL NAME",
+            "TaskType": "Post",
+            "Arguments": "python3 configure_duck.py 'YOUR MODEL NAME' False",
+            "ContinueOnError": false,
+            "ExecutionOrder": 3
+        }
+            
+
+    </div>
+
+      
+4.  **Script to parse the directorymapping.json file produced on every
+    run**
+    <div class="code-container">
+
+    Copy
+        # Import required modules
+        import os
+        import sys
+        import json
+        import duckdb as duckdb
+        def read_path_from_mapping_file(mapping_file_path: str, model_name: str) -> str:
+            """
+            Read the ParquetPath for the given model_name from the mapping file.
+            """
+            with open(mapping_file_path, 'r') as file: # No file locks
+                data = json.load(file)
+                for item in data:
+                    if item.get('Name') == model_name:
+                        return item.get('ParquetPath')
+        def find_subdirectories(root_dir: str) -> list[str]:
+            """
+            Find all subdirectories of the given root directory.
+            """
+            subdirectories = []
+            for dirpath, dirnames, filenames in os.walk(root_dir):
+                for dirname in dirnames:
+                    subdirectories.append(os.path.join(dirpath, dirname))
+            return subdirectories
+        def configure_duck_views(model_name: str, verbose_log: bool = False) -> None:
+            """
+            Configure DUCK views for the given model_name.
+            """
+            try:
+                duckFilePath: str = os.environ.get('duck_db_path', "/output/solution_views.ddb")
+                print(f'Setting up DUCK Views - using {duckFilePath}')
+                mapping_file_path = os.environ.get('directory_map_path', "/simulation/directorymapping.json")
+                model_directory = read_path_from_mapping_file(mapping_file_path, model_name)
+                if model_directory is None:
+                    raise Exception(f"Unable to find output for model name provided {model_name}")
+                else:
+                    print(f"Solution data found for {model_name}: {model_directory}")
+                directories = find_subdirectories(model_directory)
+                with duckdb.connect(duckFilePath) as con: # No file locks
+                    for item in directories:
+                        view_name = item.replace(model_directory, '').replace('/', '').replace('\\', '')
+                        path = os.path.join(item, "**", "*.parquet")
+                        if "datadataFileId=" in view_name:
+                            break
+                        view_command = f"CREATE OR REPLACE VIEW {view_name} AS SELECT * FROM '{path}';"
+                        
+                        if verbose_log:
+                            print(view_command)
+                            con.execute(view_command)
+                            con.sql(f"SELECT * FROM {view_name} LIMIT 2;").show()
+                        else:
+                            con.execute(view_command)
+            except Exception as e:
+                print('Configuring DUCK Views failed due to an exception:')
+                print(e)
+        if __name__ == "__main__":
+            if len(sys.argv) > 1:
+                model_name = sys.argv[1]
+                verbose_log = len(sys.argv) > 2 and sys.argv[2].lower() in ['1', 'true']
+                configure_duck_views(model_name, verbose_log)
+            else:
+                print("Model Name parameter is required.")
+            
+
+    </div>
+
+      
+5.  **File Paths must be specified in the required directorymapping.json
+    file**
+    <div class="code-container">
+
+    Copy
+        [
+            {
+                "Name": "Your Model Name",
+                "Path": "C:\\Sim\\Model YOUR MODEL NAME Solution",
+                # This is the path that the script above would configure your views for.
+                "ParquetPath": "C:\\Sim\\Model YOUR MODEL NAME Solution\\version2\\ParquetUploads"
+            }
+        ]
+            
+
+    </div>
+
+      
+6.  The following views are created or replaced. If multiple models are
+    executed, you must run the script above with the model name
+    parameter, configuring the paths to the model solution data again.  
+      
+    <div class="code-container">
+
+    Copy
+        CREATE OR REPLACE VIEW aggregatedseries AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Aggregatedseries\**\*.parquet"';
+        CREATE OR REPLACE VIEW attribute AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Attribute\**\*.parquet"';
+        CREATE OR REPLACE VIEW attributedata AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Attributedata\**\*.parquet"';
+        CREATE OR REPLACE VIEW category AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Category\**\*.parquet"';
+        CREATE OR REPLACE VIEW class AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Class\**\*.parquet"';
+        CREATE OR REPLACE VIEW classgroup AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Classgroup\**\*.parquet"';
+        CREATE OR REPLACE VIEW collection AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Collection\**\*.parquet"';
+        CREATE OR REPLACE VIEW config AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Config\**\*.parquet"';
+        CREATE OR REPLACE VIEW customcolumn AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Customcolumn\**\*.parquet"';
+        CREATE OR REPLACE VIEW data AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Data\**\*.parquet"';
+        CREATE OR REPLACE VIEW fullkeyinfo AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Fullkeyinfo\**\*.parquet"';
+        CREATE OR REPLACE VIEW membershipinfo AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Membershipinfo\**\*.parquet"';
+        CREATE OR REPLACE VIEW memoobject AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Memoobject\**\*.parquet"';
+        CREATE OR REPLACE VIEW object AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Object\**\*.parquet"';
+        CREATE OR REPLACE VIEW objectmeta AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Objectmeta\**\*.parquet"';
+        CREATE OR REPLACE VIEW period AS SELECT * FROM 'C:\Sim\Model YOUR MODEL NAME Solution\version2\ParquetUploads\Period\**\*.parquet"';
+            
+
+    </div>
+
+### Task Examples
+
+1.  **Uploading Files to Datahub Using CLI  
+      **
+    <div class="code-container">
+
+    Copy
+        {
+            "Name": "Uploading report files via CLI",
+            "TaskType": "Post",
+            "Arguments": "plexos-cloud datahub upload --local-folder /output --remote-folder Team/User/Reports --pattern Report_*.csv",
+            "ContinueOnError": true,
+            "ExecutionOrder": 5
+        }
+            
+
+    </div>
+
+      
+2.  **Enqueuing a New Simulation Using CLI  
+      **
+    <div class="code-container">
+
+    Copy
+        {
+            "Name": "Enqueue new simulation",
+            "TaskType": "Post",
+            "Arguments": "plexos-cloud simulation enqueue --file /simulation/newsim.json -f table",
+            "ContinueOnError": true,
+            "ExecutionOrder": 6
+        }
+            
+
+    </div>
+
+ 
+
+------------------------------------------------------------------------
+
+## Script Examples
+
+1.  **Querying Parquet Data Using DuckDB  
+      **
+    <div class="code-container">
+
+    Copy
+        # Import required modules
+        import duckdb
+        import os
+        def export_parquet_to_csv(output_csv: str) -> None:
+            """
+            Queries Parquet views and writes data to specified CSV file
+            Args:
+                output_csv (str): Path to the CSV file
+            """
+            try:
+                duckFilePath = os.environ.get('duck_db_path', os.path.join(output_path, 'solution_views.ddb'))
+                print('Starting DUCK')
+                
+                with duckdb.connect(duckFilePath) as con: # No file locks
+                    membership_info_data = "SELECT * FROM membershipinfo"
+                    con.execute(f"COPY ({membership_info_data}) TO '{output_csv}' WITH (HEADER, DELIMITER ',');")
+                    con.sql(f"{membership_info_data}").show()
+            except Exception as e:
+                print('Exporting Parquet data to CSV failed due to an exception:')
+                print(e)
+        if __name__ == "__main__":
+            output_path = os.environ.get('output_path', "/output")
+            output_csv = os.path.join(output_path, "my_data.csv")
+            export_parquet_to_csv(output_csv)
+            
+
+    </div>
+
+      
+2.  **Uploading Solution Data to Datahub Manually  
+      **
+    <div class="code-container">
+
+    Copy
+        python3 upload_to_datahub.py 'No Carbon Price or Flow Constraint'
+            
+
+    </div>
+
+      
+      
+    <div class="code-container">
+
+    Copy
+        # Import required modules
+        import os
+        import sys
+        import json
+        from eecloud.cloudsdk import CloudSDK
+        from eecloud.models import *
+        class ModelData:
+            def __init__(self, id: str, parquet_path: str):
+                self.id = id
+                self.parquet_path = parquet_path
+        def read_path_from_mapping_file(mapping_file_path: str, model_name: str) -> ModelData:
+            with open(mapping_file_path, 'r') as file:
+                data = json.load(file)
+                for item in data:
+                    if item.get('Name') == model_name:
+                        return ModelData(item.get('Id'), item.get('ParquetPath'))
+        def main():
+            try:
+                cli_path = os.environ.get("cloud_cli_path")
+                pxc = CloudSDK(cli_path=cli_path)
+                model_name = ''
+                if len(sys.argv) > 1:
+                    model_name = sys.argv[1]
+                if model_name is None:
+                    raise Exception("Model Name parameter is required.")
+                mapping_file_path: str = os.environ.get('directory_map_path', '/simulation/directorymapping.json')
+                map_data: ModelData = read_path_from_mapping_file(mapping_file_path=mapping_file_path, model_name=model_name)
+                simulation_id = os.environ.get('simulation_id')
+                execution_id = os.environ.get('execution_id')
+                remote_path = f"Eagles/Solutions/{execution_id}/{map_data.id}"
+                print(f"Uploading Solution: {map_data.id} for Simulation: {simulation_id} using SDK")
+                upload_response: list[CommandResponse[Contracts_DatahubCommandResponse]] = pxc.datahub.upload(
+                    local_folder=map_data.parquet_path,
+                    remote_folder=remote_path,
+                    glob_patterns=["**/*.parquet"],
+                    is_versioned=False,
+                    print_message=True
+                )
+            except Exception as e:
+                print('Uploading Solution Data using CLI Failed:')
+                print(e)
+            finally:
+                print("done")
+        if __name__ == "__main__":
+            main()
+            
+
+    </div>
+
+      
+      
+
+****<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" />NOTE: ****The
+examples and commands provided in this document are subject to change.
+Please refer to the latest Energy Exemplar documentation or CLI updates
+for any modifications or enhancements****.
+
+ 

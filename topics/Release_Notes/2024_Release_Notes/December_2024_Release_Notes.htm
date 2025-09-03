@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="generator" content="Adobe RoboHelp 2022" />
+  <title>December 2024 Release Notes</title>
+  <meta name="topic-status" content="Draft" />
+  <link rel="stylesheet" type="text/css" href="../../assets/css/default.css" />
+  <meta name="rh-authors" content="Nageshwar, Pankaj" />
+  <meta name="rh-index-keywords" content="Jan 2024 Release,January 2024 Release Notes" />
+  <meta name="topic-comment" content="This article includes details about the November-24 Release changes." />
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body onload="displayLastModifiedDate()">
+  <p style="color: white; font-size:10px; text-align: right;">Last updated on: <span data-field="date" data-format="MMMM DD, YYYY" style="color: white; font-size: 10px;">December 17, 2024</span></p>
+  <h1>December 2024 Release Notes</h1>
+  <h1>Highlights of the December 2024 Release:</h1>
+  <p><span style="text-decoration:underline;"><span style="font-size: 20px; font-weight: bold;">Features</span><span style="font-weight:bold;font-size:20px"></span></span></p>
+  <p><a href="#1one">Solution Output Analysis (Map, Grid, and Solution Reports)</a></p>
+  <ol class="Decimal">
+    <li>Manage PLEXOS Intelligence Visibility with the New Admin Toggle</li>
+  </ol>
+  <p> </p>
+  <p><a href="#2two">Model Execution</a></p>
+  <ol class="Decimal" start="2">
+    <li>One-Click Category Selection for Streamlined Model Management</li>
+    <li>Download Logs for In-Progress Simulations from the Simulation Dashboard</li>
+    <li>Enhanced Accuracy for the Simulation Analytics Metrics</li>
+  </ol>
+  <p> </p>
+  <p><a href="#3three">Model Building and Editing (Desktop Integration and Excel)</a></p>
+  <ol class="Decimal" start="5">
+    <li>Template-Driven Category Selection in the Excel Add-In</li>
+    <li>Clear and Consistent Units for Better Data Accuracy in the Excel Add-In</li>
+    <li>Enhanced Support for Membership Properties in the Excel Add-In</li>
+    <li>Editable Date and Time Fields in the Excel Add-In</li>
+    <li>Enhanced File Management for Log Files, Solution Files, and Parquet Solution Files</li>
+  </ol>
+  <p> </p>
+  <p><a href="#4four">Integration and Automation - CLI/API</a></p>
+  <ol class="Decimal" start="10">
+    <li>Simplify BI Published Solutions Management: Delete, List, and Check Status with CLI<br />
+      <span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span>
+    </li>
+  </ol>
+  <p> </p>
+  <p><span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span></p>
+  <p><span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">Announcements</span></span></p>
+  <p><a href="#11">User Announcements</a></p>
+  <p><span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span></p>
+  <ol class="Decimal" start="11">
+    <li>Extended Support for OData Resource Metrics - Coming in January 2025 Release<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span></li>
+  </ol>
+  <p><span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span></p>
+  <p> </p>
+  <p style="text-align: left"><span style="font-size:20px;font-weight:bold;text-decoration:underline"><span style="text-align:justify;">Known Issues and Bug Fixes</span></span></p>
+  <p><a href="#4four">Known Issues</a></p>
+  <ol class="Decimal" start="12">
+    <li>Error When Downloading Solution Files via CLI</li>
+  </ol>
+  <hr />
+  <h2 id="1one"><br />
+    Solution Output Analysis (Map, Grid and Solution Reports)</h2>
+  <h3>[1] Manage PLEXOS Intelligence Visibility with the New Admin Toggle</h3>
+  <p>The <strong>Tenant Preferences </strong>section on the <strong>Admin </strong>page is now updated to include a new <strong>PLEXOS Intelligence toggle,</strong> allowing you to manage the feature&#39;s visibility across your tenant. The PLEXOS Intelligence feature, introduced in the August 2024 Release, is an innovative AI assistant designed to answer PLEXOS-related questions and guide you through your Solutions.  </p>
+  <p> </p>
+  <p>By default, this toggle is set to<strong> Enabled, </strong>ensuring immediate access to PLEXOS Intelligence. The <strong>Tenant Admin</strong> can switch <strong>ON </strong>or <strong>OFF </strong>the toggle to enable or disable the PLEXOS Intelligence feature as needed. Additionally, a direct link to the AI Policy is available below the toggle, making it easier to review and understand the AI usage guidelines. </p>
+  <p><br />
+    The enhancement allows you to control the feature&#39;s availability with your organization&#39;s operational requirements.  </p>
+  <p><img height="501" src="../../assets/images/RN_2024/Dec 2024 Release SS/Team Woodpeckers/Enable or Disable the PLEXOS Intelligence Feature.png" width="1032" /></p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" width="17" /></strong><strong>NOTE:</strong> This applies to <strong>Analytics </strong>Tier customers only.  Stay tuned, as the PLEXOS Intelligence feature will be available for all customers in upcoming releases, bringing its powerful capabilities to everyone!</p>
+  <hr />
+  <h2 id="2two">Model Execution</h2>
+  <h3>[2] One-Click Category Selection for Streamlined Model Management</h3>
+  <p>The Model Management page now enhances efficiency in managing multiple Models by allowing you to quickly select or deselect all Models within a Category. A checkbox next to the Expand icon in the Category header allows selection with a single click. This enhancement simplifies Model management by reducing manual steps and offering greater flexibility and control when selecting, running, or reorganizing Models. </p>
+  <h4>Key Benefits</h4>
+  <ul class="Disc">
+    <li><strong>Run All Models in a Category</strong><br />
+      After selecting the checkbox for a Category, clicking the RUN button will execute all Models within that Category in one action. This eliminates the need to select each Model individually, streamlining the process of running multiple Models.<br />
+      <br />
+      <img height="420" src="../../assets/images/RN_2024/Dec 2024 Release SS/Falcon/RUN all Models together.gif" width="883" />
+    </li>
+    <br />
+    <li><strong>Flexibility to Deselect Specific Models</strong><br />
+      Even after selecting all Models in a Category via the checkbox, you can still manually deselect individual Models that you might not want to include. This provides greater control while retaining the convenience of bulk selection.<br />
+      <br />
+      <img height="419" src="../../assets/images/RN_2024/Dec 2024 Release SS/Falcon/Deselect specific Models.gif" width="882" />
+    </li>
+    <br />
+    <li><strong>Category Deletion Behaviour</strong><br />
+      When you select a Category using the checkbox and then click the Delete Category icon, all Models within that Category will automatically move to the Untitled Category, ensuring they remain organized rather than being permanently removed. <br />
+      <br />
+      <img height="422" src="../../assets/images/RN_2024/Dec 2024 Release SS/Falcon/Delete Category.gif" width="887" />
+    </li>
+  </ul>
+  <p> </p>
+  <p><strong><strong></strong></strong><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong></strong>This applies to both <strong>Simulate </strong>and <strong>Analytics</strong> tier customers.</p>
+  <hr />
+  <h3>[3] Download Logs for In-Progress Simulations from the Simulation Dashboard</h3>
+  <p>The <strong>Simulation Dashboard </strong>now allows you to <strong>download log files</strong> for Simulations in the <strong>In Progress </strong>state, providing greater transparency and control during execution. </p>
+  <p> </p>
+  <p>This enhancement is particularly beneficial for long-running Simulations. You can utilize this feature to download the logs during execution to monitor progress, identify potential issues, and take necessary actions without waiting for the Simulation to complete. </p>
+  <p> </p>
+  <p>To open the Simulation Dashboard and access log files: <br />
+     </p>
+  <ol class="Decimal">
+    <li>On the <strong>Simulations </strong>page, click on the <strong>Model Name </strong>that is in the <strong>In Progress</strong> state to enter the Simulation Dashboard. </li>
+    <li>Scroll down to the <strong>Logs </strong>section and locate the <strong>Download </strong>icon on the right side of the Logs. </li>
+  </ol>
+  <p> <br />
+    Refer to the GIF for an example:</p>
+  <p><img height="493" src="../../assets/images/RN_2024/Dec 2024 Release SS/Team Thunderbird/Download Logs.gif" width="1027" /></p>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong></strong>This applies to both <strong>Simulate </strong>and <strong>Analytics</strong> tier customers.</p>
+  <hr />
+  <h3>[4] Enhanced Accuracy for the Simulation Analytics Metrics</h3>
+  <p>The<strong> Simulation Analytics </strong>page, introduced in the <strong>October 2024</strong> Release, provides a comprehensive overview of all Simulations from active Studies running across your Tenant. <br />
+     </p>
+  <p>With this enhancement, <strong>deleted </strong>or <strong>removed </strong>Studies or Users, previously displayed as<strong> Unknown Studies</strong> or <strong>Unknown Users</strong> on the page, are now excluded from the <strong>Simulation Analytics metrics</strong> such as Credit Usage by Study, Core Efficiency, Errors, Memory Efficiency, and Credit Usage by Users. However, these deleted or removed Studies and Users will still appear in the <strong>All-Simulations table</strong> on the Simulation Analytics page, where you can view the statuses of all Simulations. <br />
+     <br />
+    This ensures that the analytics and metrics you rely on reflect only active and relevant Studies, providing more accurate insights for monitoring simulation performance and resource utilization.</p>
+  <p><img height="493" src="../../assets/images/RN_2024/Dec 2024 Release SS/Team Thunderbird/Unknown Study.png" style="cursor: nesw-resize;" width="1027" /></p>
+  <p> </p>
+  <p>Learn more about these metrics in the detailed <a href="../../Simulation_Analytics/Simulation_Analytics.htm">Simulation Analytics</a> help article.</p>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong></strong>This applies to both <strong>Simulate </strong>and <strong>Analytics</strong> tier customers.</p>
+  <hr />
+  <h2 id="3three">Model Building and Editing (Desktop Integration and Excel)</h2>
+  <h3>[5] Template-Driven Category Selection in the Excel Add-In</h3>
+  <p>To ensure better data integrity and alignment with the <strong>Template </strong>Sheet, the Excel Add-In for PLEXOS Cloud now applies enhanced category selection rules in the <strong>Category</strong> column of the <strong>ClassName</strong> sheet.</p>
+  <h4>Key Benefits</h4>
+  <ul class="Disc">
+    <li><strong>Template-Based Category Filtering</strong><br />
+      The <strong>Category</strong> dropdown in the <strong>ClassName </strong>sheet now displays only the categories defined in the Template Sheet. This prevents the unintended selection of categories that are not part of the predefined <strong>Template</strong> sheet.<br />
+      <br />
+      <img height="329" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/Category column_Template sheet.png" width="585" />
+    </li>
+    <br />
+    <li><strong>Consistent Category Assignment</strong><br />
+      If no category is specified when creating new objects, the Category column will display a &quot;-&quot; to indicate that no category has been defined. For existing objects, only the predefined categories can be selected during updates.<br />
+      <br />
+      <img height="189" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/Category Validation default selection.png" width="416" />
+    </li>
+    <br />
+    <li><strong>Improved Data Visibility</strong><br />
+      After saving and reloading data, all objects will now remain visible in the main sheet, as their categories will align with those in the Template Sheet.</li>
+  </ul>
+  <p> </p>
+  <p>These changes enhance the reliability of category assignments, reduce errors, and ensure seamless data consistency with your PLEXOS configurations. This update empowers you to maintain clean and well-structured datasets by restricting selections to predefined categories.</p>
+  <p> </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" width="17" /></strong><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>tier customers.</p>
+  <p> </p>
+  <p>Learn more about the <a href="../../Data/Microsoft_Excel_Add-In.htm">Excel Add-In.</a> in the detailed help article.</p>
+  <hr />
+  <h3>[6] Clear and Consistent Units for Better Data Accuracy in the Excel Add-In</h3>
+  <p>The Excel Add-In for PLEXOS Cloud now includes a <strong>Units </strong>column in the <strong>ClassName{Property}</strong> sheet, giving you clear visibility of the measurement units for each property. With this enhancement ensures that every property is now displayed with its respective unit, eliminating ambiguity and making data interpretation more accurate and user-friendly.</p>
+  <p><br />
+    When you load the Property sheet, the Units column automatically updates to match the unit settings in PLEXOS. This ensures that the information you see is always accurate and consistent with your PLEXOS configurations, helping you avoid potential errors from mismatched units or manual checks. </p>
+  <p><br />
+    The <strong>Units</strong> field appears with a <strong>“-“</strong> sign for the properties for which units are not applicable. Refer to the following screenshot for more understanding:   </p>
+  <p> </p>
+  <p><img height="445" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/Units column.png" width="490" /></p>
+  <p> </p>
+  <p>When adding new rows with different properties, leave the Units column empty before saving the changes. Upon reloading, the appropriate units will be automatically populated.</p>
+  <p><img height="393" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/New Row Units update.gif" width="945" /></p>
+  <p> </p>
+  <p>This improvement makes it easier for you to work confidently with your data, enabling a more accurate and efficient Modeling experience. We’re dedicated to adding features that simplify your tasks and enhance reliability.</p>
+  <p> </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" width="17" /></strong><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>tier customers.</p>
+  <p> </p>
+  <p>Learn more about the <a href="../../Data/Microsoft_Excel_Add-In.htm">Excel Add-In.</a> in the detailed help article.</p>
+  <p> </p>
+  <hr />
+  <h3>[7] Enhanced Support for Membership Properties in the Excel Add-In</h3>
+  <p>The PLEXOS Cloud Excel Add-In has been enhanced to support the retrieval of Membership Properties in addition to System Properties when extracting data from layouts saved on PLEXOS Cloud.</p>
+  <p><br />
+    With this enhancement, the Excel Add-In now retrieves both Membership Properties and System Properties across all relevant layouts. This ensures that data extracted into Excel accurately reflects the full scope of properties defined in your layouts, eliminating the need for workarounds or additional steps to include Membership Properties.</p>
+  <p><br />
+    Previously, if a layout contained both Membership Properties and System Properties, the Add-In only retrieved System Properties. This required manual effort to access Membership Properties, often resulting in incomplete data views in Excel.</p>
+  <h4>Key Benefit</h4>
+  <p>This update eliminates the need to manually retrieve Membership Properties, providing a more comprehensive and accurate dataset directly in Excel. Ensuring consistency between PLEXOS Cloud layouts and Excel data saves time, reduces errors, improves accuracy, and simplifies workflows, enabling more efficient analysis.</p>
+  <h4>Example</h4>
+  <p>In the following screenshot, the 11-11-40 records layout has 40 properties selected, including Membership Properties, for the currently selected Study.</p>
+  <p> </p>
+  <p><img height="514" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/Properties with Membership.png" width="774" /></p>
+  <p> </p>
+  <p>When you extract this layout through the <strong>OUTPUT DATA</strong> tab in the Excel Add-In, all 40 Properties are included in the extracted data, exactly as shown in the <strong>Properties </strong>panel on the <strong>Grid </strong>tab.</p>
+  <p> </p>
+  <p><img height="514" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/11-11-40 records.png" width="774" /></p>
+  <p> </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" width="17" /></strong><strong>NOTE:</strong> This applies to <strong>Analytics </strong>tier customers only.<br />
+    <br />
+    Learn more about the <a href="../../Data/Microsoft_Excel_Add-In.htm">Microsoft Excel Add-In.</a> in the detailed help article.
+  </p>
+  <hr />
+  <h3>[8] Editable Date and Time Fields in the Excel Add-In</h3>
+  <p>The Date From and Date To columns in the ClassName property sheet are now editable, giving you the flexibility to customize Date and Time values as needed. This enhancement is beneficial for tasks like Long-Term Capacity Expansion Planning, where you can specify the Date From and Date To fields to define planned builds and retirements for expansion or retirement candidates such as Generators, Batteries, and more.</p>
+  <p>Refer to the following data input format for the Date and Time entries:</p>
+  <ul class="Disc">
+    <li><strong>Date: </strong>DD-MM-YYYY</li>
+    <li><strong>Time:</strong> HH:MM:SS</li>
+  </ul>
+  <h4>Add a New Date and Time</h4>
+  <p>To add a new date and time, perform the following steps: </p>
+  <ol class="Decimal">
+    <li>In the <strong>ClassName </strong>property sheet, locate the desired Property row.</li>
+    <li>Double-click the <strong>Date From</strong> or <strong>Date To</strong> field for the corresponding row.</li>
+    <li>Enter the Date and Time in the required formats (<strong>DD-MM-YYYY</strong> for Date, <strong>HH:MM:SS</strong> for Time).</li>
+    <li>Click the <strong>Save Data</strong> button to save your changes.</li>
+  </ol>
+  <p><br />
+    The data will automatically load, displaying the updated values in the <strong>ClassName</strong> property sheet.</p>
+  <p><img height="453" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/Adding a New Date and Time.gif" width="1094" />               </p>
+  <h4>Update the Date and Time</h4>
+  <p>To update the existing Date and Time values, perform the following steps:</p>
+  <ol class="Decimal">
+    <li>In the <strong>ClassName </strong>property sheet, locate the row with the Date or Time you wish to modify.</li>
+    <li>Double-click the <strong>Date From</strong> or <strong>Date To</strong> field.</li>
+    <li>Update the Date or Time value in the specified format.</li>
+    <li>Click the <strong>Save Data</strong> button to apply the changes.</li>
+  </ol>
+  <p><br />
+    The updated data will automatically load into the ClassName property sheet for immediate viewing.</p>
+  <p> </p>
+  <p><img height="453" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/Updating Time and Date for existing entries.gif" width="1094" /></p>
+  <p> </p>
+  <p>This enhancement ensures greater flexibility and accuracy when working with date and time-sensitive data, streamlining processes like capacity planning, etc.</p>
+  <p> </p>
+  <p>Learn more about the <a href="../../Data/Microsoft_Excel_Add-In.htm">Microsoft Excel Add-In.</a> in the detailed help article.</p>
+  <p> </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" width="17" /></strong><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>tier customers.</p>
+  <p> </p>
+  <hr />
+  <h3>[9] Enhanced File Management for Log Files, Solution Files, and Parquet Solution Files</h3>
+  <p>This enhancement is available in the PLEXOS Desktop 11 R01 and above versions.</p>
+  <p>The PLEXOS Desktop now seamlessly allows you to manage multiple<strong> Log Files, Solution Files, and Parquet Solution Files </strong>for the same Model, enhancing your ability to download and analyze Simulation results efficiently. You can open and view multiple log files directly from the <strong>Simulations </strong>tab without errors and download files without the risk of accidental overwrites.</p>
+  <p> </p>
+  <p><img height="591" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/File Management for Log File, Solution Files.gif" width="1111" /></p>
+  <p> </p>
+  <p>Previously, attempting to open or download files with identical names would result in errors for log files or unintended file replacements for solution and parquet files. These enhancements significantly reduce the risk of overwriting, ensuring faster, more organized comparisons of simulation data and improving productivity and decision-making.</p>
+  <h4>Key Enhancements</h4>
+  <ul class="Disc">
+    <li><strong>Simultaneous Log File Access</strong>
+      <ul>
+        <li>You can now open multiple log files or Solution files with the same Model name directly from the <strong>Simulations</strong> tab without encountering errors. This improvement facilitates side-by-side log comparisons, which is especially useful for analyzing results across Engines or Simulations.</li>
+      </ul>
+    </li>
+    <li><strong>Warning Message for Duplicate Files</strong>
+      <ul>
+        <li>A warning message now appears when opening or downloading log files with duplicate names, allowing you to specify a folder for the download.<br />
+          <br />
+          <img height="528" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/Warning Message for Duplicate Log File Names.gif" width="992" />
+        </li>
+      </ul>
+    </li>
+  </ul>
+  <p> </p>
+  <p><strong>NOTE: </strong>This applies to both <strong>Simulate</strong> and <strong>Analytics </strong>tier customers.</p>
+  <p><br />
+    Learn more about the caution and warning message for the above scenarios in the detailed <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/Cloud_Integration_with_PLEXOS_Desktop/PLEXOS_Cloud_Integration_with_PLEXOS_Desktop.htm">PLEXOS Cloud Integration with PLEXOS Desktop</a> help article. </p>
+  <hr />
+  <p> </p>
+  <h2 id="4four">Integration and Automation - CLI/API</h2>
+  <h3>[10] Simplify BI Published Solutions Management: Delete, List, and Check Status with CLI</h3>
+  <p>New CLI commands have been introduced to streamline the management of BI Published Solutions, enabling you to perform key actions more efficiently. With these commands, you can now delete specific BI published solutions, retrieve a comprehensive list of all published solutions, and verify their statuses. These enhancements will help you improve automation workflow and provide greater control over managing BI Published Solutions.  </p>
+  <p> </p>
+  <h4>Delete BI Published Solutions</h4>
+  <p>You can now delete any BI Published Solution within your tenant by using its Solution ID, provided you have access to the corresponding Study.<br />
+      <br />
+      <br />
+    <strong>     pxc solution bi delete --solutionId &lt;Enter Solution Id&gt;</strong>
+  </p>
+  <p> </p>
+  <p><img height="116" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/Delete BI Solution.png" width="716" /></p>
+  <p> </p>
+  <h4>List All BI Published Solutions</h4>
+  <p>View all BI Published Solutions under your tenant or filter by a specific Study ID for better organization and tracking.</p>
+  <p>       <strong> pxc solution bi list </strong> </p>
+  <p> </p>
+  <p><img height="456" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/Solution bi list.png" width="716" /></p>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE:</strong> </strong> It fetches BI Published Solutions from all Studies under your tenant, regardless of Study access.</p>
+  <p>-OR-</p>
+  <p>For fetching the list of BI Published Solutions for a specific Study, use the following command:</p>
+  <p><strong>     pxc solution bi list --studyId &lt;Enter Study Id&gt;</strong></p>
+  <p> </p>
+  <p><strong><img height="409" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/Solution list with Study Id.png" width="724" /></strong><br />
+     </p>
+  <h4>Check Solution Status</h4>
+  <p>Quickly check the status of a specific BI Published Solution using its Solution ID.</p>
+  <p><br />
+    <strong>     pxc solution bi status --solutionId &lt;Enter Solution Id&gt; </strong><br />
+     
+  </p>
+  <p><img height="198" src="../../assets/images/RN_2024/Dec 2024 Release SS/Flamingp/Solution Status.png" width="729" /></p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" width="17" /></strong><strong>NOTE:</strong> This applies to <strong>Analytics </strong>tier customers only.<br />
+    <br />
+    Learn more about the <a href="../../CLI/CLI_Toolkit.htm">Command Line Interface</a> in the detailed help article. 
+  </p>
+  <hr />
+  <h2 id="11">User Announcements</h2>
+  <h3>[11] Extended Support for OData Resource Metrics - Coming in January 2025 Release</h3>
+  <p>This release extends support for <strong>OData </strong>to include detailed simulation <strong>resource metrics, </strong>providing a structured and efficient way to retrieve key Simulation data. </p>
+  <p> </p>
+  <p>With the enhanced OData <strong>ResourceMetrics </strong>endpoint, you can now access critical Simulation information such as: </p>
+  <ul class="Disc">
+    <li><strong>CpuAverage </strong>and <strong>CpuMax </strong></li>
+    <li><strong>MemoryAverage </strong>and <strong>MemoryMax </strong></li>
+    <li><strong>UsedSpaceInMB, AvailableSpaceInMB, </strong>and <strong>TotalSpaceInMB </strong></li>
+  </ul>
+  <h4><strong>Usage Examples </strong></h4>
+  <ol class="Decimal">
+    <li><strong>Previous Method Command (Parsing from Messages - Not Recommended): </strong><br />
+       </li>
+  </ol>
+  <ul class="Disc" style="margin-left: 40px;">
+    <li><strong>Command: </strong>{{SimApi}}/1.0/odata/simulations?$top=20&amp;$expand=Messages </li>
+    <li><strong>Result: </strong><br />
+      <img src="../../assets/images/RN_2024/Dec 2024 Release SS/Team Thunderbird/Old Method.png" />
+    </li>
+  </ul>
+  <p> </p>
+  <ol class="Decimal" start="2">
+    <li>New Method Command (Using ResourceMetrics - Recommended): </li>
+  </ol>
+  <ul class="Disc" style="margin-left: 40px;">
+    <li><strong>Command: {</strong>{SimApi}}/1.0/odata/simulations?$top=20&amp;$expand=ResourceMetrics </li>
+    <li><strong>Result: </strong><br />
+      <img height="457" src="../../assets/images/RN_2024/Dec 2024 Release SS/Team Thunderbird/New Method.png" width="687" />
+    </li>
+  </ul>
+  <h3>Key Benefits of the New Method </h3>
+  <ul class="Disc">
+    <li><strong>Improved Performance:</strong> Directly querying ResourceMetrics eliminates the overhead associated with parsing data from the Messages endpoint, ensuring faster response times. </li>
+    <li><strong>Enhanced Insights:</strong> Gain structured access to detailed metrics such as memory usage, CPU performance, and storage capacity, enabling more informed analysis. </li>
+    <li><strong>Tailored for Automation Analysts: </strong>This enhancement is particularly beneficial for automation analysts and clients who rely on automated workflows. The streamlined method supports faster, more efficient data retrieval for seamless integration into automation pipelines. </li>
+  </ul>
+  <p> </p>
+  <p>This enhancement improves usability and scalability, allowing you to seamlessly retrieve simulation resource metrics for better simulation performance monitoring and resource allocation. </p>
+  <p><br />
+    <strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" width="17" /></strong><strong>NOTE:</strong><strong> </strong>The new <strong>ResourceMetrics</strong> method will be available starting with the <strong>January 2025 release (tentatively scheduled for 20 January 2025). </strong>With this release, the old method of parsing resource metrics from the <strong>Messages </strong>endpoint will be deprecated. It is highly recommended to update your workflows to leverage the new <strong>ResourceMetrics </strong>endpoint for improved performance and better usability.
+  </p>
+  <p> </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" width="17" /></strong><strong>NOTE:</strong> This applies to both <strong>Simulate &amp; Analytics </strong>tier customers.    </p>
+  <hr />
+  <h2>Known Issues</h2>
+  <h3>[12] Error When Downloading Solution Files via CLI</h3>
+  <p>When downloading Solution Files via the Command Line Interface (CLI), the Solution Type filter requires specific allowed values. If no value is provided or an invalid one is used, the following command will not execute as intended:</p>
+  <p><br />
+         <strong>pxc solution files download --type -?</strong></p>
+  <p><br />
+    For example, use the following command with a valid <strong>Solution Type value</strong> to download raw Solution Files:</p>
+  <p><br />
+    <strong>     pxc solution files download --solutionId &quot;&lt;Enter Solution ID&gt; --type &quot;Raw”</strong>
+  </p>
+  <p><br />
+    Additionally, you can use the following valid Solution Type values per your requirement:</p>
+  <p><br />
+    Raw, Parquet, Hybrid, StitchedHybrid, StitchedParquet, Log, Matrices, Diagnostics, SimulationParameter, AgentLog, Other, CongestionInsights, ContingencyScreening, CSVOutput, LogDiagnostic, EventDetection, GeneratedProjectData, AuroraDatabase, AuroraLog, AuroraSolutionCsv, AuroraSolutionParquet, GurobiTunerParam, GurobiTunerSnapshot, PlexosSnapshot, and GurobiSolverSnapshot.</p>
+  <p>This known issue will be addressed in the upcoming <strong>January 2025</strong> Release.</p>
+  <hr />
+  <p> </p>
+</body>
+</html>

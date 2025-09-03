@@ -1,0 +1,848 @@
+# Run Configuration Panel
+
+Table of Contents
+
+1.  [Overview](#1)
+2.  [Understanding the Run Configuration Panel ](#2)
+    1.  [\[A\] Run Configuration Panel for Credit / Core Based
+        Users](#2.1)
+    2.  [\[B\] Details of the Run Configuration Panel](#2.2)
+    3.  [\[C\] Running a Model with the Configuration Cards](#2.3)
+3.  [Customizing the Run Configurations ](#3)
+    1.  [\[A\] Run Type](#3.1)
+    2.  [\[B\] Engine](#3.2)
+    3.  [\[C\] VM Type](#3.3)
+    4.  [\[D\] Solution Chaining](#3.4)
+    5.  [\[E\] Additional Settings](#3.5)
+    6.  [\[F\] Add to Simulation Group](#3.6)
+    7.  [\[G\] Run Summary](#3.7)
+4.  [Running a Model](#4)
+
+------------------------------------------------------------------------
+
+## Overview
+
+The **Run Configuration Panel** allows you to Run PLEXOS Models using
+the most suitable configuration settings, such as **Run Types, Engine
+Version, VM Type,** and more. It provides organized cards for **Study
+Recommendation, Study Default,** and **Previous Run Configuration,**
+enabling you to quickly choose the desired configuration and run the
+model instantly.
+
+ 
+
+The Run Configuration Panel also offers a customizable interface, where
+you can adjust the Model’s configuration settings, such as the Run
+Types, Engine Version, and VM Types, to match your specific needs. This
+flexibility ensures that models are run with the optimal settings for
+your convenience.
+
+ 
+
+This help article describes each configuration setting and how to
+configure these settings to run the Model effectively.
+
+ 
+
+Refer to the following GIF to take a glance at the Run Configuration
+Panel:
+
+<img
+src="../assets/images/New%20Run%20Config%20Panel/Run%20Config%20Panel.gif"
+style="cursor: nwse-resize;" width="1037" height="503" />
+
+------------------------------------------------------------------------
+
+## Understanding the Run Configuration Panel
+
+The **Run Configuration Panel** is located on the **Models** page in
+**PLEXOS Cloud.** However, you can also access the panel by clicking the
+**Run** action button in front of each model on the **Overview,
+Simulations, Models, Solutions,** or **Simulation Analytics** pages.
+
+ 
+
+The layout of the Run Configuration Panel remains consistent across all
+PLEXOS Cloud interfaces. 
+
+ 
+
+To open the panel on the **Models** page, perform the following steps:
+
+ 
+
+1.  **Sign In** to **PLEXOS Cloud** using your credentials.
+      
+2.  Navigate to the **Models** page.  
+    <img src="../assets/images/New%20Run%20Config%20Panel/Models%20Page.png"
+    width="987" height="419" />
+      
+3.  Select the Model or multiple Models you wish to run.   After
+    selecting the Model(s), the **Run Models** panel will appear in the
+    top-right corner of the screen. 
+      
+4.  Drag the panel to the left to view the full **Run Configuration
+    Panel.  
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/Select%20Model%20and%20Drag%20Run%20Config%20Panel.gif"
+    width="987" height="419" />**  
+      
+    ****<img
+    src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+    style="cursor: nesw-resize;" width="17" height="12" />****  **NOTE: **The
+    Run Model panel is the same as the Run Configuration Panel.
+
+ 
+
+When you select the Models to run, the Run Configuration Panel provides
+key information, such as available **Credits, Concurrent Cores, the
+selected Model name,** and **Configuration cards** like **Previous Run
+Details, Previous Configuration, Recommendations,** and **Study
+Recommendations.** Selecting one of these cards and clicking **Run** can
+trigger the Model Run instantly.
+
+<span style="text-align:center;">**- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- **</span>
+
+### \[A\] Run Configuration Panel for Credit / Core-Based Users
+
+The **Run Configuration Panel** is designed to accommodate both
+**Credit-based** and **Core-based** users.  
+ 
+
+1.  Run Configuration Panel for Credit Based Users:  
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/Credit%20Based%20Users.png"
+    width="987" height="419" />
+      
+2.  Run Configuration Panel for Core-Based Users:  
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/Credit%20Based%20Users.png"
+    width="987" height="419" />
+
+<span style="text-align:center;">**- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- **</span>
+
+### \[B\] Details of the Run Configuration Panel 
+
+Run Configuration Panel:  
+<img src="../assets/images/New%20Run%20Config%20Panel/Details%203.png"
+width="1022" height="695" />
+
+ 
+
+Refer to the following points to understand the key points and
+information cards in detail.
+
+ 
+
+1.  **Credits:** Displays the total available and consumed Credits in
+    both number and percentage formats. This helps you manage Credit
+    usage effectively.  
+    ![](../assets/images/New%20Run%20Config%20Panel/Credits.png)
+      
+2.  **Concurrent Cores:** Displays the total available and consumed
+    Cores in both number and percentage formats, helping you manage Core
+    usage and select the appropriate configuration based on your
+    available Core limits.  
+    ![](../assets/images/New%20Run%20Config%20Panel/Concurrent%20Cores.png)
+      
+3.  **Model Name:** Displays the name of the selected Model.  
+    ![](../assets/images/New%20Run%20Config%20Panel/Model%20Name.png)
+      
+4.  **Previous Run Details:** Provides information on the last run,
+    including the time it was executed, the Run Type, Engine Version, VM
+    Type, Credits consumed, and access to Logs. This helps you review
+    how the model was previously run and view logs instantly to gain
+    insights.  
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/Previous%20Run%20Details.png"
+    width="606" height="307" />
+      
+5.  ** Previous Configuration:** This card displays the configuration
+    settings used for the previous run of the selected model, including
+    the Run Type, Engine Version, VM Type, and Solver. It also shows the
+    required credits or cores if you choose to run the model again with
+    the same configuration. This card allows you to quickly rerun the
+    model using the same settings, saving time and effort.  
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/New%20Config%20Cards/Previou%20Configuration.png"
+    width="605" height="322" />
+      
+6.  **Recommendation Card:** Shows system-generated recommendations
+    based on the first run of the selected model. These recommendations
+    aim to help you save cores and optimize resource usage. If there are
+    no previous runs, the default recommendation is a Single Run Type
+    and 8 Core – 64 GB VM Type.  
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/New%20Config%20Cards/Recommendations%20Card.png"
+    width="609" height="278" />
+      
+7.  **Study Recommendations:** The Study Recommendation card displays
+    the default configuration settings set for the selected Study,
+    including the Engine Version, Virtual Machine Type, and Locale
+    Settings. These defaults are configured on the Overview page and are
+    only applicable to the Single Run Type. It allows you to quickly Run
+    the Model using the pre-defined settings, ensuring consistency and
+    saving time.  
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/New%20Config%20Cards/Study%20Recommendations%20Card.png"
+    width="605" height="333" />
+      
+8.  **Add to Simulation Group:** This option allows you to add the
+    selected Model to either the existing Simulation Group, or you can
+    create a new Simulation Group and add it to that group.  A
+    Simulation Group is a set of Simulations that runs together in a
+    batch.   
+      
+    For more information, refer to the detailed [Simulation
+    Groups](../Simulations/Simulation_Groups.htm) help article.    
+    ![](../assets/images/New%20Run%20Config%20Panel/Add%20to%20Simulation%20Group.png)
+      
+9.  **Customize Button:** The Customize button is available on all
+    Configuration Cards. If you need to adjust the settings, the
+    Customize button allows you to modify the displayed configuration to
+    meet your specific requirements.  
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/Previou%20Configuration.png"
+    width="617" height="348" />
+
+ 
+
+<span style="text-align:center;">**- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- **</span>
+
+### \[C\] Running a Model with the Configuration Cards
+
+The Configuration cards, such as **Previous Configuration,
+Recommendations,** and **Study Recommendations,** allow you to Run the
+Model instantly by clicking the **Run** button without needing to
+manually select the configuration again.
+
+ 
+
+This saves time by allowing you to quickly execute the Model using the
+appropriate configuration.  
+  
+<img src="../assets/images/New%20Run%20Config%20Panel/Click%20Run.png"
+width="1036" height="494" />
+
+ 
+
+Each card also offers a **Customize** button to modify the displayed
+configuration to meet your specific requirements. To learn more about
+customization options, refer to the next section, **Customizing the Run
+Configuration.**
+
+------------------------------------------------------------------------
+
+## Customizing the Run Configurations
+
+The **Run Configuration Panel** provides a customizable window where you
+can select and modify configuration settings to best suit your needs.
+You can adjust a variety of settings, including the **Run Type, Engine
+Version, VM Type,** and **Additional Settings,** ensuring the Model runs
+with optimal configurations for your specific requirements.
+
+ 
+
+To customize the Run Configuration, perform the following steps:
+
+ 
+
+1.  On the **Run Configuration Panel,** select the desired configuration
+    card that you wish to customize.
+      
+2.  Click **Customize** to enter a new window where you can adjust the
+    selected configuration.  
+      
+    Refer to the following GIF for an example of the **Customize**
+    window:  
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/Run%20Config%20Panel.gif"
+    width="985" height="478" />
+
+ 
+
+The Customize window consists of the following configurations:  
+    
+\[A\] Run Type  
+\[B\]  Engine  
+\[C\] VM Type  
+\[D\] Solution Chaining  
+\[E\] Additional Settings  
+\[F\] Add to Simulation Group  
+\[G\] Run Summary
+
+<img
+src="../assets/images/New%20Run%20Config%20Panel/Customize%20Run%20Config,%20A-G.png"
+width="1021" height="490" />
+
+ 
+
+<span style="text-align:center;">**- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- **</span>
+
+### \[A\] Run Type
+
+The **Run Type** section allows you to select a preferred run type
+configuration that best suits your simulation needs. There are three
+primary run types available: **Single Run Type, Distributed Run Type,**
+and **Tuning Run Type.**
+
+ 
+
+1.  **Single Run Type:** The Single Run Type allows you to Run selected
+    Models on a single virtual machine. This option is ideal for
+    simulations that don’t require distributed resources.  
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/Single%20Run%20Type.png"
+    width="984" height="475" />
+      
+2.  **Distributed Run Type:** A Distributed Run enables you to control
+    and maximize the computing resources for a Model Run. Currently,
+    PLEXOS Cloud supports the below-mentioned Distribution Methods for
+    Distribution Run type.  
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/Distribution%20Run%20Types.png"
+    width="984" height="475" />  
+      
+    Refer to the following Infographic to understand the available Run
+    Types in PLEXOS Cloud:  
+      
+    <img src="../assets/images/RN_2025/March%202025/Run%20Types.png"
+    width="996" height="682" />  
+      
+    Learn more about each Distribution Run Type in the detailed
+    [Distributed
+    Runs](Distributed_(Monte_Carlo_Chronological_Split_Execution)_Runs.htm)
+    help article.
+    - Chronological Split Execution
+    - Parallel Models
+    - Monte Carlo Outages
+    -  Planning Split Execution
+    - Montel Carlo (Auto Sample)
+    -  Monte Carlo
+
+      
+3.  **Tuning Run Type:** The Tuning Run Type method in PLEXOS is used to
+    optimize the performance and accuracy of Simulations. This method
+    allows you to configure specific parameters, focusing on enhancing
+    computational efficiency while ensuring result reliability.   
+      
+    Currently, PLEXOS Cloud supports the following Tuning Methods for
+    Tuning Run type:
+    -  Gurobi Tuning
+    - Virtual Machine Comparison
+
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/Tuning%20Run%20Type.png"
+    width="994" height="479" />
+
+ 
+
+**<span style="text-align:center;">- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- </span>**
+
+### \[B\] Engine
+
+The Engine section allows you to select the desired PLEXOS Engine
+Version for your Simulation. It also provides Smart tags to identify the
+configuration type, such as Previous Configuration, Recommendation, and
+Study Recommendation tags. 
+
+<img src="../assets/images/New%20Run%20Config%20Panel/Engine.png"
+style="cursor: nwse-resize;" width="1037" height="507" />
+
+  
+<span style="text-align:center;">**- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- **</span>
+
+### \[C\] VM Type
+
+The **VM Type** section allows you to select the preferred virtual
+machine configuration for your Simulation. The required credits for a
+simulation run are determined based on the selected **Engine Version**
+and **VM Type.**
+
+ 
+
+Choosing the appropriate engine version and VM type with sufficient
+memory, CPU cores, and disk space helps prevent common issues such as
+out-of-memory errors or insufficient core allocation.
+
+ 
+
+PLEXOS Cloud supports two primary types of virtual machines:
+
+ 
+
+- **Standard VM Type:** Standard VMs have a regular Credit rate for
+  running a Model. The Credit calculation for Simulation runs is based
+  on a 5-minute interval block structure.  
+  <img
+  src="../assets/images/New%20Run%20Config%20Panel/VM%20Type%20-%20Standard.png"
+  width="989" height="475" />
+    
+- **High Memory VM Type:** The high-memory VMs have a higher Credit rate
+  than standard VMs and are available upon request. In the Run
+  Configuration panel, they are labeled as **1.5X, 2X, 3X,** and so on,
+  allowing you to distinguish between standard VMs and high-memory
+  VMs.  
+    
+  The high-memory VMs provide more RAM on specific core configurations,
+  offering extra power for your Simulations. This allows you to Run long
+  and memory-intensive Models smoothly without being limited by the
+  memory constraints of standard VMs.    
+    
+  For example, if an 8-core Virtual Machine is labeled as 2X in the Run
+  Configuration panel, it will consume twice the normal Credits for that
+  Simulation. Generally, a standard 8-core Virtual Machine consumes 0.67
+  Credits for the first 5 minutes of a Simulation. If it is labeled as a
+  high-memory VM with 2X, it will consume 1.34 Credits for the first 5
+  minutes of the Simulation.  
+  <img
+  src="../assets/images/New%20Run%20Config%20Panel/VM%20Type%20-%20High%20Memory%20VM.png"
+  style="cursor: nesw-resize;" width="993" height="477" />
+
+ 
+
+****<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />****  **NOTE:  **Please
+reach out to your Customer Success Manager to request high-memory
+Virtual Machines (VMs) if needed.
+
+ 
+
+****<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />****  **TIP:** The
+Run Summary panel on the right side of the screen provides real-time
+updates on the minimum required credits for the selected VM type. Refer
+to the **Run Impact** section within the Run Summary panel to view the
+required Credits for each VM type at a glance.  
+<img src="../assets/images/New%20Run%20Config%20Panel/Run%20Impact.png"
+width="1033" height="499" />
+
+ 
+
+<span style="text-align:center;">**- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- **</span>
+
+###  \[D\] Solution Chaining
+
+The **Solution Chaining** section allows you to use Solutions from other
+Models as input for your current model. For example, if you want to use
+Solutions generated from **Model A** as input for your current **Model
+B,** you can utilize the Solution Chaining feature. Simply click **Add
+Input** to add Model A’s Solution files as input for Model B’s Run.
+
+ 
+
+Solution Chaining supports adding multiple solutions from various
+Models, allowing you to configure comprehensive inputs for your current
+Model Run.
+
+ 
+
+To Add Input in Solution Chaining, perform the following steps:
+
+ 
+
+1.  Click **ADD INPUT. **
+      
+2.  Select the desired **Study, Model, Simulation** (Date & Time), and
+    the desired **Solution** from that Study.  
+    <img
+    src="../assets/images/New%20Run%20Config%20Panel/Solution%20Chaining.gif"
+    width="990" height="480" />
+
+ 
+
+**<span style="text-align:center;">- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- </span>**
+
+### \[E\] Additional Settings
+
+The **Additional Settings** section allows you to configure various
+simulation settings and post-run actions, including **Simulation
+Settings** (Locale Settings), **PLEXOS Launcher Parameters** (Beta),
+**Solution Reporting, Congestion Analysis Data,** and preferences for
+downloading **Solution Files.**
+
+#### \[1\] <u>Simulation Settings</u>
+
+The **Simulation Settings** allow you to select **Locale Settings** and
+set the **Max Process** Inactivity. The Process Inactivity setting
+specifies the maximum time (in minutes) allowed for inactivity in the
+PLEXOS engine logs. The system will automatically cancel the Run if
+there is no activity during the set time.
+
+ 
+
+<img
+src="../assets/images/New%20Run%20Config%20Panel/Additional%20Settings%20-%20Simulation%20Settings.png"
+width="1033" height="504" />
+
+#### \[2\] <u>PLEXOS Launcher Parameters (Beta)</u>
+
+The **PLEXOS Launcher Parameters** field is an advanced Run parameter
+that allows you to insert command-line arguments to Run your
+Simulations. You can use these command lines to run PLEXOS Simulations,
+execute Models, and use Solution merging capabilities without accessing
+the PLEXOS user interface.
+
+ 
+
+Common Scenarios for Using PLEXOS Launcher Parameters:
+
+ 
+
+- Control the number of instances to run simultaneously and determine
+  the allocated cores.  
+- Perform and manage Split Runs. 
+- Decide on the output destination. 
+- Handle special configurations and solver parameters.
+- Set cultural preferences and more.
+
+ 
+
+The PLEXOS Launcher Parameters feature requires the correct logical
+syntax in command lines for the successful execution of the Simulation. 
+
+ 
+
+<img
+src="../assets/images/New%20Run%20Config%20Panel/Simualtion%20Settings%20-%20PLEXOS%20Launcher%20Parameters.png"
+width="1033" height="504" />
+
+ 
+
+**Key Highlights of using the PLEXOS Launcher Parameters:**
+
+ 
+
+1.  The PLEXOS Launcher Parameters field is only available for the
+    **Single** Run type. 
+      
+2.  For all Simulations executed via PLEXOS Launcher Parameters:
+    -   
+    - Upon the successful Simulation Run, you can only download the
+      generated artifacts from the **Solutions** page.  
+        
+    - When you Run the Simulations with PLEXOS Launcher Parameters, the
+      system does not generate output in **Parquet file** format. As a
+      result, PLEXOS Cloud Analytics capabilities, such as **BI
+      Analytics, Simulations Groups, Comparisons, View Map, Grid,**
+      etc., are unavailable.
+        
+    - The inserted command is viewable in the **Custom Arguments**
+      column on the **Simulations** page.
+
+ 
+
+****<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />****  **NOTE: **
+The **PLEXOS Launcher Parameters** feature requires advanced knowledge
+of PLEXOS Launcher command line syntax. Not all combinations of
+command-line arguments are supported, so it’s advisable to consult
+Energy Exemplar support before using this feature.
+
+#### \[3\] <u>Produce Congestion Analysis Data</u>
+
+The **Produce Congestion Analysis Data** field enables you to generate
+congestion analysis data for your Simulation. By default, the congestion
+analysis toggle is disabled.
+
+ 
+
+Select this option if you want to include congestion analysis data for
+your Model.
+
+  
+<img
+src="../assets/images/New%20Run%20Config%20Panel/Produce%20Congestion%20Analysis%20Data.png"
+width="1032" height="488" />
+
+ 
+
+#### \[4\] <u>Memory Management</u>
+
+The **Memory Management** section allows you to manually configure the
+**Pagination Memory** percentage for Virtual Machines (VMs). This
+setting is only available for the **Single** and **Distributed Run
+Types** using **Linux Engines**.
+
+ 
+
+By adjusting this setting, you can avoid out-of-memory errors and run
+simulations more efficiently, particularly on lower-spec machines,
+without needing to switch to high-memory VMs. 
+
+ 
+
+<img
+src="../assets/images/RN_2025/May%202025/Team%20Thunderbird/Pagination%20Memory.png"
+width="1029" height="496" />
+
+ 
+
+****<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE: **When
+configuring **Pagination Memory** for a **Chronological Split
+Execution** **Run Type,** the setting applies to both the **parent** and
+**child** run configurations.
+
+ 
+
+**➡️ What is Pagination Memory?**
+
+ 
+
+**Pagination Memory** refers to a portion of the system’s physical
+memory that is reserved to store in-memory data temporarily during
+simulation execution. Instead of running entirely in memory, part of the
+simulation data is **paged** to disk when needed, helping prevent
+crashes caused by limited RAM.
+
+ 
+
+**➡️ Example Use Cases**
+
+  
+In many simulations, high memory usage is not constant; most of the run
+requires moderate memory, with only brief periods where memory demand
+temporarily spikes.
+
+  
+❇️ **Scenario: **For instance, if a simulation typically runs on a
+16-core, 120 GB RAM VM but analysis shows that the average memory usage
+is around 64 GB, there is room to optimize.
+
+  
+ In such cases, 
+
+ 
+
+- Instead of continuing to run on a high-memory VM, you can switch to a
+  lower-spec machine \[e.g., 8-core, 64 GB RAM VM\] and,
+- Increase the Pagination Memory percentage in the Run Configuration
+  Panel.
+
+  
+❇️ **Why This Works: **
+
+ 
+
+- A higher Pagination Memory allocation reserves more memory for active
+  computation.
+- Excess data is offloaded to disk during spikes, preventing crashes.
+- Reduces dependency on high-memory VMs for short-term peaks.
+
+ 
+
+**➡️ Key Points to Remember**
+
+ 
+
+- Applicable for both **Single** and **Distributed** Run Types on
+  **Linux Engines**.
+- Can be configured from both the **UI** and **CLI**.
+- Pagination Memory value must be between **34% and 70%**.
+  Configurations outside this range, will result in an error.
+
+ 
+
+#### \[5\] <u>Re-Reporting Option</u>
+
+The **Re-Reporting** \[with **Solution** **Snapshot\]** option allows
+you to reuse an existing solution file when running a new simulation
+focused only on additional or modified reporting outputs.
+
+  
+These settings are available for **Single Run Types** and help reduce
+engine time, minimize cloud credit usage, and enable faster iteration
+during early-phase analysis.
+
+ 
+
+The **Re-reporing** feature works with the  **Solutions Snapshot
+parameter** \[available under the **Solution Chaining** section\]. Refer
+to the following points for more information:
+
+ 
+
+- **Re-Reporting: **When enabled during a simulation run, it allows the
+  simulation’s solution file to be referenced in a future run and report
+  additional outputs faster.  
+    
+  <img
+  src="../assets/images/RN_2025/August%202025/Thunderbird/Re-Reporting.png"
+  width="986" height="476" />
+    
+- **Solution Snapshot Parameter:** The **Solution Snapshot** option is
+  available in the **Select Solutions** dropdown within the **Solution
+  Chaining** section. This parameter is shown only for simulations run
+  with Re-Reporting enabled and allows you to run a follow-up simulation
+  that focuses only on newly added or missing reporting outputs without
+  reprocessing the full dataset.  
+    
+  <img
+  src="../assets/images/RN_2025/August%202025/Thunderbird/Solution%20Snapshot.png"
+  width="986" height="476" />
+
+ 
+
+#### ➤ How it works?
+
+**❇️ Use Case:** Consider a scenario where **Simulation A** is run with
+a limited set of reporting properties, or some properties are
+accidentally missed. Later, you decide to run **Simulation B** to
+include additional reporting outputs, such as **Generation**, **FO&M
+Cost**, or any metrics not captured initially.
+
+ 
+
+**❇️ Solution:** In this case, instead of re-running the entire
+simulation from scratch, you can follow these steps to reuse the
+existing solution file and generate only the new outputs:
+
+ 
+
+1.  **Enable Re-Reporting in Simulation A:** While configuring
+    Simulation A, turn on **Re-Reporting** in the **Additional
+    Settings** section and complete the run.
+      
+2.  **Update the Model with New Outputs:** Add the missing or new
+    reporting properties in **PLEXOS Desktop** and save the updated
+    Model.
+      
+3.  **Use Solution Chaining to Set Up Simulation B**
+    1.    
+    2.  In the **Solution Chaining** section, select the correct
+        artifacts, such as the same **Study**, **Model**, and
+        **Simulation A**.
+          
+    3.  From the **Select Solutions** dropdown, select the **Solution
+        Snapshot** parameter.
+
+      
+4.  **Run Simulation B.**
+
+ 
+
+❇️**Result:** The PLEXOS Engine reuses data from Simulation A and
+generates only the newly added reporting outputs, avoiding full
+reprocessing and saving compute resources.
+
+ 
+
+#### \[5\] <u>Solution Download</u>
+
+The **Solution Download** section allows you to select the output type
+for your solution files.  
+  
+Available options include:
+
+- Desktop-Compatible ZIP File
+- Cloud-Queryable Format
+
+<img
+src="../assets/images/New%20Run%20Config%20Panel/Additional%20Settings%20-%20Solution%20Download.png"
+width="1032" height="488" />
+
+ 
+
+<span style="text-align:center;">**- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- **</span>
+
+###  \[F\] Add to Simulation Group
+
+This **Add to Simulation Group** section allows you to add the selected
+Model to either the existing Simulation Group, or you can create a new
+Simulation Group and add it to that group.  A Simulation Group is a set
+of Simulations that runs together in a batch.
+
+ 
+
+You can create, modify, and save these groups for easy reruns, each with
+its own configuration settings.
+
+ 
+
+For more information, refer to the detailed [Simulation
+Groups](../Simulations/Simulation_Groups.htm) help article.
+
+ 
+
+<img
+src="../assets/images/New%20Run%20Config%20Panel/Add%20to%20Simulation%20%20Group%20-%20Customize.png"
+width="1032" height="488" />
+
+ 
+
+<span style="text-align:center;">**- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- **</span>
+
+###  \[G\] Run Summary
+
+The **Run Summary** section provides a detailed overview of the impact
+of the selected configuration, including the initial Credits required
+based on the selected **Engine Version** and **VM Type.** This section
+also displays the Model name, License type (Credit or Core), and shows
+available vs. consumed Credits and concurrent Cores.
+
+ 
+
+Details Available in Run Summary:
+
+ 
+
+- **Run Impact:** Displays the initial Credits required based on your
+  configuration choices, helping you understand the resource consumption
+  for your Simulation Run.
+    
+- **Model Name:** Shows the name of the Model you have selected for the
+  Run.
+    
+- **License Type:** Indicates whether the simulation run uses a
+  Credit-based or Core-based license.
+    
+- **Credits and Concurrent Cores:** Provides information on the
+  available Credits and Cores versus the amount already consumed,
+  allowing for effective resource management.
+
+ 
+
+<img src="../assets/images/New%20Run%20Config%20Panel/Run%20Summary.png"
+width="1032" height="488" />
+
+------------------------------------------------------------------------
+
+## Running a Model
+
+Once you have customized the configuration, simply click the **Run**
+button to initiate the Model Run.  
+<img
+src="../assets/images/New%20Run%20Config%20Panel/Customization%20-%20Run%20the%20Model.png"
+width="1032" height="488" />
+
+ 
+
+After clicking the **Run** button, the Model will be queued for
+execution. You can then monitor the status of your simulation from the
+**Simulation History Table** on the **Simulation** page. The Simulation
+page provides an overview of both in-progress and completed simulations,
+allowing you to track progress and review results efficiently.
+
+ 
+
+**Simulation History Table:  **
+
+ <img
+src="../assets/images/New%20Run%20Config%20Panel/Simulation%20History%20Table.png"
+width="1032" height="488" />  
+ 

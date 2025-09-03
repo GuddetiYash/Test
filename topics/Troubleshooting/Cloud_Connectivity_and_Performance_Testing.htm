@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:mso="urn:schemas-microsoft-com:office:office" xmlns:msdt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"><head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <meta name="generator" content="Adobe RoboHelp 2022"/>
+  <title>Cloud Connectivity and Performance Testing</title>
+  <meta name="topic-status" content="Draft"/>
+  <link rel="stylesheet" type="text/css" href="../assets/css/default.css"/>
+  <!--[if gte mso 9]><xml>
+<mso:CustomDocumentProperties>
+<mso:_dlc_DocId msdt:dt="string">TZXE7D2DFWED-1834737786-1111</mso:_dlc_DocId>
+<mso:_dlc_DocIdItemGuid msdt:dt="string">70fd6219-d94b-45e5-a3fe-615c7cee6378</mso:_dlc_DocIdItemGuid>
+<mso:_dlc_DocIdUrl msdt:dt="string">https://energyexemplarptyltd.sharepoint.com/sites/RoboHelp/_layouts/15/DocIdRedir.aspx?ID=TZXE7D2DFWED-1834737786-1111, TZXE7D2DFWED-1834737786-1111</mso:_dlc_DocIdUrl>
+</mso:CustomDocumentProperties>
+</xml><![endif]-->
+<meta name="rh-index-keywords" content="Bandwidth issues,Cloud Connectivity and Performance Testing,Cloud Connectivity issues"/><meta name="robots" content="noindex, nofollow" /></head>
+<body>
+  <h1>Cloud Connectivity and Performance Testing</h1>
+  <p>Energy exemplar currently offers the Connect Cloud and Cloud Workspace (AppStream) products.  If you experience access issues, delays and/or slowed performance, to help narrow down the root cause, we have outlined some tools and steps that will help with this. The results of these tests will provide valuable information to you or your respective IT/Operations teams to help solve the issue(s).</p>
+  <h2>Connectivity Issues</h2>
+  <p>If you are having issues logging in or accessing <strong>Connect Cloud</strong> or <strong>Cloud Workspace (AppStream)</strong>, this could be due to connectivity issues between your network and the cloud environment. To test connectivity, Windows Powershell can be used. The <em><strong>nslookup</strong></em> and <em><strong>Test-NetConnection</strong></em> prompts should be invoked.</p>
+  <h3>nslookup</h3>
+  <p>This will perform a DNS query, which is a demand for information sent from your computer (DNS client) to a DNS server.</p>
+  <p>An attempt to reach a domain is actually a DNS client querying the DNS servers to get the IP address related to that domain.</p>
+  <p><strong><img src="../assets/images/Blue_Book_Closed.gif"/> NOTE: </strong> Ensure that you type the cloud URL in Quotations (&quot;&quot;).</p>
+  <p> </p>
+  <h3>Test-NetConnection</h3>
+  <p>This displays diagnostic information for a connection. It supports ping test, TCP test, route tracing, and route selection diagnostics. Depending on the input parameters, the output can include the DNS lookup results, a list of IP interfaces, IPsec rules, route/source address selection results, and/or confirmation of connection establishment.</p>
+  <p> </p>
+  <p><img alt="" src="../assets/images/Windows Powershell.jpg" style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);"/></p>
+  <p> </p>
+  <h3>Bandwidth Issues</h3>
+  <p>When you experience slow performance connecting to <strong>Connect Cloud, or in Cloud Workspace (AppStream)</strong>, this could be due to a bandwidth bottleneck.</p>
+  <p>Network bandwidth can be tested by sources such as <em><strong>www.fast.com</strong></em> or <em><strong>www.speedtest.net</strong></em>.</p>
+  <p>If you observe low bandwidth, then this could be a cause of slow performance. </p>
+  <p> </p>
+  <p><img alt="" src="../assets/images/Bandwidth Test Results.jpg" style="border-width: 1px;border-style: solid;border-color: #000000;border-left-width: 1px;border-left-style: solid;border-left-color: #000000;border-top-width: 1px;border-top-style: solid;border-top-color: #000000;border-right-width: 1px;border-right-style: solid;border-right-color: #000000;border-bottom-width: 1px;border-bottom-style: solid;border-bottom-color: #000000"/></p>
+  <p> </p>
+  <h3>Latency Issues</h3>
+  <p>In a network, latency measures the time it takes for some data to get to its destination across the network. It is usually measured as a round trip delay - the time taken for information to get to its destination and back again. High drive space, CPU &amp; Memory use are the main causes of latency.</p>
+  <p> </p>
+  <h3>Cloud Workspace</h3>
+  <p>You can check the network latency between your network and <strong>AppStream </strong>itself when connected to your <strong>AppStream</strong> environment.</p>
+  <p> </p>
+  <p>This can be done using the following steps:</p>
+  <ol class="Decimal">
+    <li>Connect to your <strong>AppStream</strong> environment.</li>
+    <li>Open <strong>Settings </strong>(Gear icon).</li>
+    <li>Select <strong>Streaming Mode</strong>.</li>
+    <li>Select <strong>Show Streaming Metrics</strong>.</li>
+    <li>Note the network latency.</li>
+  </ol>
+  <p> </p>
+  <p><img src="../assets/images/AppStream.jpg" style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);"/></p>
+  <p> </p>
+  <p>The impact a high roundtrip latency may have will depend on your workload. However, in most <strong>AppStream</strong> cases, a maximum roundtrip latency of &lt;150 milliseconds is recommended. </p>
+  <p> </p>
+  <h3>Connect Cloud</h3>
+  <p>Connect Launch Control is not very sensitive to latency. This is due to Launch Control being a desktop-based app (and not streamed like a Remote Desktop), so users will only notice the latency in how long it takes for data to load into the UI rather than in how responsive the GUI items are.</p>
+  <p> </p>
+  <p>Currently there is no latency metric that is exposed in Connect Launch Control, though useful resource consumption metrics can be viewed by the following:</p>
+  <ol class="Decimal">
+    <li>Trigger a simulation or any running simulation.</li>
+    <li>Double-click on the client on which the simulation runs.</li>
+  </ol>
+  <p> </p>
+  <p><img src="../assets/images/Connect Cloud.jpg" style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);"/></p>
+  <p> </p>
+  <p style="margin-left: 0.23in">3. Here you can find, the resource consumption details.</p>
+  <p style="margin-left: 0.23in"> </p>
+  <p><img src="../assets/images/Resource Consumption Details.jpg" style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);"/></p>
+  <p> </p>
+  <p><strong><strong><img src="../assets/images/Blue_Book_Closed.gif"/> </strong>NOTE:</strong> The threshold for the Memory usage is 90%, performance could be impacted if the memory is continuously above 90%.</p>
+  <p> </p>
+  <h3>Connect Cloud - Additional Diagnostics with Login Tester</h3>
+  <p>Many valuable diagnostics can be extracted from the accompanied <strong><em>LoginTester.exe</em></strong> program.</p>
+  <p> </p>
+  <p>The following is reported from this application:</p>
+  <ul class="Disc">
+    <li>Reporting of the .Net framework version</li>
+    <li>Report what is set as the preferred TLS version (&#39;SystemDefault&#39; is preferred, this is the setting selected by Windows, not your configurations)</li>
+    <li>The DNS resolution (this is the equivalent to the &#39;nslookup&#39; prompt </li>
+    <li>The system clock time and the internet servers clock time (login issues can occur if these are different)</li>
+    <li>Verification that the Windows data protection i operating as expected</li>
+    <li>Provide full error stack traces if the connection attempt fails</li>
+  </ul>
+  <p> </p>
+  <p>Instruction on utilization of the <em><strong>LoginTester.exe</strong></em> are as follows:</p>
+  <p>1. Unzip the LoginTester folder from the zip file, and keep all of the files with the <em><strong>LoginTester.exe</strong></em></p>
+  <p>2. On the first line, type the server address</p>
+  <p>3. On the second line, enter the port number.</p>
+  <p>4. On the third line, enter whether or not (y/n) you would like to test Windows Authentication</p>
+  <p> </p>
+  <p><strong><strong><img src="../assets/images/Blue_Book_Closed.gif"/> </strong>NOTE:</strong> Only type &#39;<strong>y</strong>&#39; for step 4 if the cloud environment is part of your internal corporate Windows Active Directory. If you type &#39;y&#39; and the cloud environment is not part of your internal corporate Windows Active Directory, then you will receive a Stack Trace Error.</p>
+  <p><img src="../assets/images/LoginTester.jpg" style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); margin-top: 8px; margin-bottom: 8px;"/></p>
+  <p> </p>
+  <p><a href="https://learn.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection?view=windowsserver2022-ps&amp;viewFallbackFrom=win10-ps">Test-NetConnection (NetTCPIP) | Microsoft Learn</a></p>
+  <p><a href="https://www.cloudns.net/wiki/article/254/#:~:text=A%20DNS%20query%20">CloudDNS: What is a DNS query?</a></p>
+  <p><a href="https://docs.aws.amazon.com/appstream2/latest/developerguide/bandwidth-recommendations-user-connections.html">Bandwidth Recommendations - Amazon AppStream 2.0</a></p>
+  <p> </p>
+
+</body></html>

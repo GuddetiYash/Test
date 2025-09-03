@@ -1,0 +1,1294 @@
+Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">August 22, 2025</span>
+
+# August 2025 Release Notes
+
+# Highlights of the August 2025 Release:
+
+<span style="text-decoration:underline;"><span style="font-size: 20px; font-weight: bold;">Features
+and Enhancements</span></span>
+
+ 
+
+[PLEXOS Intelligence](#PI)
+
+1.  Get Structured Insights on Study Version Changes Through PLEXOS
+    Intelligence
+
+ 
+
+<span style="text-decoration:underline;"><span style="font-size: 20px; font-weight: bold;"></span></span>
+
+[Solution Output Analysis (Map, Grid, and Solution Reports)](#SOA)
+
+2.  What-If Analysis Now Available in the Induced Flow Report on the
+    Nodal Analysis Tab
+3.  Compare Multiple Solutions Directly on the Grid and Nodal Analysis
+    Tabs
+
+ 
+
+[Model Execution](#ME)
+
+4.  Reuse Solution Files With the Re-Reporting Feature to Generate New
+    or Updated Outputs
+5.  Avoid Out-of-Memory Errors with the Pagination Memory Setting  for
+    Distributed Runs
+6.  Unified Display and Diagnostics Settings for a Consistent Simulation
+    Experience
+7.  Support for Pre- and Post-Simulation Tasks Extended to Distributed
+    Run Types
+
+ 
+
+[Model Building and Editing (Desktop Integration and Excel)](#MBE)
+
+8.  New Editable Fields in the Property Sheet
+9.  Enhanced Excel Add-In Validations and Restrictions
+10. Retaining Field Selections in Edit Template Tab
+11. Add Custom Columns from UI in Template Schema
+12. Predefined Attribute Selection in Excel Add-In
+
+ 
+
+[Administration (Simulation Management and Storage Management)](#ADM)
+
+13. Standardization of Token Expiration Parameters Across Environments
+
+ 
+
+[Integration and Automation - CLI/API](#IA)
+
+14. Filter Engine Versions with New CLI Enhancements
+
+ 
+
+[Datahub](#DH)
+
+15. New Preview Panel in Datahub for Viewing File and Folder Details
+
+ 
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">Announcements</span></span>
+
+[User Announcements](#UA)
+
+16. <span contrast="none"><span ccp-parastyle="heading 1">One Client ID
+    per Tenant Policy</span></span>
+
+ 
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">Additional
+Improvements and Bug Fixes</span></span>
+
+[Additional Improvements and Bug Fixes](#AI)
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span>
+
+17. Fixed CLI Exposure Issues for Datahub Commands via C# SDK
+18. Output Config Table Solution Entry Updates
+
+ 
+
+------------------------------------------------------------------------
+
+## <span style="text-align:center;">★ PLEXOS Intelligence ★</span>
+
+### \[1\] Get Structured Insights on Study Version Changes Through PLEXOS Intelligence
+
+**PLEXOS Intelligence** now allows you to ask questions about changes
+made in a specific **Study version**. When prompted, it analyzes the
+**Input Data tab** on the **Data page** and provides a structured
+summary of what changed in that version.
+
+  
+This capability helps you quickly understand version-specific updates,
+identify frequently changed elements, and interpret potential modeling
+impacts, making version reviews faster and more insightful.
+
+ 
+
+When a study includes version history, you can now ask questions like:
+
+ 
+
+- “<span style="font-style:italic;">Can you please specify the changes
+  made in the last version?</span>”
+    
+- “<span style="font-style:italic;">What changes were made in version
+  X?</span>”
+
+ 
+
+**PLEXOS Intelligence** responds with a structured summary based on
+available data, including:
+
+ 
+
+- **Summary of Changes:** A high-level overview of modifications between
+  versions.
+    
+- **Top 3 Most Frequently Changed Attributes:** Highlights recurring
+  changes across the dataset.
+    
+- **Top Modified Classes:** Identifies object classes that were most
+  impacted.
+    
+- **Interpretation and Implications:** Explains what the changes might
+  mean for your modeling or results.
+    
+- **Conclusion/ Final Notes:** Wraps the insight to support informed
+  decision-making.
+
+ 
+
+Refer to the following GIF for an example:  
+<img
+src="../../assets/images/RN_2025/August%202025/Woodpeckrs/Version%20querying.gif"
+width="1039" height="505" />
+
+ 
+
+ ****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />**NOTE: **This
+applies to all tier Customers.
+
+------------------------------------------------------------------------
+
+## <span style="text-align:center;">★ Solution Output Analysis (Map, Grid, and Solution Reports) ★</span>
+
+### \[2\] What-If Analysis Now Available in the Induced Flow Report on the Nodal Analysis Tab
+
+The **Induced Flow** report, commonly referred to as “**Helpers &
+Harmers**” and located on the **Nodal Analysis** tab under the
+**Solutions** page, now includes **What-If Analysis** functionality.
+
+  
+This new capability allows you to test hypothetical changes in
+**Generator Injection** values at the **Node** and **Hub** level to see
+how those changes may influence **network flows**, **constraint
+contributions**, and related outcomes.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/August%202025/Starling/What%20IF%20Analysis.png"
+width="1039" height="505" />
+
+####  ➤  What Is What-If Analysis?
+
+**What-If Analysis** is a scenario-based modeling approach used to
+simulate the impact of changing one or more input values, without
+altering the underlying dataset. It helps you answer questions such as:
+
+ 
+
+- What happens to the network if a generator injects more or less energy
+  at a given node?
+    
+- How does this change affect constraints, flows, or system balance?
+
+  
+This type of analysis helps you quickly evaluate operational decisions,
+identify risks, and understand network sensitivities—without needing to
+re-run a full simulation.
+
+####  ➤ How It Works on the Nodal Analysis Tab:
+
+On the **Induced Flow** report:
+
+ 
+
+1.  **Enable What-If Mode**
+    1.    
+    2.  Use the Enable What-If toggle at the top of the report.
+          
+    3.  This adds a new editable column titled What-If (MW).
+
+      
+2.  **Input What-If Values**
+    1.    
+    2.  Enter hypothetical generator injection values (in MW) in the
+        What-If (MW) column.
+
+      
+3.  **Run the What-If Evaluation**
+    1.    
+    2.  Once values are entered, the system calculates and displays two
+        new columns:
+        1.    
+        2.  **Contribution:** Reflects the recalculated contribution of
+            that generator to constraints or flows based on the entered
+            What-If injection value. This helps assess how the generator
+            would impact the network under new conditions.
+              
+        3.  **Delta (MW):** Shows the difference between the original
+            contribution and the What-If contribution value. This
+            highlights the directional impact (increase or decrease) due
+            to the hypothetical change.
+
+ 
+
+Refer to the following GIF for an example:
+
+ 
+
+<img
+src="../../assets/images/RN_2025/August%202025/Starling/What%20If%20Analysis%20-%20GIF.gif"
+width="1033" height="500" />
+
+#### ✅  Key Benefits
+
+- **Quick Scenario Testing:** Analyze the impact of changes in generator
+  injection without re-running a full simulation.
+- **Instant Visual Feedback:** View updated contribution and delta
+  values directly within the Induced Flow table.
+- **Supports Operational Decisions:** Helps planners and operators
+  evaluate contingencies and system behavior under alternate conditions.
+
+ 
+
+**➡️ REFERENCE:** For more information, refer to the detailed [Nodal
+Analysis](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Solutions%2FNodal_Analysis_Tab%2FUnderstanding_the_Nodal_Analysis_Tab.htm)
+Help article.
+
+ 
+
+------------------------------------------------------------------------
+
+### \[3\] Compare Multiple Solutions Directly on the Grid and Nodal Analysis Tabs
+
+The **Grid** and **Nodal Analysis** tabs within the **Solutions** page
+now support the **Compare Solutions** feature. This enhancement allows
+you to compare up to **four Solutions** side-by-side without navigating
+to the dedicated Comparison page.
+
+ 
+
+Previously, comparing Solutions required switching to a separate view,
+which interrupted analysis. With this update, you can initiate
+comparisons inline, improving clarity, reducing friction, and enabling
+faster, side-by-side data review across multiple Solutions.  
+ 
+
+#### ➤ How It Works?
+
+**\[I\] On the Grid Tab:**
+
+ 
+
+1.  Select your desired Objects and Properties from the Properties
+    panel.
+      
+2.  In Output Settings, open the Compare Solutions dropdown and select
+    your desired Solutions (up to four).
+      
+3.  Click Apply.   
+      
+    Additional rows appear on the Grid interface for each selected
+    property, showing values for the chosen Solutions.  
+      
+    <img
+    src="../../assets/images/RN_2025/August%202025/Canary/Compare%20Solutions%20-%20Grid%20Tab.gif"
+    width="982" height="473" />
+
+ 
+
+**\[II\] On the Nodal Analysis Tab:**
+
+ 
+
+1.  Select your desired Node or Hub Objects from the Properties panel.
+      
+2.  In Output Settings, open the Compare Solutions dropdown and select
+    your desired Solutions (up to four).
+      
+3.  Click Apply.  
+      
+    The tab updates with additional columns, displaying side-by-side
+    comparisons for the selected Solutions.  
+      
+    <img
+    src="../../assets/images/RN_2025/August%202025/Canary/Compare%20Solutions%20-%20Nodal%20Analysis%20Tab.gif"
+    width="982" height="473" />
+
+#### ✅ Key Benefits
+
+- **Inline Comparison:** Review multiple Solutions directly on the Grid
+  or Nodal Analysis tab without switching context.
+- **Custom Analysis Focus:** Select only the relevant Objects and
+  Properties to target your comparison effectively.
+- **Side-by-Side Visibility:** View additional rows (Grid) or columns
+  (Nodal Analysis) to instantly compare data points.
+- **Efficient Workflow:** Save time by keeping your comparison and
+  analysis in the same workspace.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+## <span style="text-align:center;">★ Model Execution ★</span>
+
+### \[4\] Reuse Solution Files With the Re-Reporting Feature to Generate New or Updated Outputs
+
+The Run Configuration Panel now includes two new settings,
+**Re-Reporting** and **Solution** **Snapshot**, that allow you to reuse
+an existing solution file when running a new simulation focused only on
+additional or modified reporting outputs.
+
+  
+These settings are available for **Single Run Types** and help reduce
+engine time, minimize cloud credit usage, and enable faster iteration
+during early-phase analysis.
+
+#### ✨ What’s New?
+
+- **Re-Reporting:** The **Re-Reporting** setting is available under
+  **Additional Settings**. When enabled during a simulation run, it
+  allows the simulation’s solution file to be referenced in a future run
+  and report additional outputs faster.  
+    
+  <img
+  src="../../assets/images/RN_2025/August%202025/Thunderbird/Re-Reporting.png"
+  width="986" height="476" />
+    
+- **Solution Snapshot Parameter:** The **Solution Snapshot** option is
+  available in the **Select Solutions** dropdown within the **Solution
+  Chaining** section. This parameter is shown only for simulations run
+  with Re-Reporting enabled and allows you to run a follow-up simulation
+  that focuses only on newly added or missing reporting outputs without
+  reprocessing the full dataset.  
+    
+  <img
+  src="../../assets/images/RN_2025/August%202025/Thunderbird/Solution%20Snapshot.png"
+  width="986" height="476" />
+
+ 
+
+#### ➤ How it works?
+
+**❇️ Use Case:** Consider a scenario where **Simulation A** is run with
+a limited set of reporting properties, or some properties are
+accidentally missed. Later, you decide to run **Simulation B** to
+include additional reporting outputs, such as **Generation**, **FO&M
+Cost**, or any metrics not captured initially.
+
+ 
+
+**❇️ Solution:** In this case, instead of re-running the entire
+simulation from scratch, you can follow these steps to reuse the
+existing solution file and generate only the new outputs:
+
+ 
+
+1.  **Enable Re-Reporting in Simulation A:** While configuring
+    Simulation A, turn on **Re-Reporting** in the **Additional
+    Settings** section and complete the run.
+      
+2.  **Update the Model with New Outputs:** Add the missing or new
+    reporting properties in **PLEXOS Desktop** and save the updated
+    Model.
+      
+3.  **Use Solution Chaining to Set Up Simulation B**
+    1.    
+    2.  In the **Solution Chaining** section, select the correct
+        artifacts, such as the same **Study**, **Model**, and
+        **Simulation A**.
+          
+    3.  From the **Select Solutions** dropdown, select the **Solution
+        Snapshot** parameter.
+
+      
+4.  **Run Simulation B.**
+
+ 
+
+❇️**Result:** The PLEXOS Engine reuses data from Simulation A and
+generates only the newly added reporting outputs, avoiding full
+reprocessing and saving compute resources.
+
+  
+**➡️ REFERENCE: **For more information, refer to the detailed [Run
+Configuration
+Panel](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Models%2FRun_Configuration_Panel.htm)
+help article.
+
+ 
+
+#### ✅ Key Benefits
+
+- **Save Time:** Include your missing output fields without rerunning
+  full simulations, ideal for early-phase modeling.
+- **Improved Iteration Speed:** The engine processes only the new
+  outputs, allowing follow-up runs to complete faster than full
+  simulations.
+- **Cloud Workflow Integration:** Make chaining simulations more
+  efficient and accurate by selecting the correct artifact.  
+   
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[5\] Avoid Out-of-Memory Errors with the Pagination Memory Setting  for Distributed Runs
+
+The **VM Pagination Memory** setting, first introduced in **May 2025**
+for Single Runs, is now extended to support **Distributed Run Types**,
+including Chronological Split Execution, Parallel Models, Monte Carlo,
+etc., using Linux Engines.
+
+  
+This setting is available in the **Run Configuration Panel** under
+**Additional Settings \> Memory Management \> VM Pagination Memory**.
+
+  
+Previously, the system automatically allocated Pagination Memory during
+simulation runs. 
+
+  
+With this enhancement, you now have the flexibility to manually
+configure the **Pagination Memory percentage** for Virtual Machines
+(VMs), enabling finer control over memory usage.
+
+ 
+
+By adjusting this setting, you can avoid out-of-memory errors and run
+simulations more efficiently, particularly on lower-spec machines,
+without switching to high-memory VMs.  
+ 
+
+#### **➤ What is Pagination Memory?**
+
+**Pagination Memory** refers to a portion of the system’s physical
+memory that is reserved to store in-memory data temporarily during
+simulation execution. Instead of running entirely in memory, part of the
+simulation data is **paged** to disk when needed, helping prevent
+crashes caused by limited RAM.
+
+ 
+
+You can configure **Pagination Memory** for Simulations in two ways:
+
+ 
+
+1.  **From the UI:** Use the Run Configuration Panel in PLEXOS Cloud to
+    set the Pagination Memory under the **Additional Settings** tab.  
+      
+    <img
+    src="../../assets/images/RN_2025/August%202025/Thunderbird/Paging%20Memory.png"
+    width="986" height="475" />  
+      
+    ****<img
+    src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+    style="cursor: nesw-resize;" width="17" height="12" /> **NOTE: **When
+    configuring **Pagination Memory** for a **Chronological Split
+    Execution** **Run Type,** the setting applies to both the **parent**
+    and **child** run configurations.
+      
+2.  **From the CLI:** Use the Command Line Interface and include the
+    relevant property input to define the Pagination Memory.  
+      
+    <img
+    src="../../assets/images/RN_2025/May%202025/Team%20Thunderbird/Via%20CLI.png"
+    width="989" height="485" />
+
+#### ✅ Key Benefits
+
+Manually configuring Pagination Memory helps you:
+
+ 
+
+- **Reduce Out-of-Memory Failures** by optimizing how data is stored
+  during runtime.
+- **Improve Simulation Stability** on lower-spec VMs where you see fewer
+  memory spikes.
+- **Avoid Costly Upgrades** to higher memory configurations.
+- **Maintain Flexibility** to tailor memory usage based on your
+  simulation needs.
+
+ 
+
+#### **➤ Example Use Cases**
+
+In many simulations, high memory usage is not constant; most of the run
+requires moderate memory, with only brief periods where memory demand
+temporarily spikes.
+
+  
+❇️ **Scenario:**
+
+For instance, if a simulation typically runs on a 16-core, 120 GB RAM VM
+but analysis shows that the average memory usage is around 64 GB, there
+is room to optimize.  
+ In such cases, 
+
+- Instead of continuing to run on a high-memory VM, you can switch to a
+  lower-spec machine \[e.g., 8-core, 64 GB RAM VM\] and,
+- Increase the Pagination Memory percentage in the Run Configuration
+  Panel.
+
+  
+❇️ **Why This Works: **
+
+- A higher Pagination Memory allocation reserves more memory for active
+  computation.
+- Excess data is offloaded to disk during spikes, preventing crashes.
+- Reduces dependency on high-memory VMs for short-term peaks.
+
+ 
+
+#### **➤ Key Points to Remember**
+
+- Applicable for both **Single** and **Distributed** Run Types on
+  **Linux Engines**.
+- Can be configured from both the **UI** and **CLI**.
+- Pagination Memory value must be between **34% and 70%**.
+  Configurations outside this range, will result in an error.
+
+ 
+
+**➡️ REFERENCE: **For more information, refer to the detailed [Run
+Configuration
+Panel](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Models%2FRun_Configuration_Panel.htm)
+help article.
+
+ 
+
+❗ **IMPORTANT:** The Pagination Memory setting can help reduce the need
+for high-memory VMs in some cases, but it may not benefit all
+simulations. Higher settings can increase runtime or reduce performance
+due to greater disk usage. Test and monitor results to ensure the
+setting works for your simulations.  
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[6\] Unified Display and Diagnostics Settings for a Consistent Simulation Experience
+
+To streamline simulation workflows and improve visibility, PLEXOS Cloud
+introduces the following enhancements related to **Profile \>
+Preferences page**:
+
+####  \[A\] Grid Display Settings Now Apply Across Simulations and Analytics
+
+The **Grid Size** setting under **Profile \> Preferences \> Display
+Settings** is now extended to apply across more interfaces for a
+consistent user experience.
+
+  
+Previously, this setting controlled only the display density of Solution
+data. With this enhancement, whenever you adjust the **Grid Size**
+setting (Default, Medium, or Compact), your preference is consistently
+applied across:
+
+ 
+
+- The **Grid Tab** under the Solutions page
+- The **Simulation History** table on the Simulations page
+- All tables on the Simulation Analytics page
+
+ 
+
+<img
+src="../../assets/images/RN_2025/August%202025/Thunderbird/Display%20Settings.png"
+width="1028" height="474" />
+
+  
+This allows you to define your preferred grid density once and see it
+reflected across all major data tables in the platform.
+
+ 
+
+1.  Refer to the following GIF for an example of the Simulation History
+    Table on the Simulations Page \[Size converted from Default (Large)
+    to Compact):  
+      
+    <img
+    src="../../assets/images/RN_2025/August%202025/Thunderbird/Compact%20-%20Simulations.gif"
+    width="990" height="481" />
+2.  Refer to the following GIF for an example of the Simulations
+    Analytics page \[Size converted from Default (Large) to Compact):  
+      
+    <img
+    src="../../assets/images/RN_2025/August%202025/Thunderbird/Compact%20-%20Simulation%20Analytics.gif"
+    width="990" height="481" />
+
+####  \[B\] Diagnostic Settings Always Enabled for All Simulations in PLEXOS Cloud
+
+The **Diagnostic** setting is now permanently enabled for all
+simulations in **PLEXOS Cloud**, ensuring consistent access to key run
+metadata without requiring manual activation.
+
+  
+Previously, you needed to enable the diagnostic toggle from **Profile \>
+Preferences** before it appeared in the **Kebab Menu** on the
+**Simulation History** table under the **Simulations** page. This toggle
+has now been removed from the Preferences page for a simplified
+experience.
+
+  
+The diagnostic panel includes information such as:
+
+ 
+
+- Study ID
+- Simulation ID
+- Execution ID
+- Changeset ID
+- And other relevant diagnostic details
+
+  
+This information is especially helpful when submitting support tickets
+or troubleshooting issues with simulation runs.
+
+  
+Refer to the following GIF for an example of how to view the Diagnostic
+information:
+
+<img
+src="../../assets/images/RN_2025/August%202025/Thunderbird/Dignostic%20Infromation.gif"
+width="1028" height="474" />
+
+  
+**➡️ REFERENCE: **For more information, refer to the detailed
+[Simulations
+Management](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Simulations%2FSimulation_Management.htm)
+help article.  
+   
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[7\] Support for Pre- and Post-Simulation Tasks Extended to Distributed Run Types
+
+The **Pre- and Post-Simulation Tasks** capability, initially introduced
+for **Single Run Types** in the May 2025 Release, now supports
+**Distributed Run Types**, including **Chronological Split**
+**Execution**, **Parallel Models**, **Monte Carlo**, etc., using
+**Linux-based Engines**.
+
+  
+The **Pre- and Post-Simulation Tasks**, allows you to execute automation
+scripts before or after your simulation runs.
+
+  
+These tasks can be configured using the **Command Line Interface (CLI)**
+and are executed directly within Energy Exemplar’s cloud infrastructure
+**for Linux-based runs**.
+
+  
+By leveraging cloud execution, you can simplify tasks like file
+preparation, output handling, and data transformation, reducing the need
+for manual intervention and external dependencies. 
+
+ 
+
+#### ➤ What Are Pre- and Post-Simulation Tasks?
+
+**Pre- and Post-Simulation Tasks** are user-defined scripts that are
+executed within the simulation environment:
+
+ 
+
+1.  **Pre-Simulation Tasks:** These are tasks that run before the PLEXOS
+    engine execution begins. Example use cases include:
+    1.    
+    2.  Downloading or extracting additional input data
+          
+    3.  Updating or modifying input data before engine execution. 
+          
+    4.  Running ML or near real-time data ingestion before simulation.  
+
+      
+2.  **Post-Simulation Tasks:** These are tasks that run after the
+    simulation completes. Common uses include:
+    1.    
+    2.  Querying Parquet Data
+          
+    3.  Performing custom ETL and data analysis.
+          
+    4.  Enqueueing further simulations
+          
+    5.  Uploading outputs back to Datahub
+
+ 
+
+**➡️ REFERENCE: **Refer to the [Pre- and Post-Simulation
+Tasks](https://portal.energyexemplar.com/unified-help/plexos-cloud/Simulations/Pre-_and_Post-Simulation_Tasks.htm)
+Help Article for prerequisites, supported CLI commands, syntax, and
+script examples.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+## <span style="text-align:center;">★ Model Building and Editing (Desktop Integration and Excel) ★</span>
+
+### \[8\] New Editable Fields in the Property Sheet
+
+New editing capabilities are available on the **Input Data Editor** page
+in **PLEXOS Cloud**, allowing you to edit more fields directly within
+the **PLEXOS Cloud** interface without switching to the **Excel Add-In**
+or **PLEXOS Desktop**. 
+
+ 
+
+Previously, you could only edit basic fields like **Value**,
+**Scenario**, and **Band**. With this release, you can also update:
+
+ 
+
+- **Time Slice:** Select from available time slice objects linked to the
+  Study. These tags appear in a dropdown, and you can choose the one you
+  need for the selected property.
+    
+- **Data File:** On the Input Data Editor page, you can select a data
+  file directly from the dropdown menu. Once you have tagged a **Data
+  File** object to an input property, the Value field becomes disabled
+  automatically to prevent conflicts. This is similar to the behavior in
+  **PLEXOS Desktop**.
+    
+- **Data From/ Date To:** Pick a date using the built-in date picker.
+  This helps you easily set valid time ranges for the selected property.
+
+ 
+
+Refer to the following GIF for example:
+
+ 
+
+<img
+src="../../assets/images/RN_2025/August%202025/Team%20Falcon/Editable%20Fields%20in%20Property%20sheet.gif"
+width="1018" height="505" />
+
+#### ✅ Key Benefits
+
+- Make additional changes directly in the Cloud Web interface.
+- No need to switch between Excel and Desktop for simple property
+  updates.
+
+  
+**➡️ REFERENCE: **For more information refer to the detailed [Input
+Editor](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMake_Changes_to_an_Input_Dataset.htm)
+Help article.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to all tier Customers.
+
+------------------------------------------------------------------------
+
+### \[9\] Enhanced Excel Add-In Validations and Restrictions
+
+The **Excel Add-In** now includes multiple improvements to ensure
+accurate **data linking**, **efficient configuration**, and better
+**error visibility** when working with PLEXOS Studies.
+
+ 
+
+1.  #### **New File Size Restrictions for Excel File Linking**
+
+    1.  Displays validation messages when large Excel files are linked
+        to a study, preventing misconfigurations and ensuring reliable
+        uploads.
+          
+    2.  **File Size Limits:**
+        1.    
+        2.  **XLSB** (binary files): Max size is **20 MB**.
+              
+        3.  **XLSM / XLSX**: Max size is **85 MB**.
+
+          
+    3.  Files exceeding the limit trigger an error message and log
+        entry.  
+          
+        <img
+        src="../../assets/images/RN_2025/August%202025/Team%20Flamingo/Excel%20File%20Size%20Limits.png"
+        style="cursor: nwse-resize;" width="800" height="335" />
+
+2.  #### Increased Row Limit in Output Query Configuration Sheet
+
+    1.  Row limit increased from **10** to **100** in the **Simulation
+        Output Query Configuration** table.
+
+          
+
+    2.  Adding more than **100** rows now prompts a validation
+        message.  
+          
+        <img
+        src="../../assets/images/RN_2025/August%202025/Team%20Flamingo/Increased%20Row%20Limit.png"
+        width="800" height="324" />
+
+3.  #### Schema Validation with Error Reporting
+
+    1.  Automatically checks schema definitions and flags
+        invalid/mistyped entries (e.g., wrong class, category, type, or
+        attribute names) in the **Template Schema**.
+
+          
+
+    2.  Invalid values are skipped, logged with timestamps, and clearly
+        highlighted for easy correction.  
+          
+          
+        <img
+        src="../../assets/images/RN_2025/August%202025/Team%20Flamingo/Schema%20Validation.png"
+        width="800" height="267" />
+
+#### ✅ Key Benefits
+
+- Avoid upload failures when working with large Excel files.
+- Understand why a file didn’t link correctly using the logs.
+- Reduces schema errors and speeds up troubleshooting.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[10\] Retaining Field Selections in Edit Template Tab
+
+The **Excel Add-In** now retains your previous field selections when
+editing an existing file, so you don’t need to reselect fields each
+time. This is available within the **Edit Template** section of the
+**Excel Add-In** and ensures that selections are automatically loaded
+when the file is opened again.
+
+ 
+
+Previously, when users opened an existing **Excel file** containing a
+**Template Schema** sheet and clicked **Edit**, field selections would
+appear blank even if they had been made in the schema earlier. This also
+occurred when the Add-In was refreshed, closed, and reopened, or when an
+Excel Playbook was cloned. With this enhancement, selections now remain
+intact in all these cases, eliminating the need to reselect fields.
+
+ 
+
+This applies to all field types, such as:
+
+ 
+
+- Properties
+- Memberships
+- Custom Columns
+- Object Classes and Categories
+
+ 
+
+After refreshing or reopening the file, all selections remain intact,
+reducing the need to reselect fields every time.  
+ 
+
+<img
+src="../../assets/images/RN_2025/August%202025/Team%20Flamingo/Persisting%20field%20selections.gif"
+width="1020" height="380" />
+
+#### ✅ Key Benefits
+
+- Saves time by retaining schema selections.
+- Reduces user error and rework.
+- Improves consistency across edit sessions.
+
+  
+**➡️ REFERENCE: **Refer to the detailed [PLEXOS Cloud Excel
+Add-In](../../Data/Microsoft_Excel_Add-In.htm) help article for more
+information. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+### \[11\] Add Custom Columns from UI in Template Schema
+
+When building or editing a **Template Schema**, you can now add Custom
+Columns directly from the **Excel Add-In** interface.
+
+ 
+
+Previously, adding custom columns required manual editing in the schema
+sheet. The **Custom Columns** option now appears below other field types
+like **Properties**, **Memberships**, and **Attributes** (when
+applicable). These selections are automatically loaded into the schema
+and reflected in the data sheet.
+
+ 
+
+Refer the following GIF for example:
+
+ 
+
+<img
+src="../../assets/images/RN_2025/August%202025/Team%20Flamingo/Add%20Custom%20Columns.gif"
+width="900" height="334" />
+
+#### ✅ Key Benefits
+
+- Saves time by removing the need to enter custom column entries
+  manually.
+- Reduces the chances of errors when defining the schema.
+- Provides a consistent and user-friendly way to configure data
+  templates.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE: **The
+**Custom Columns** section appears only for object types that support
+custom columns at the class level. It will be visible only if custom
+column inputs have been defined.
+
+   
+**➡️ REFERENCE: **Refer to the detailed [PLEXOS Cloud Excel
+Add-In](../../Data/Microsoft_Excel_Add-In.htm) help article for more
+information.   
+   
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+### \[12\] Predefined Attribute Selection in Excel Add-In
+
+The **Excel Add-In** now allows you to select predefined simulation
+attribute values from a dropdown menu, removing the need to enter them
+manually.
+
+ 
+
+Previously, users had to switch to **PLEXOS Desktop** or look up allowed
+values separately. With this update, supported fields now display a
+drop-down list of valid attribute values, eliminating the need to check
+**PLEXOS Desktop** or external documentation to confirm correct entries.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/August%202025/Team%20Flamingo/Simulation%20Attribute%20Values.gif"
+style="cursor: nwse-resize;" width="1013" height="530" />
+
+  
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:**
+Drop-downs appear only for string-based attributes with fixed allowed
+values. Fields that take numbers or dates (like integers or timestamps)
+do not support drop-downs.
+
+ 
+
+**➡️ REFERENCE: **Refer to the detailed [PLEXOS Cloud Excel
+Add-In](../../Data/Microsoft_Excel_Add-In.htm) help article for more
+information. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** tier customers only.
+
+------------------------------------------------------------------------
+
+## <span id="ADM" style="text-align:center;">★ Administration ★</span>
+
+### \[13\] Standardization of Token Expiration Parameters Across Environments
+
+This release includes an update to ensure **uniform handling of token
+expiration and refresh parameters** across all environments. 
+
+ 
+
+Previously, some inconsistencies existed in how tokens (e.g., login
+tokens, refresh tokens) were configured across services, which
+occasionally led to communication or login session issues. 
+
+ 
+
+With this release: 
+
+- **Token expiration and refresh durations** have been standardized
+  across environments. 
+- All users will now experience **consistent session behavior**,
+  reducing unexpected discrepancies in login durations. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to all tier Customers. 
+
+------------------------------------------------------------------------
+
+## <span id="IA" style="text-align:center;">★ Integration and Automation - CLI/API ★</span>
+
+### \[14\] Filter Engine Versions with New CLI Enhancements  
+
+The **CLI** now supports engine version filtering in the **pxe
+simulation engine list** command. New options allow you to narrow down
+the list of engine versions, making it easier to view and select only
+the ones relevant to your simulations.
+
+ 
+
+Previously, this command returned all available versions together. It
+was challenging to locate specific builds when the list included
+Windows, Linux, beta, and internal versions.
+
+ 
+
+**Now you can filter the results using:**
+
+ 
+
+- **--beta:** Shows only beta versions.
+    
+- **--os windows/linux:** Shows only versions for the selected operating
+  system.
+    
+- **--available-to-all:** It only shows public builds that are available
+  to all users.
+
+####  ✅ Key Benefits
+
+- Quickly find the correct engine version for your simulation.
+- Avoid confusion with internal or unsupported builds.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+## <span style="text-align:center;">★ Datahub ★</span>
+
+### \[15\] New Preview Panel in Datahub for Viewing File and Folder Details
+
+<span style="font-size:10pt"><span style="line-height:107%"><span style="font-family:&quot;Objektiv Mk1&quot;,sans-serif">The
+**Datahub** now includes a right-side **Preview Panel** that displays
+key content when a **single file** or **folder** is selected. This
+enhancement allows you to quickly access relevant metadata and version
+information without opening each file or navigating deeper into folder
+structures.</span></span></span>
+
+ 
+
+#### ➤ How It Works
+
+1.  **When a Folder Is Selected:** The Preview Panel displays a list of
+    all files and folders contained within the selected folder. For each
+    item, you can view:
+    1.    
+    2.  **Name**
+          
+    3.  **Last Updated** timestamp  
+          
+        <img
+        src="../../assets/images/RN_2025/August%202025/Sandpiper/Folder%20Selected.png"
+        width="945" height="250" />
+
+      
+2.  **When a File Is Selected:** The Preview Panel shows the **Version
+    History** of the selected file, including:
+    1.    
+    2.  **Version Number**
+          
+    3.  **Last Updated Date**
+          
+    4.  **Updated By** (name of the user who made the change)
+          
+    5.  **File Size**  
+          
+        This helps you track file evolution, identify who made recent
+        updates, and verify the file's current state at a glance.  
+          
+        <img
+        src="../../assets/images/RN_2025/August%202025/Sandpiper/File%20Selected.png"
+        width="945" height="250" />
+
+      
+3.  When Multiple Items Are Selected: The Preview Panel does not show
+    detailed content. Instead, it displays the count of selected items
+    (e.g., “2 items selected”).  
+      
+    <img
+    src="../../assets/images/RN_2025/August%202025/Sandpiper/2%20Items%20selected.png"
+    width="980" height="296" />
+
+####   ✅ Key Benefits:
+
+- **Faster File Insight:** View version history and folder content
+  instantly without opening each item.
+- **Improved Navigation:** Understand what’s inside a folder or how a
+  file has changed over time without leaving the Datahub interface.
+- **Minimal Clicks, Maximum Context:** Avoid switching views by
+  previewing essential metadata in place.
+
+ 
+
+**➡️ REFERENCE:** Refer to the following help articles to learn more
+about the Datahub:
+
+ 
+
+- [Datahub Overview](../../Datahub/Datahub_Overview.htm)
+- [Using Datahub the Via User
+  Interface](../../Datahub/Using_Datahub_Via_the_User_Interface.htm)
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to all tier customers.
+
+------------------------------------------------------------------------
+
+## <span style="text-align:center;"><span id="UA">★ User Announcements ★</span></span>
+
+### <span contrast="none"><span ccp-parastyle="heading 1">\[16\] One Client ID per Tenant Policy</span></span><span ccp-props="{&quot;134245418&quot;:true,&quot;134245529&quot;:true,&quot;335551550&quot;:1,&quot;335551620&quot;:1,&quot;335559738&quot;:480,&quot;335572079&quot;:4,&quot;335572080&quot;:1,&quot;335572081&quot;:12205084,&quot;469777462&quot;:[2265],&quot;469777927&quot;:[0],&quot;469777928&quot;:[1],&quot;469789806&quot;:&quot;single&quot;}"> </span>
+
+PLEXOS Cloud is moving to a “**One Tenant - One Client ID**” policy to
+improve security and simplify account management. 
+
+ 
+
+- Each tenant will be limited to a **single Client ID**. 
+- If you currently use multiple Client IDs, you must consolidate your
+  usage to the Client ID displayed in **CLM by 10 Sept 2025.** 
+- After this date, access via additional Client IDs **will be
+  disabled**. 
+
+ 
+
+#### ✅ What You Need To Do 
+
+- **If using multiple Client IDs:** Align your usage with the **Client
+  ID** shown in **CLM** to avoid disruption. 
+- **If using a single Client ID:** No action is required. Your account
+  already complies. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:**
+Additional Client IDs will no longer have access once the change is
+enforced. 
+
+ 
+
+**➡️ REFERENCES:**
+
+ 
+
+- Visit the
+  [CLM](https://license-manager-web-ee-preprod2-wu2.energyexemplar.com/licensemanager/admin/accesskey)
+  page to verify your Client ID. 
+- [Contact Support](mailto:support@energyexemplar.com) if you need
+  help. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to all tier Customers. 
+
+------------------------------------------------------------------------
+
+## <span id="AI" style="text-align:center;">★ Additional Improvements / Bug Fixes ★</span>
+
+### \[17\] Fixed CLI Exposure Issues for Datahub Commands via C# SDK
+
+Several Datahub commands, such as **Map**, **Sync**, **Permissions**,
+**Share**, and **Symlink**, were previously not accessible through the
+**C# SDK** Cloud Toolkit used by the **Command Line Interface (CLI)**.
+This issue has now been resolved.
+
+  
+These fixes ensure consistent behavior across SDKs and improve the
+reliability of CLI workflows for interacting with Datahub.
+
+ 
+
+#### ➤ Fixes and Improvements
+
+- **Corrected Argument Naming Consistency:** Updated argument names
+  (e.g., inheritParentPermission) to align with expected conventions
+  across both **Python** and **C# SDKs**.
+    
+- **Resolved Dependency Injection Errors:** Fixed issues that previously
+  prevented Datahub commands from being registered and exposed through
+  the CLI.
+    
+- **Improved Boolean Option Handling:** Ensured required boolean flags
+  are now properly parsed and applied during CLI execution.
+    
+- **Enabled Quoting for Names with Spaces:** Automatically wraps **Share
+  Name** and **Symlink Name** values in quotes when spaces are detected,
+  avoiding runtime errors.  
+   
+
+------------------------------------------------------------------------
+
+### \[18\] Output Config Table Solution Entry Updates
+
+The **Output Query Config Table** in the **Excel Add-In** no longer
+automatically updates a valid solution entry to the latest solution upon
+**Excel Add-In** launch or **Study** switch. Previously, even if the
+existing solution entry was valid and matched the model, it would
+sometimes be replaced with the latest solution.
+
+  
+With this fix, the **Excel Add-In** now retains the existing solution
+entry when it is valid and only updates to the latest solution if no
+valid entry exists. This behavior is consistent when reopening the
+**Excel Add-In**, switching studies, refreshing the Add-In, or reopening
+after closing.
+
+ 
+
+ 

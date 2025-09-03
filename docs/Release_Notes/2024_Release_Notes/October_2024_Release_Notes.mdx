@@ -1,0 +1,936 @@
+Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">October 11, 2024</span>
+
+# October 2024 Release Notes
+
+# Highlights of the October 2024 Release:
+
+ 
+
+[Solution Output Analysis (Map, Grid, and Solution Reports)](#1one)
+
+1.  New Grid Display Settings for Better Visualization and Control
+2.  Distinct Multiple Line Representation for Complex Flows on the Maps
+    Tab
+3.  Full-Screen Mode Enhancements on the Maps Tab
+4.  Expanded Grid Options in PLEXOS Intelligence for Smoother Data
+    Analysis
+
+ 
+
+[Model Execution](#2two)
+
+5.  Track and Analyze Simulations with the New Simulation Analytics Page
+    \[Beta\]
+6.  Simulations Page Enhancement and Integration with Simulation
+    Analytics
+7.  Improved Model Handling with Category-Based Organization in PLEXOS
+    Cloud
+8.  New Input Data Editor for Efficient Object Management and Editing
+
+ 
+
+[Model Building and Editing (Desktop Integration and Excel)](#3three)
+
+9.  Create and Manage Dynamic Properties with Ease in Excel Add-In
+10. Excel Add-In Now Available to All PLEXOS Cloud Users, Expanding
+    Beyond Analytics Tier
+11. Custom Columns Support in the Excel Add-In
+
+ 
+
+[Administration (Simulation Management and Storage Management)](#4four)
+
+12. Efficient Cores and Credits Management for Tenant Admins
+
+ 
+
+[Marketplace](#5five)
+
+13. Enhanced Content Navigation Between PLEXOS Cloud and the Marketplace
+14. PLEXOS Desktop Installer Now Available in the Marketplace
+
+ 
+
+[User Announcements](#6six)
+
+15. Coming Soon - The New Run Configuration Panel in the November 2024
+    Release
+16. Retirement of Parquet v1 (Legacy v1) Solution Output Schema from CLI
+
+ 
+
+[Additional Improvements and Bug Fixes](#7seven)
+
+17. Flexible Timeslice Reporting in the Excel Add-In
+18. Updated Sorting Options for Simulation List Command in CLI
+
+ 
+
+[Known Issues](#8eight)
+
+19. Missing runstats.json File in Command Line Interface (CLI) 
+
+------------------------------------------------------------------------
+
+## Solution Output Analysis (Map, Grid and Solution Reports)
+
+### \[1\] New Grid Display Settings for Better Visualization and Control
+
+A new **Grid Display** setting is now available under **User Profile \>
+Preferences \> Display Settings**. This setting allows you to choose the
+size of the Solution Grid to match your preferences. Based on your
+requirements, you can select from three Grid sizes: **Default (large),
+Medium**, and **Compact**. 
+
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Kingfisher/Grid%20Display%20Settings.png"
+width="1029" height="510" />
+
+These display settings provide greater flexibility, enabling you to
+tailor the Grid view to your specific needs for a more efficient user
+experience. 
+
+   
+This setting is reflected in the following areas on PLEXOS Cloud: 
+
+- The **Grid view** and **Pivot view** under **Solutions \> Grid** 
+- The **Solution Comparison** page 
+
+ 
+
+Refer to the following screenshot for an example of the **Compact
+Size**:   
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Kingfisher/Compact%20Grid%20Size.png"
+width="1029" height="510" />
+
+  
+Learn more about Grid and Chart view in the detailed [Output Data Grid
+Tab](../../Solutions/Maps_Tab/Output_Data_Grid_Page.htm) help article. 
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:** This applies to **Analytics** Tier
+customers only.              
+
+------------------------------------------------------------------------
+
+### \[2\] Distinct Multiple Line Representation for Complex Flows on the Maps Tab
+
+A new enhancement is implemented for the **Line Class** on the **Maps**
+tab under the **Solutions** page. Previously, when you viewed complex
+flow diagrams with multiple Lines connected to the same Nodes, the
+connection Lines would overlap, making it difficult to differentiate
+between them.   
+ 
+
+This enhancement ensures that when viewing complex flows on the **Maps**
+tab with multiple Lines connected to the same Nodes, each Line is now
+represented distinctly, allowing you to differentiate between various
+data flows and connections. This eliminates the issue of overlapping
+lines, making the flow diagram more understandable.   
+ 
+
+This enhancement provides a clearer and more intuitive view of complex
+Lines, enabling you to effectively work with intricate systems and
+understand their connections without any visual interference.   
+ 
+
+Refer to the following GIF for an example of an enhanced Line
+structure:   
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Canary/Multiple%20Lines.gif"
+width="1029" height="510" />  
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE:**** This
+applies to **Analytics** tier customers only. 
+
+------------------------------------------------------------------------
+
+### \[3\] Full-Screen Mode Enhancements on the Maps Tab
+
+The **Full-Screen** mode on the **Maps** tab under the **Solutions**
+page now offers a smoother and more functional experience. Previously,
+Full-Screen mode had limited features available. These enhancements
+ensure that the Full Screen mode offers complete functionality, allowing
+you to access and manage all essential features and data on the Maps tab
+without any interruptions. 
+
+  
+The expanded screen space also provides a clearer and more expansive
+view of your data, improving the overall user experience.
+
+  
+Refer to the following key enhancements: 
+
+- **Congestion Card Accessibility:** You can now open and view the
+  Congestion Card while in Full-Screen mode, providing uninterrupted
+  access to congestion details without needing to exit Full-Screen
+  view. 
+    
+- **Improved Functionality in Full-Screen Mode:** Key features such as
+  Search, Layout, and Map Settings are now fully functional in
+  Full-Screen mode. These features, which were previously unavailable in
+  Full-Screen mode, now work seamlessly, providing a smoother workflow
+  and uninterrupted access when using the full-screen view.   
+   
+
+Refer to the following GIF for an overview of the Full-Screen mode:
+
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Canary/Full%20Screen%20Mode.gif"
+width="1029" height="510" />
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE:**** This
+applies to **Analytics** tier customers only. 
+
+------------------------------------------------------------------------
+
+### \[4\] Expanded Grid Options in PLEXOS Intelligence for Smoother Data Analysis
+
+The August 2024 Release introduced the **PLEXOS Intelligence \[Beta\]**
+feature, an innovative AI assistant designed to answer PLEXOS-related
+questions and guide you through your Solutions. 
+
+  
+This latest release focuses on improving how you interact with data in
+the Grid, offering new methods to manage, extract, and organize
+information more efficiently.   
+    
+
+Refer to the following new capabilities of PLEXOS Intelligence: 
+
+- **Copy Cells from the Grid:** You can now easily copy individual or
+  multiple cells directly from the Grid, allowing quick data extraction
+  and more efficient workflow.   
+    
+  To copy cells, right-click on the generated Grid and select **Copy,
+  Copy with Headers**, or **Copy with Group Headers** based on your
+  needs.   
+    
+  Refer to the following screenshot to view the Copy functionality:   
+  <img
+  src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Woodpeckers/Copy%20Option.png"
+  width="981" height="450" />
+    
+- **Export Grid data in CSV and Excel Format:** You can now export
+  PLEXOS Intelligence-generated Grid data directly in CSV or Excel
+  format. This feature provides convenient access to Simulation results
+  and other relevant data, allowing further analysis outside the
+  platform.   
+    
+  To export Grid data, right-click on the generated Grid and select
+  **Export**, then choose either CSV or Excel format.   
+    
+  Refer to the following screenshot to view the Export functionality:   
+  <img
+  src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Woodpeckers/Export%20Option.png"
+  width="981" height="450" />
+    
+- **Grid Column Filters:** Filters are now available to help you sort
+  and customize the Grid columns based on your needs. This enhancement
+  allows for more targeted data views and quicker identification of key
+  information.   
+    
+  Refer to the following GIF to view the Filter functionality:   
+  <img
+  src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Woodpeckers/Filters.gif"
+  width="987" height="455" />
+    
+- **Sorting Option:** The new sorting option allows you to organize Grid
+  data in ascending or descending order, making it easier to manage and
+  analyze your information. This helps you quickly identify key trends
+  and insights by rearranging data to suit your analysis needs.   
+    
+  To sort the Grid data, click on the column header to toggle between
+  ascending and descending order.   
+    
+  Refer to the following GIF to view the Sorting functionality:   
+  <img
+  src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Woodpeckers/Sorting.gif"
+  width="987" height="455" />
+
+ 
+
+Learn more about PLEXOS Intelligence in the detailed [PLEXOS
+Intelligence
+\[Beta\]](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Solutions%2FPLEXOS_Intelligence.htm)
+help article.
+
+  
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: ****We’re
+continually enhancing **PLEXOS Intelligence** to ensure more accurate
+and reliable insights. The bot learns from feedback, and our team
+actively implements insights from stakeholder interactions to deliver
+smarter responses and smoother functionality for all users. 
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:** This applies to **Analytics** Tier
+customers only.  
+
+------------------------------------------------------------------------
+
+## Model Execution
+
+### \[5\] Track and Analyze Simulations with the New Simulation Analytics Page \[Beta\]
+
+The new **Simulation Analytics** page provides a powerful, real-time
+overview of all Simulations running across your Tenant. It enhances the
+way you manage and monitor Simulations by bringing all critical
+information into a single, streamlined interface. You no longer need to
+navigate between multiple pages to access vital Simulation data. This
+powerful feature gives you everything you need on a single page.   
+ 
+
+The Simulation Analytics page is available to all users, allowing
+everyone to view and monitor all Simulations across their tenant.
+Previously, only Admins could view all Simulations across their Tenants,
+but with this update, every user can gain valuable insights into
+simulation performance, resource usage, and status. 
+
+  
+This expanded access promotes better collaboration and transparency, as
+all team members can stay informed about ongoing Simulations. 
+
+  
+This page allows you to monitor key aspects such as:  
+ 
+
+- All Simulations Statuses
+- General Stats 
+- Simulations Triggered Stats
+- Credit Consumption by Study and Users
+- Memory Efficiency
+- Error details  
+   
+
+These metrics empower you to make data-driven decisions, optimize
+resource allocation, and ensure your Simulations run smoothly and
+efficiently.  
+ 
+
+With enhanced sorting options, you can filter data by **Studies, Time
+range**, or **Specific Users**, enabling better planning and more
+efficient management of your Simulations. 
+
+   
+Refer to the following GIFs to view the Simulation Analytics page for
+**Credit** and **Core** Based Users:   
+ 
+
+**Credit-based Users:**
+
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Thunderbird/GIFs/New/Credit%20Based%20Users.gif"
+style="cursor: nwse-resize;" width="1014" height="501" />
+
+**Core-based Users:**  
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Thunderbird/GIFs/New/Core%20Base%20Users.gif"
+width="1014" height="501" />  
+  
+
+### **Key Features:**
+
+Refer to the info-graphic below for Key Features of the Simulation
+Analytics:   
+   
+**Credit Based Users: **  
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Thunderbird/Flow%20Charts/New%203/Credit%20Based%20Users.png"
+width="1012" height="501" />
+
+ 
+
+**Core-based Users:**
+
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Thunderbird/Flow%20Charts/New%203/Core%20Based%20Users.png"
+width="1012" height="501" />
+
+   
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: ****The
+**Simulation Management** page is removed from both the **Admin** and
+**User Profile** sections to consolidate all key metrics into one
+**Simulation Analytics** page. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: ****This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[6\] Simulations Page Enhancement and Integration with Simulation Analytics
+
+The **Simulations** page is enhanced to offer a more streamlined
+experience for monitoring and managing Simulations. 
+
+  
+Refer to the following Key Changes: 
+
+ 
+
+- **New Simulation Analytics Button:** A new Simulation Analytics button
+  is added to the Simulations Management page, providing direct access
+  to the Simulation Analytics page. This feature allows you to
+  seamlessly navigate between managing your Simulations and analyzing
+  real-time data.   
+   
+- **Metrics Updates:** The Simulations Management page now focuses on
+  key metrics such as Executions, Average Run Time, Current Core Usage,
+  Rec Provided/Accepted, and Cores Used/Saved. This update simplifies
+  the interface, making it easier to focus on essential information. As
+  part of this enhancement, the following metrics are removed: 
+  - Time Metrics
+  - Single Run Metrics
+  - Distributed Run Metrics
+  - Simulation Trends
+
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Thunderbird/Simulations%20Page.png"
+width="1012" height="501" />
+
+Learn more about these metrics in the detailed [Simulation
+Analytics](https://energyexemplarptyltd-my.sharepoint.com/:w:/r/personal/pankaj_patil_energyexemplar_com/_layouts/15/Doc.aspx?sourcedoc=%7B13705688-9C0E-4159-A690-837C1E9E941A%7D&file=Simulation%20Analytics%20-%20Help%20Article%20-%20Draft.docx&action=default&mobileredirect=true)
+help article.  
+
+  
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: ****This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[7\] Improved Model Handling with Category-Based Organization in PLEXOS Cloud
+
+The **Models** page has been revamped to enhance the organization and
+management of Models within the PLEXOS Cloud interface. This update
+focuses on grouping Models by Category, providing more intuitive control
+over how Models are organized and managed. Models without an assigned
+Category will automatically fall under an **Undefined** category,
+ensuring no Models are left uncategorized. 
+
+ 
+
+Additionally, a suite of new features enables easier Model manipulation
+within Categories, including renaming Categories, moving Models between
+Categories, and adding or deleting Models directly from the interface.
+These enhancements are designed to streamline workflows and offer a more
+user-friendly experience.  
+  
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Falcon/Updated%20Models%20page%20overview.png"
+width="1035" height="469" />  
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: ****This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[8\] New Input Data Editor for Efficient Object Management and Editing
+
+The new **Input Data Editor** tab is a newly introduced feature in the
+**Data** page. It is designed to streamline object management and data
+editing within a more intuitive interface. This tab enables you to
+manage, edit, and review objects in an organized environment, offering
+an efficient user experience for data handling in the PLEXOS Cloud.
+
+ 
+
+Previously, on the **SETUP** tab under the **Data** page, you needed to
+manually search for the Object on the Map to view its associated Objects
+and Input Data. Now, with the **Input Data Editor** tab, you can
+directly search for the Object and edit its associated Properties and
+values for the required Class.  
+ 
+
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Falcon/INPUT%20DATA%20EDITOR%20tab%20overview.gif"
+width="998" height="456" />
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" />NOTE: ****This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+## Model Building and Editing (Desktop Integration and Excel)
+
+### \[9\] Create and Manage Dynamic Properties with Ease in Excel Add-In
+
+The Excel Add-In now includes a powerful enhancement that supports the
+addition of new **Dynamic Properties** to Studies directly within the
+interface. Previously, the Excel Add-In only allowed you to edit
+existing Dynamic Properties within a PLEXOS study, with no option to
+create new ones. As a result, you had to manage this task manually in
+PLEXOS or use other tools. 
+
+ 
+
+This new feature simplifies Property management by allowing you to
+easily create and manage Dynamic Properties that vary over time directly
+in Excel. Thus, you eliminate the need to rely solely on the PLEXOS
+Desktop interface for variable demand or fuel prices.
+
+ 
+
+With the ability to add new Dynamic Properties in Excel, you can now:
+
+- Effortlessly create and manage Dynamic Properties that evolve over
+  time for both existing and new objects in the datasets.
+- Directly update Dynamic Properties without leaving the Excel
+  interface, reducing the need for manual intervention in the PLEXOS
+  platform.
+- Ensure data integrity and consistency when interacting with
+  cloud-hosted PLEXOS databases, as the new Property additions are
+  seamlessly integrated with PLEXOS.
+- Receive instant feedback on the success of Property additions, with
+  clear error messages to guide users in case of issues.  
+   
+
+Refer to the following GIF for an example of adding new Dynamic
+Properties to existing Objects:  
+  
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Flamingo/Add%20Dynamic%20Properties%20Overview.gif"
+width="1005" height="381" />
+
+ 
+
+Learn more about creating and managing Dynamic Properties in the
+detailed [Excel
+Add-In](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm)
+help article.
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:** This applies to both **Simulate** and
+**Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[10\] Excel Add-In Now Available to All PLEXOS Cloud Users, Expanding Beyond Analytics Tier
+
+The Excel Add-In is previously available only to those with Analytics
+tier licenses, is now accessible with Simulate tier license as well.
+This expansion allows you to access key Excel Add-In features based on
+your assigned roles, enabling more flexibility and control in managing
+and analyzing your data within Excel. Whether you're working in
+Analytics or Simulate, you can now integrate your PLEXOS data directly
+into your workflows, streamlining operations and improving efficiency.
+
+ 
+
+Please note that you will not have access to any features of the Excel
+Add-In with **No Cloud tier** license, regardless of any role
+assignment.
+
+Refer to the following key features of the **Expanded Access to Excel
+Add-In for the Simulate tier:**
+
+ 
+
+**Key Features**
+
+- **Tier-Specific Access:** Input and output functionality now align
+  with each customer’s subscription level (Simulate, Analytics, or No
+  Cloud), allowing tailored access to features.
+- **Input Modification and Output Viewing:** Based on your licensing
+  tier, you can modify model inputs and view outputs directly within
+  Excel, offering greater convenience and flexibility.
+- **Simulate Tier Access Expansion:** Newly expanded editing
+  capabilities for Simulate tier customers in the Excel Add-In.
+- **Streamlined User Workflow:** Opens the door for broader integration
+  with PLEXOS Cloud, enabling you to leverage Excel Add-In as a part of
+  your day-to-day workflow.
+
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Flamingo/License%20Tiers.png"
+width="1012" height="482" />
+
+ 
+
+Learn more about the expansion of licensing in the detailed [Excel
+Add-In](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm)
+help article.
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:** This applies to both **Simulate** and
+**Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[11\] Custom Columns Support in the Excel Add-In
+
+Custom columns are added to the Object grid in the PLEXOS Databases to
+store additional information or unique identifiers for each object.  The
+Excel Add-In now allows users to view and interact with these custom
+columns within the PLEXOS database, making it easier to map and manage
+various objects like generators and more using unique identifiers such
+as the EIA Plant/Gen ID.
+
+### **Key Feature**
+
+- **Custom Column Integration:** The Excel Add-In now supports custom
+  columns, allowing you to define and manage them within your PLEXOS
+  database. This feature enables seamless tracking of unique attributes
+  for various objects, such as generators, directly in Excel, making it
+  easier to view, interact with, and map these custom data points within
+  your workflows.
+
+### **How to Fetch Custom Column Data**
+
+To retrieve custom column data via the Excel Add-In, you need to provide
+the following inputs in the Schema sheet:
+
+- Sheet Name
+- Table Name
+- Column Name
+- PLEXOS Equivalent (Custom column name in the PLEXOS Database)
+- Type (set to customcolumn)  
+   
+
+For example, if your PLEXOS Database has EIA Plant ID as Custom Column,
+you need to provide the following highlighted inputs:
+
+ 
+
+![](../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Flamingo/Custom%20column_plexos%20database.png)
+
+ 
+
+![](../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Flamingo/Custom%20column_schema%20sheet%20columns.png)
+
+ 
+
+Click on the **Load Data** to fetch the relevant information.
+
+ 
+
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Flamingo/Custom%20column_column.png"
+width="435" height="450" />
+
+ 
+
+If any incorrect data is provided for custom columns, the data will not
+load, and an error message will appear in the logs sheet for
+troubleshooting.
+
+ 
+
+![](../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Flamingo/Custom%20column_log%20sheet%20error.png)
+
+ 
+
+This enhancement improves data organization and simplifies the process
+of managing complex datasets within PLEXOS.
+
+ 
+
+Learn more about Custom Columns in the detailed [Excel
+Add-In](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm)
+help article.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: **** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+## Administration (Simulation Management and Storage Management)
+
+### \[12\] Efficient Cores and Credits Management for Tenant Admins
+
+The User Settings page has been updated to streamline administrative
+tasks, allowing tenant Admins to focus more on operations rather than
+user management. Tenant Admins can now only edit the Maximum Cores and
+Credit Limits for all active users within their tenant.
+
+ 
+
+The management of user addition, removal, and status changes
+(Active/Inactive) has been relocated to the Central License Manager.
+Refer to the [Central License
+Manager](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FCentral_License_Manager_(CLM).htm&rhsearch=custom%20column)
+article for more information on user management. 
+
+ 
+
+- **Action Column:** The Action column is now removed from the
+  **Administration \> User Settings** page in the PLEXOS Cloud, as this
+  functionality is now available in the Central License Manager.
+- **Cores/Credits Column:** Tenant Admins can now easily edit the Cores
+  and Credits values for each user directly from the **User Setting**s
+  page as follows:
+  - **For Core-based users**: Tenant Admins can edit the Maximum Cores
+    and Maximum Concurrent Cores.
+  - **For Usage-based users:** Tenant Admins can edit the Maximum Cores
+    and Credits Limit.  
+      
+    <img
+    src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Harrier/User%20Settings%20page%20enhacements.png"
+    width="772" height="158" />
+
+ 
+
+Learn more about Cores and Credits management in the detailed [User
+Settings](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FUser_Management.htm)
+help article.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE:**** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+## Marketplace
+
+### \[13\] Enhanced Content Navigation Between PLEXOS Cloud and the Marketplace
+
+A new **View Info in Marketplace** option is now available for
+**Studies** copied from the **Marketplace**. This option allows you to
+navigate directly to the copied Playbook in the Marketplace, where you
+can view detailed information such as its overview, content, available
+reports, and other relevant data. This option gives you direct access to
+the original Playbook.   
+ 
+
+This feature helps you easily track and manage relationships between the
+Marketplace and PLEXOS Cloud content, ensuring better visibility and
+control over shared resources. 
+
+  
+This option is available in the following interfaces:   
+ 
+
+- **Study Dropdown:** The View Info in Marketplace option is accessible
+  in the Study dropdown under the Kebab Menu (three-dot option) for
+  Studies copied from the Marketplace.   
+  <img
+  src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Kestrels/Overiview%20-%20View%20Info%20in%20Marketplace%20New.png"
+  width="995" height="434" />
+- **Reports Tab:** The View Info in Marketplace option is also available
+  in the Reports tab under the Kebab Menu (three-dot option) for Reports
+  originating from the Marketplace.   
+  <img
+  src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Kestrels/Solutions%20(Reports)%20-%20View%20Info%20in%20Marketplace%20New.png"
+  width="995" height="434" />
+
+ 
+
+------------------------------------------------------------------------
+
+### \[14\] **PLEXOS Desktop Installer Now Available in the Marketplace **
+
+The **PLEXOS Desktop Installer** is now accessible in the
+**Marketplace** under the **Tools** section. This update allows you to
+download the latest version of the PLEXOS Desktop setup directly from
+the Marketplace, in addition to its availability on the **Energy
+Exemplar Portal**
+([portal.energyexemplar.com](https://portal.energyexemplar.com/)).
+
+  
+This enhancement simplifies the process by eliminating the need to
+navigate between different platforms, saving time, especially for those
+who frequently access tools from the Marketplace.
+
+  
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Kestrels/PLEXOS%20Desktop%20Installer%20in%20Marketplace.png"
+width="921" height="439" />  
+  
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" />NOTE: ****To
+access older PLEXOS Desktop versions, Revision Notes, and the Lifecycle
+Policy, log in to the **Energy Exemplar portal** and go to **Software \>
+PLEXOS**.
+
+------------------------------------------------------------------------
+
+## User Announcements
+
+### \[15\] Coming Soon - The New Run Configuration Panel in the November 2024 Release
+
+The upcoming **November 2024** release introduces the new **Run
+Configuration Panel,** designed to transform how you configure and run
+the Simulations. The new Panel offers a clearer and more spacious
+layout, making it easier to view, adjust, and manage your Simulation
+settings. No longer cramped into a small space, this panel provides full
+visibility of options like Run Types, Engines, and Settings, giving you
+more control over your configurations. 
+
+ 
+
+Key Benefits of New **Run Configuration Panel: **
+
+ 
+
+- **Improved Clarity:** The new panel offers a larger workspace,
+  allowing you to view more details at once without needing to scroll
+  through numerous dropdowns.
+    
+- **Easier Interactions:** With fewer dropdowns and a more intuitive
+  layout, configuring your simulations will be faster and simpler
+    
+- **Enhanced User Experience:** The organized, wizard-like structure
+  lets you easily adjust settings and quickly review what’s
+  configured—whether it’s Run Types, Engines, or Settings.
+    
+- **Greater Efficiency:** The expanded layout gives you the flexibility
+  to modify settings without being constrained by space limitations,
+  ensuring smoother and quicker configuration.
+
+ 
+
+<img
+src="../../assets/images/RN_2024/October%202024%20Release%20SS/Team%20Thunderbird/GIFs/New%20Run%20Configuration%20Panel.gif"
+width="995" height="434" />
+
+ 
+
+Stay tuned for more information on the new Run Configuration Panel in
+the **November 2024** release. 
+
+------------------------------------------------------------------------
+
+### \[16\] Retirement of Parquet v1 (Legacy v1) Solution Output Schema from CLI
+
+The Parquet v1 (Legacy v1) schema will be fully retired on 30 October
+2024. As mentioned in the September 2024 release, we removed the Parquet
+v1 (Legacy v1) option from the Run Configuration panel. Now, Parquet v1
+will be fully retired across all methods, including CLI, by 30 October
+2024. After this date, you can no longer use the Parquet v1 schema for
+any Simulation Runs. 
+
+ 
+
+All Simulation Runs regardless of the method used (CLI, API, or Run
+Configuration), will default to the Parquet v2 schema, ensuring more
+efficient data storage and retrieval.
+
+ 
+
+Learn more about the Parquet file format in the [Parquet V2
+Overview](../../CLI/Parquet_V2_Overview.htm) article.
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE:** This
+applies to both **Simulate** and **Analytics** tier customers.  
+
+------------------------------------------------------------------------
+
+## Additional Improvements and Bug Fixes
+
+### \[17\] Flexible Timeslice Reporting in the Excel Add-In
+
+The PLEXOS Cloud Excel Add-In now supports querying and displaying
+Output data for multiple Timeslices when a Study layout is pulled into
+Excel. 
+
+ 
+
+Timeslices applies patterns to input data and offer additional period
+types for summary reporting. To enable Timeslice-based reporting, create
+a List object, link it with the desired Timeslices, and add this List to
+the Report's List collection. When the simulation runs, the solution
+database will generate summary reports by the chosen Timeslices along
+with all selected summary periods (day, week, month, quarter, year).
+
+Previously, the Excel Add-In only displayed the **All Periods** (0)
+Timeslice. Now, with this enhancement, if you save a Study layout under
+the Output Data Grid page that includes multiple Timeslice values, you
+can now retrieve the layout directly in Excel and filter output data by
+specific Timeslices as needed.
+
+ 
+
+This enhancement provides greater flexibility for analysis and reporting
+by allowing for more granular Timeslice-based data review directly
+within the Excel environment.
+
+ 
+
+------------------------------------------------------------------------
+
+### \[18\] Updated Sorting Options for Simulation List Command in CLI
+
+The following improvements have been made to the usability of the
+Simulation List command via the CLI:
+
+The **–orderBy** option for the **pxc simulation list** command no
+longer supports the following sorting values:
+
+ 
+
+- **Unsupported OrderBy Values:** SimulationType, CreatedByUser,
+  SimulationEngine, Models, ModelIdentifiers, Retries
+
+ 
+
+However, the command will continue to support the following sorting
+values:  
+ 
+
+- **Supported OrderBy Values:** Id, ExecutionId, StudyId, ChangeSetId,
+  Source, RequestedCpuCores, MinimumMemoryInGB, CreatedAt,
+  LastUpdatedAt, Status, RetryCount
+
+------------------------------------------------------------------------
+
+## Known Issues
+
+### \[19\] Missing runstats.json File in Command Line Interface (CLI)
+
+When downloading LogDiagnostic files after enqueuing a simulation via
+CLI, the **runstats.json** file is missing, while other files like
+**summfile.csv, stepfile.csv,** and **iterfile.csv** are successfully
+downloaded.  
+   
+This is a known issue and will be resolved in the upcoming **November
+2024** release.
+
+ 

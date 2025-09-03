@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="generator" content="Adobe RoboHelp 2022" />
+  <title>August 2024 Release Notes</title>
+  <meta name="topic-status" content="Draft" />
+  <link rel="stylesheet" type="text/css" href="../../assets/css/default.css" />
+  <meta name="rh-authors" content="Nageshwar" />
+  <meta name="rh-index-keywords" content="Jan 2024 Release,January 2024 Release Notes" />
+<meta name="robots" content="noindex, nofollow" /></head>
+<body onload="displayLastModifiedDate()">
+  <p style="color: white; font-size:10px; text-align: right;">Last updated on: <span data-field="date" data-format="MMMM DD, YYYY" style="color: white; font-size: 10px;">August 27, 2024</span></p>
+  <h1>August 2024 Release Notes</h1>
+  <h1>Highlights of the August 2024 Release:</h1>
+  <p><a href="#1one">Solution Output Analysis (Map, Grid, and Solution Reports)</a></p>
+  <ol class="Decimal">
+    <li>Save Time and Analyze Solutions with PLEXOS Intelligence Chat Assistant  [Beta Release] </li>
+    <li>Easily Track and Revisit Past Compared Solutions with the New History Panel</li>
+    <li>Analyze Contingent Congestion for Better Contingency Planning</li>
+  </ol>
+  <p> </p>
+  <p><a href="#2two">Model Execution </a></p>
+  <ol class="Decimal" start="4">
+    <li>Simplified Editing of Model Settings and New Preset Details Panel</li>
+  </ol>
+  <p> </p>
+  <p><a href="#3three">Administration (Simulation Management and Storage Management)</a></p>
+  <ol class="Decimal" start="5">
+    <li>New Storage Details Panel and Alerts for Effective Oversight</li>
+    <li>Refinements to the Subscription and Single Sign-On Pages for Enhanced Usability</li>
+    <li>Enhanced Usability Updates: Streamlined User Roles, Licenses, and Status Tracking</li>
+  </ol>
+  <p> </p>
+  <p><a href="#4four">Integration and Automation - CLI/API</a></p>
+  <ol class="Decimal" start="8">
+    <li>Storage Management: Archive, Unarchive, and Delete Solutions directly from the Command Line Interface (CLI) </li>
+    <li>Instantly Download the XML and Timeseries Files for a Study </li>
+  </ol>
+  <p> </p>
+  <p><a href="#5five">User Announcements</a></p>
+  <ol class="Decimal" start="10">
+    <li>Enhanced Compatibility and Reduced File Sizes with the Version 2 Solution Output Schema (Parquet v2)</li>
+  </ol>
+  <p> </p>
+  <p><a href="#6six">Additional Improvements and Bug Fixes</a></p>
+  <ol class="Decimal" start="11">
+    <li>Updated PTDF Calculation Formula for Interfaces</li>
+    <li>Preventing Re-Runs of Failed Simulations in PLEXOS Cloud</li>
+    <li>Streamlined Data Presentation in Timeseries: Removal of the Change Column</li>
+  </ol>
+  <hr />
+  <h2 id="1one">Solution Output Analysis (Map, Grid and Solution Reports)</h2>
+  <h3>[1] Save Time and Analyze Solutions with PLEXOS Intelligence Chat Assistant  [Beta Release] </h3>
+  <p>The Solutions page now features <strong>PLEXOS Intelligence,</strong> an innovative chat assistant powered by Generative AI (GenAI) that guides you through your Solutions. PLEXOS Intelligence enhances your analysis capabilities by providing responses in a text, grid, or chart format based on the available data from the selected Solutions. It also includes links to the Output Grid tab for in-depth analysis.  </p>
+  <p> </p>
+  <p>This advanced tool allows you to interact with your Solutions by asking questions such as the offtake for fuel, production for emission, or by comparing the current Model’s Solution with the previous one. You can choose from suggested predefined questions displayed on the PLEXOS Intelligence screen or enter custom questions tailored to your needs.   </p>
+  <p> </p>
+  <p>PLEXOS Intelligence significantly reduces the time spent manually sifting through the Data Grid tab. It allows you to ask questions and identify areas where you want to dig further into your Solution. After asking a question, you can jump to the Data Grid tab to investigate further, streamlining your workflow and enhancing decision-making. </p>
+  <p><img height="406" src="../../assets/images/RN_2024/Aug 2024 Release SS/Team Woodpeckers/New SS/PLEXOS Intelligence.png" style="cursor: nesw-resize;" width="857" /></p>
+  <h4>Key Benefits of the PLEXOS Intelligence  </h4>
+  <ul class="Disc">
+    <li><strong>Enhanced User Experience: </strong>The intuitive interface allows you to choose from predefined questions or enter custom queries, providing the flexibility to quickly access the information you need for your selected Solution.</li>
+    <br />
+    <li> <strong>Efficiency: </strong>Streamlines your workflow by delivering direct answers, eliminating the need for manual data searches.</li>
+    <br />
+    <li><strong>Summary Analysis: </strong>Facilitates a concise comparison between the current Model Solution and the previous one, highlighting key differences. This helps you quickly identify and grasp changes for more effective Solution Analysis.</li>
+    <br />
+    <li><strong>Data Presentation: </strong>Displays answers in a grid format with convenient links to the Output Grid tab for detailed analysis.</li>
+    <br />
+    <li> </li>
+  </ul>
+  <p>Refer to the GIF below for a glance at the PLEXOS Intelligence:</p>
+  <p><img height="435" src="../../assets/images/RN_2024/Aug 2024 Release SS/Team Woodpeckers/New SS/PLEXOS Intelligence Visual.gif" width="874" /></p>
+  <p> </p>
+  <p><strong></strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE 1: </strong>We do not use any customer data to train PLEXOS Intelligence without your consent. Additionally, we do not use or monitor your interactions with PLEXOS Intelligence. <strong>This feature is available in all environments/regions except for South Africa.</strong> Availability in the South Africa environment/region will commence with the upcoming September 2024 release. Please contact your Customer Success Manager for more infomation.</p>
+  <p>  </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" width="17" /></strong><strong>NOTE 2:</strong> This applies to <strong>Analytics </strong>Tier customers only.              </p>
+  <hr />
+  <h3>[2] Easily Track and Revisit Past Compared Solutions with the New History Panel</h3>
+  <p>The <strong>Comparison </strong>page now features a <strong>History</strong> panel that tracks previously compared Solutions along with their layouts. It also stores the selected Properties, Objects, Phases, Periods, Date Ranges, and Timeslices. This feature allows you to revisit the History panel to view previous comparisons and select past versions to regenerate the layout instantly.  </p>
+  <p>The History panel saves you time by eliminating the need to reselect the same fields each time you evaluate a Solution.<br />
+    <br />
+    To view the History panel, select and compare your desired Solutions on the Comparison page. When you select the Properties and Objects for your comparison, the system automatically saves the first history with your Property and Object selections. Later, as you make changes to the Grid, such as changing Properties and Objects or selecting different Solutions, the system saves them as new History configurations.  
+  </p>
+  <p> </p>
+  <p>On the left panel, locate the History icon at the top to view all history related to your Solutions. This History panel displays the list of Compared Solutions used in the past attempts (Max.10). This panel saves the compared Solutions with the Date and Time as a label for that Compared Solutions. When you open any history configuration in the list, you can find the below details:  </p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Properties and Objects: </strong>The specific properties and objects selected for comparison.  </li>
+    <li><strong>Solutions: </strong>The names of the Solutions compared.  </li>
+    <li><strong>Action Menu:</strong> Allows you to delete a specific Solution if it&#39;s no longer needed.  </li>
+  </ul>
+  <p> </p>
+  <p>Refer to the GIF below for example:  </p>
+  <p><img height="424" src="../../assets/images/RN_2024/Aug 2024 Release SS/Team Kingfisher/History Panel.gif" width="853" /></p>
+  <p> </p>
+  <p>Learn more about Solution Comparison in detailed<a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Solutions%2FSolution_Comparison_in_Data_Grid.htm"> Solution Comparison in Data Grid</a> article. </p>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong> </strong>This applies to <strong>Analytics </strong>tier customers only. </p>
+  <p> </p>
+  <hr />
+  <h3>[3] Analyze Contingent Congestion for Better Contingency Planning</h3>
+  <p>Easily access and analyze the <strong>Congestion </strong>for Contingent Lines directly from the Congestion panel on the <strong>Map</strong> tab under the <strong>Solutions</strong> page. This enhancement allows you to view the contingencies specifically related to contingent lines, providing a more detailed and comprehensive analysis of congestion scenarios.  </p>
+  <p> </p>
+  <p>Contingent Congestion is a potential increase in congestion that occurs when a specific contingency, such as a line outage or equipment failure, impacts the power supply. You can view and analyze the Contingent Congestion to better understand the implications of various potential contingencies and make more informed decisions to optimize the power performance and reliability. </p>
+  <p> </p>
+  <p>The Congestion panel includes a new contingency card labeled N-x Line, which shows the Contingency Congestion for lines. Upon clicking the card, you can view:   </p>
+  <ul class="Disc">
+    <li><strong>Input, Output, Connections, </strong>and <strong>Induced Flow</strong> Reports.   </li>
+    <li><strong>Node From</strong> and<strong> Node To</strong> Reports include the Node Report, Node Flow, and Node Generation details.  </li>
+  </ul>
+  <p> </p>
+  <p><strong>NOTE: </strong>Ensure the Model is enabled for Contingent Congestion to view the Contingency for Lines.  <br />
+    <br />
+    <img height="420" src="../../assets/images/RN_2024/Aug 2024 Release SS/Team Canary/Contigent Congestion.png" width="847" />
+  </p>
+  <p> </p>
+  <p>Refer to the GIF below to view the Contingent Congestion for lines:<br />
+    <br />
+    <img height="424" src="../../assets/images/RN_2024/Aug 2024 Release SS/Team Canary/Contigent Congestion - Visual.gif" width="845" />
+  </p>
+  <p> </p>
+  <p>Learn more about Congestion and Induced Flow Reports in the detailed <a href="../../Solutions/Congestion_Analysis_in_PLEXOS_Cloud.htm">Congestion Analysis in PLEXOS Cloud</a> article.  </p>
+  <p> </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong>Contingent Congestion is available for PLEXOS Version 10.000 Rev 6 and above. </p>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong> </strong>This applies to <strong>Analytics t</strong>ier customers only. </p>
+  <hr />
+  <h2 id="2two">Model Execution</h2>
+  <h3>[4] Simplified Editing of Model Settings and New Preset Details Panel</h3>
+  <p>The <strong>CLASSES </strong>tab under the <strong>Models </strong>page has been enhanced to make editing Classes, Objects, and Attributes easier with fewer clicks. Additionally, the new <strong>Preset Details</strong> panel provides a streamlined way to view and modify <strong>Classes, Objects, Attributes, and their values </strong>all in one place, improving the efficiency of managing Model data. Refer to the sections below for more details on each: </p>
+  <h4>[A] Edit Classes, Objects, and Attributes Value</h4>
+  <p>You can hover over any cell in the <strong>CLASSES </strong>grid and click on the <strong>pencil </strong>icon to change the value for that cell in any column. Previously, double-clicking on a cell in the grid would select the entire row. This enhancement allows for direct, precise editing of individual cells, greatly enhancing editing efficiency. </p>
+  <p> </p>
+  <p><img height="257" src="../../assets/images/RN_2024/Aug 2024 Release SS/Falcon/Edit Cell in Models page.gif" width="526" /></p>
+  <p> </p>
+  <h4>[B] Preset Details Panel</h4>
+  <p>A new <strong>Preset Details</strong> panel has been introduced in the <strong>CLASSES </strong>tab of the <strong>Models </strong>page. This panel provides you with comprehensive information about the <strong>Classes, Objects, Attributes, and their values </strong>for all columns available in the grid. </p>
+  <h5>Accessing the Preset Details Panel:</h5>
+  <ul class="Disc">
+    <li>Right-click on any cell in the grid of the <strong>CLASSES </strong>tab and select the Preset Details option.</li>
+    <li>Click on any <strong>Model Name</strong> to display the panel on the right side of the screen.</li>
+    <li>Click on any <strong>Property cell</strong> to display the panel on the right side of the screen.</li>
+  </ul>
+  <p> </p>
+  <p>The <strong>Preset Details</strong> panel facilitates easy navigation between different Classes, viewing Attributes and editing their values as needed. You can conveniently expand or collapse this panel to organize information and get enhanced user experience. Additionally, the <strong>RESET </strong>button allows you to revert any changes to their previous state before saving.<br />
+     </p>
+  <p><img height="262" src="../../assets/images/RN_2024/Aug 2024 Release SS/Falcon/Models page UI Enhancements.gif" width="571" /></p>
+  <h4>[C] Deleting One or More Models</h4>
+  <p>The <strong>CLASSES </strong>tab on the Models page now allows you to delete multiple models at once. This new feature simplifies bulk deletion by eliminating the need to delete each model individually. For bulk deletion, select multiple models and then click the Delete button located above, next to the EXPORT button.</p>
+  <p> </p>
+  <p><img height="212" src="../../assets/images/RN_2024/Aug 2024 Release SS/Falcon/Bulk Models Deletion.gif" width="624" /></p>
+  <p> </p>
+  <p>To delete a single Model, click the <strong>Delete </strong>icon in the <strong>Actions </strong>menu for that row. If you select multiple Models, clicking the Delete icon will only delete the Model in the row where you clicked. Refer to the GIF below for more understanding:</p>
+  <p> </p>
+  <p><img height="219" src="../../assets/images/RN_2024/Aug 2024 Release SS/Falcon/SIngle Model Deletion.gif" width="638" /></p>
+  <p> </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong><strong> </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics t</strong>ier customers with Credit-Based Subscriptions. </p>
+  <hr />
+  <h2 id="3three">Administration (Simulation Management and Storage Management</h2>
+  <h3>[5] New Storage Details Panel and Alerts for Effective Oversight</h3>
+  <p>As a replacement for the previous storage metrics, we have introduced the new <strong>Storage Details</strong> panel on the <strong>Admin &gt; Storage Management</strong> page. This panel provides a comprehensive overview of your tenant’s storage usage, featuring a <strong>Summary </strong>bar and detailed information on Active, Archived   , and Available Storage. These details assist tenant Admins in understanding their storage usage, getting tips to manage storage effectively, and planning for future needs. </p>
+  <p> </p>
+  <p>Below is the summary of the Storage Details panel:</p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Storage Summary Bar -</strong> The summary bar visually represents the tenant&#39;s total storage usage, displaying the proportions of Active, Archived, and Available storage. This allows you to understand your tenant’s storage at a glance and save time by accessing the most relevant information. <br />
+      <br />
+      <img height="310" src="../../assets/images/RN_2024/Aug 2024 Release SS/Harrier/Storage Details panel.png" width="711" />
+    </li>
+    <br />
+    <li><strong>Active Storage -</strong> Displays the amount of storage currently in use for your tenant’s active data in terabytes (TB) and as a percentage (%).</li>
+    <br />
+    <li><strong>Archived Storage - </strong>Displays the Storage consumed by Studies and Solutions once they are Archived. Studies and Solutions archived do not appear in PLEXOS Cloud but will still consume Storage unless deleted.<br />
+       </li>
+    <li><strong>Available Storage -</strong> Displays the remaining storage capacity in terabytes (TB) and as a percentage (%) after accounting for active and archived data consumption.</li>
+  </ul>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong></strong>This applies to both <strong>Simulate </strong>and <strong>Analytics</strong> tier customers.</p>
+  <p><br />
+    Learn more about <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FManaging_Storage.htm&amp;rhsearch=versions">Storage Management in PLEXOS Cloud.</a></p>
+  <hr />
+  <h3>[6] Refinements to the Subscription and Single Sign-On Pages for Enhanced Usability</h3>
+  <p>We updated the placement and appearance of the <strong>Subscription </strong>and <strong>Single Sign-On (SSO)</strong> pages under the <strong>Admin </strong>page to better serve their intended purpose.</p>
+  <p>The following details demonstrate the changes made for each page:</p>
+  <h4>Subscription page</h4>
+  <p>To emphasize its focus on managing your tenant’s Credit and Burst Days usage, we have renamed the Subscription page to the Usage page and updated its logo. Refer to the image below:</p>
+  <p><img height="230" src="../../assets/images/RN_2024/Aug 2024 Release SS/Harrier/Subscription page rename to Usage.png" width="525" /><br />
+    <br />
+    <br />
+    Removed the Daily Users by License Type section to enhance clarity and focus more on other sections of the Subscription page.  
+  </p>
+  <p><img height="322" src="../../assets/images/RN_2024/Aug 2024 Release SS/Harrier/Daily Users by License Types_Removal.png" width="418" /></p>
+  <p> </p>
+  <h4>Single Sign-On (SSO) page</h4>
+  <p>We moved the SSO page from PLEXOS Cloud to the Central License Manager (CLM). You can now continue to manage your SSO settings from the CLM. This enhancement aims to eliminate duplication of changes between CLM and the PLEXOS Cloud and reduce the chances of errors.</p>
+  <p><img height="274" src="../../assets/images/RN_2024/Aug 2024 Release SS/Harrier/SSO page in CLM.png" width="434" /></p>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong> </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>tier customers.</p>
+  <p> </p>
+  <p>Learn more about the Usage and Single Sign-On pages in the<a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FCentral_License_Manager_(CLM).htm&amp;rhsearch=Single%20Sign-On&amp;rhhlterm=single%20sign"> Central License Manager.</a></p>
+  <p> </p>
+  <hr />
+  <h3>[7] Enhanced Usability Updates: Streamlined User Roles, Licenses, and Status Tracking</h3>
+  <p>To improve the overall usability of the User Settings or Users pages, we have made the following updates:</p>
+  <p> </p>
+  <ul class="Disc">
+    <li>Roles and Licenses Column: This column has been moved from the<strong> PLEXOS Cloud &gt; Admin &gt; User Settings</strong> page to the <strong>Central License Manager (CLM) &gt; Users page.<br />
+        <img height="356" src="../../assets/images/5 Minute Credit Calculation Mehod/Picture1.png" width="750" /></strong></li>
+    <li><strong>Status Column:</strong> The following statuses are now displayed on the respective pages:
+      <ul>
+        <li><strong>PLEXOS Cloud Users Page:</strong> Active and Email Not Verified</li>
+        <li><strong>CLM Users Page:</strong> Active, Inactive, Email Not Verified, and Admin Only</li>
+      </ul>
+    </li>
+  </ul>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nwse-resize;" width="17" /></strong><strong>NOTE: </strong> </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>tier customers.</p>
+  <p> </p>
+  <hr />
+  <h2 id="4four">Integration and Automation - CLI/API</h2>
+  <h3>[8] Storage Management: Archive, Unarchive, and Delete Solutions directly from the Command Line Interface (CLI</h3>
+  <p>For better storage management, you can now Archive, Unarchive, or Delete any Solution directly from the CLI. By integrating these capabilities into your automation processes, you can eliminate the need for manual or batch Solution deletion from the <strong>Admin &gt; Storage Management &gt; SOLUTIONS</strong> tab in PLEXOS Cloud. These new commands not only streamline your Solution management workflow but also save valuable time and minimize the potential for human error.</p>
+  <p> </p>
+  <p>You can now Archive, Unarchive, or Delete Solutions using the CLI commands mentioned below:<br />
+     </p>
+  <ul class="Disc">
+    <li><strong>Archive Solution</strong>
+      <ul>
+        <li><strong>pxc solution archive –executionID </strong>“Enter the execution ID available at the Admin &gt; Storage Management &gt; SOLUTIONS &gt; Execution Id column”<br />
+          <br />
+          <img height="43" src="../../assets/images/RN_2024/Aug 2024 Release SS/Flamingo/Solution Archive command.png" width="736" />
+        </li>
+      </ul>
+    </li>
+    <li><strong>Unarchive Solution</strong>
+      <ul>
+        <li><strong>pxc solution unarchive –executionID</strong> “Enter the execution ID available at the Admin &gt; Storage Management &gt; SOLUTIONS &gt; Execution Id column”<br />
+          <br />
+          <img height="74" src="../../assets/images/RN_2024/Aug 2024 Release SS/Flamingo/Solution Unarchive command.png" width="741" />
+        </li>
+      </ul>
+    </li>
+    <li><strong>Delete Solution</strong>
+      <ul>
+        <li><strong>pxc solution delete –executionID</strong> “Enter the execution ID available at the Admin &gt; Storage Management &gt; SOLUTIONS &gt; Execution Id column”<br />
+          <br />
+          <img height="70" src="../../assets/images/RN_2024/Aug 2024 Release SS/Flamingo/Delete Solution command.png" width="747" />
+        </li>
+      </ul>
+    </li>
+  </ul>
+  <p> </p>
+  <p>Please note that when initiating a batch Run with multiple Models sharing the same execution ID, deleting any single Model using that execution ID will delete all associated Models. Please exercise caution when using execution IDs for deletions.  </p>
+  <p> </p>
+  <p><img height="203" src="../../assets/images/RN_2024/Aug 2024 Release SS/Flamingo/Batch Solution Delete.png" width="721" /></p>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong></strong> This applies to both <strong>Simulate</strong> and <strong>Analytics </strong>tier customers.</p>
+  <p> </p>
+  <p>Learn more about these commands in the Study Management section of the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=CLI%2FCLI_Toolkit.htm&amp;rhsearch=Storage%20Management">Command Line Interface</a> and <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FManaging_Storage.htm&amp;rhsearch=Storage%20Management&amp;rhhlterm=storage%20managing%20manage%20management">Managing Storage in the PLEXOS Cloud</a> article.</p>
+  <hr />
+  <h3>[9] Instantly Download the XML and Timeseries Files for a Study </h3>
+  <p>Using the Command Line Interface (CLI), you can now retrieve the XML and Timeseries files for a specific Study version. This enhancement allows you to download and use the XML and Timeseries files from the Study Changeset for automation or validation, eliminating the need for a one-time clone. </p>
+  <p> </p>
+  <p>To download the XML and Timeseries files for a Study, you need the following:</p>
+  <ul class="Disc">
+    <li>Study ID</li>
+    <li>Changeset ID</li>
+    <li>Output Directory (path)</li>
+  </ul>
+  <p> </p>
+  <p>Use the command below to download the XML and Timeseries files for a Study:</p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>pxc  study changeset download –studyId “enter studyId” –changesetId “enter changesetId” -o “output file path”<br />
+        <br />
+        <img height="47" src="../../assets/images/RN_2024/Aug 2024 Release SS/Flamingo/Download Timeseries and XML files command.png" width="938" /></strong></li>
+  </ul>
+  <p><strong></strong><br />
+    <strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong>This applies to both <strong>Simulate</strong> and <strong>Analytics </strong>tier customers.
+  </p>
+  <p> </p>
+  <p>Learn more about these commands in the Study Management section of the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=CLI%2FCLI_Toolkit.htm&amp;rhsearch=Storage%20Management">Command Line Interface</a> and <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FManaging_Storage.htm&amp;rhsearch=Storage%20Management&amp;rhhlterm=storage%20managing%20manage%20management">Managing Storage in the PLEXOS Cloud</a> article.</p>
+  <hr />
+  <h2 id="5five">User Announcements</h2>
+  <h3>[10] Retirement of Parquet v1 (Legacy v1) Solution Output Schema</h3>
+  <p>The Parquet file format&#39;s Legacy (v1) schema will be deprecated and removed from use. You can still select the Legacy (v1) schema from the Run Configuration panel until 30 September 2024. After this date, it will only be accessible via CLI until 30 October 2024. All Simulation Runs regardless of the method used (CLI, API, or Run Configuration), will default to the Parquet v2 format.<br />
+     <br />
+    The Parquet Version 2 (v2) schema, launched in October 2023, is the newer and more efficient version of the Parquet file format. It is now the default choice for all Simulation Runs, offering improved data storage and retrieval capabilities.<br />
+     <br />
+    This transition from the (v1) schema to the (v2) schema aims to reduce file sizes through enhanced compression techniques.   <br />
+     <br />
+    Refer to the below screenshot for Legacy (v1) schema:</p>
+  <p><img height="419" src="../../assets/images/RN_2024/Aug 2024 Release SS/Team Thunderbird/Legacy V1 Schema.png" width="844" /> </p>
+  <p> </p>
+  <p>Learn more about the Parquet file format in the<a href="../../CLI/Parquet_V2_Overview.htm"> Parquet V2 Overview</a> article.     </p>
+  <p> </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>tier customers.  </p>
+  <hr />
+  <h2 id="6six">Additional Improvements and Bug Fixes</h2>
+  <h3>[11] Updated PTDF Calculation Formula for Interfaces</h3>
+  <p>The Power Transfer Distribution Factors (PTDF) formula is now updated to include the Flow Coefficient property. This improvement allows for more accurate PTDF calculations for Interfaces.   <br />
+    The new formula is:  <br />
+     </p>
+  <ul class="Disc">
+    <li><strong>PTDF of interface =</strong> Sum of [Each Line PTDF * Flow Coefficient of Line] + Sum of [Each Transformer PTDF * Flow Coefficient of Transformer]  </li>
+  </ul>
+  <p> </p>
+  <hr />
+  <h3>[12] Preventing Re-Runs of Failed Simulations in PLEXOS Cloud</h3>
+  <p>We have enhanced PLEXOS Cloud to prevent the re-execution of Simulations that fail due to high memory utilization or low disk space on Virtual Machines (VMs). Simulations that fail for these reasons will not be automatically retried. This improvement is designed to save time and Credits by avoiding repeated failures caused by the same core configuration issues. </p>
+  <hr />
+  <h3>[13] Streamlined Data Presentation in Timeseries: Removal of the Change Column</h3>
+  <p>The <strong>Change</strong> column has been removed from the <strong>Timeseries </strong>section under the <strong>Data &gt; VERSIONS </strong>tab to streamline data presentation and enhance clarity.<br />
+     </p>
+  <p><img height="192" src="../../assets/images/RN_2024/Aug 2024 Release SS/Falcon/Change column removed.png" width="668" /></p>
+  <p> </p>
+</body>
+</html>

@@ -1,0 +1,110 @@
+# Credit Calculation Method
+
+Table of Contents
+
+- [Overview](#O)
+- [Use Case](#UC)
+- [Credit Calculation Table](#CCT)
+- [Credit Calculation for High Memory VMs](#HM)
+
+ 
+
+## Overview
+
+**<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="18" height="13" /> NOTE**: This applies to both **Simulate** and
+**Analytics** Tier customers with Credit-Based Subscriptions. 
+
+ 
+
+The Credit Calculation method for Simulation Runs uses a 5-minute
+interval block structure. Credits are deducted in 5-minute blocks
+throughout the entire Simulation, enhancing Credit utilization
+efficiency. This method is especially beneficial for Models with shorter
+execution times, allowing you to Run these Models using fewer Credits.
+
+<img
+src="../assets/images/Credit%20Refund%20Policy/Credit%20Calculation%20Method/Simulations%20Page.png"
+width="1021" height="492" />
+
+------------------------------------------------------------------------
+
+## Use Case
+
+Refer to the example and formula below to understand the 5- minute
+interval Credit Calculation Method:
+
+ 
+
+If the Simulation Run time is **less than 5 minutes** on a **2 Core
+Machine,** the system will deduct **0.17 Credits** for that Simulation.
+Similarly, if the Simulation Run time is 10 minutes on a 2 Core Machine,
+the system will deduct 0.17 Credits for the first 5 minutes and continue
+adding for each subsequent 5-minute interval until the Simulation is
+completed. For instance, for a **10-minute Simulation,** the system will
+deduct approximately **0.34 Credits (0.17 +0.17).   **
+
+<img
+src="../assets/images/Credit%20Refund%20Policy/Credit%20Calculation%20Method/Credit%20Calculation%20Method.png"
+width="996" height="476" />
+
+------------------------------------------------------------------------
+
+## Credit Calculation Table
+
+Refer to the table below for Credit usage as per the VM cores used for
+the first 5-minute interval. 
+
+ 
+
+|  |  |  |
+|----|----|----|
+| **<span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">VM Specifications</span></span></span></span></span>** | **<span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">Credits Consumed for 5-minute interval</span></span></span></span></span>** | **<span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">Credits Consumed for 1 Hour</span></span></span></span></span>** |
+| <span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">2 Core - 16 GB RAM - 75 GB Disk</span></span></span></span></span> | <span style="font-size: 16px;">0.17</span> | <span style="font-size: 16px;">2.04</span> |
+| <span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">4 Core - 32 GB RAM - 150 GB Disk</span></span></span></span></span> | <span style="font-size: 16px;">0.33</span> | <span style="font-size: 16px;">3.96</span> |
+| <span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">8 <span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">Core - 64 GB RAM - 300 GB Disk</span></span></span></span></span></span></span></span></span></span> | <span style="font-size: 16px;">0.67</span> | <span style="font-size:16px">8.04</span> |
+| <span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">16 <span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">Core - 128 GB RAM - 600 GB Disk</span></span></span></span></span></span></span></span></span></span> | <span style="font-size: 16px;">1.33</span> | <span style="font-size:16px">15.96</span> |
+| <span style="font-size: 16px;">32 </span><span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">Core - 256 GB RAM - 1200 GB Disk</span></span></span></span></span> <span style="font-size: 16px;"></span> | <span style="font-size: 16px;">2.67</span> | <span style="font-size:16px">32.04</span> |
+| <span style="font-size: 16px;">48 </span><span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">Core - 384 GB RAM - 1800 GB Disk</span></span></span></span></span> <span style="font-size: 16px;"></span> | <span style="font-size: 16px;">4.00</span> | <span style="font-size: 16px;">48.00</span> |
+| <span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">64 <span style="font-size:11pt"><span style="line-height:normal"><span style="font-family:Calibri,sans-serif"><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">Core - 512 GB RAM - 2400 GB Disk</span></span></span></span></span></span></span></span></span></span> | <span style="font-size: 16px;">5.33</span> | <span style="font-size:16px">63.96</span> |
+
+------------------------------------------------------------------------
+
+## Credit Calculation for High Memory VMs
+
+****<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="18" height="13" /> NOTE**: **Please
+reach out to your Customer Success Manager to request high-memory
+Virtual Machines (VMs) if needed.  
+
+ 
+
+The high-memory VMs provide more RAM on specific core configurations,
+offering extra power for your Simulations. This allows you to Run long
+and memory-intensive Models smoothly without being limited by the memory
+constraints of standard VMs.  
+
+ 
+
+**The high-memory VMs have a higher Credit rate than standard VMs and
+are available upon request.** In the Run Configuration panel, they are
+labeled as **1.5X, 2X, 3X,** and so on, allowing you to distinguish
+between standard VMs and high-memory VMs.
+
+ 
+
+For example, if an 8-core Virtual Machine is labeled as 2X in the Run
+Configuration panel, it will consume twice the normal Credits for that
+Simulation. Generally, a standard 8-core Virtual Machine consumes 0.67
+Credits (as shown in the table above) for the first 5 minutes of a
+Simulation. If it is labeled as a high-memory VM with 2X, it will
+consume 1.34 Credits for the first 5 minutes of the Simulation. 
+
+<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/2X%20New%20New.png"
+width="732" height="371" />
+
+  
+ 

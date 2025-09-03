@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:mso="urn:schemas-microsoft-com:office:office" xmlns:msdt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="generator" content="Adobe RoboHelp 2022" />
+  <title>Troubleshooting PLEXOS Cloud Issues</title>
+  <meta name="topic-status" content="Draft" />
+  <link rel="stylesheet" type="text/css" href="../assets/css/default.css" />
+  <!--[if gte mso 9]><xml>
+<mso:CustomDocumentProperties>
+<mso:_dlc_DocId msdt:dt="string">TZXE7D2DFWED-1834737786-1131</mso:_dlc_DocId>
+<mso:_dlc_DocIdItemGuid msdt:dt="string">6d220b10-e1ee-4b21-bb89-66cf1f1052c1</mso:_dlc_DocIdItemGuid>
+<mso:_dlc_DocIdUrl msdt:dt="string">https://energyexemplarptyltd.sharepoint.com/sites/RoboHelp/_layouts/15/DocIdRedir.aspx?ID=TZXE7D2DFWED-1834737786-1131, TZXE7D2DFWED-1834737786-1131</mso:_dlc_DocIdUrl>
+</mso:CustomDocumentProperties>
+</xml><![endif]-->
+<meta name="robots" content="noindex, nofollow" /></head>
+<body>
+  <h1>Troubleshooting PLEXOS Cloud Issues</h1>
+  <p> </p>
+  <h1>PLEXOS Cloud</h1>
+  <table>
+    <tbody>
+      <tr>
+        <td colspan="1" rowspan="1">
+          <p><b style="font-size: 14px;">I get an ‘out of memory’ error during a simulation run.</b></p>
+          <p>This is likely caused by choosing a virtual machine (VM) that is too small for the selected model. Try selecting a larger VM of that suits the scale of the model. Try to run the model without diagnostics if enabled previously.</p>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="1" rowspan="1">
+          <p><b style="font-size: 14px;">Simulation status is ‘Queued’ or ‘Assigned to Pool’ for a very long time.</b></p>
+          <p>This can happen if the status not refreshed or the selected instance is occupied by another simulation. Try refreshing the solutions blade to update statuses. If solution blade update didn&#39;t work, do hard refresh (Ctrl + Shift+ R).</p>
+          If this does not fix the issue, please contact <a href="https://energyexemplarcommunity.force.com/customers/s/contactsupport" target="_blank">Energy Exemplar support</a>.
+        </td>
+      </tr>
+      <tr>
+        <td colspan="1" rowspan="1">
+          <p><b style="font-size: 14px;">Heat maps do not appear when viewing solution data.</b></p>
+          <p>Large dataset results can take time to process before they’re ready for visualization. Heat maps will appear when the data is processed.</p>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="1" rowspan="1">
+          <p><b style="font-size: 14px;">I downloaded the solution from PLEXOS Cloud but I’m getting an ‘Invalid File Format’ error when I open it in PLEXOS.</b></p>
+          <p>This error happens if you try to open the zip file downloaded from the cloud. This zip folder is not the solution folder, but it contains a solution.zip folder and the log file. Unzip the folder and try loading the solution.zip folder to PLEXOS.</p>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="1" rowspan="1">
+          <p><b style="font-size: 14px;">BI reports are not showing, or dashboards don’t appear</b></p>
+          <p>Make sure you have <a href="" target="_blank">Sent Solution Data for Automation</a>. Reports appear when solutions have been published to reports using data automation. For large database, it takes time to appear on the UI.</p>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="1" rowspan="1">
+          <p><b style="font-size: 14px;">Simulation ends with a message that data files not found. (Looking in C:\_____).</b></p>
+          <p>This happens when there is a backslash before the TimeSeries folder name. Remove any leading backslash from data file path.</p>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="1" rowspan="1">
+          <p><b style="font-size: 14px;">I get the error: Unable to transform output.</b></p>
+          <p>This is caused by a failure when generating the parquet file. Contact <a href="https://energyexemplarcommunity.force.com/customers/s/contactsupport" target="_blank">Energy Exemplar support</a>.</p>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="1" rowspan="1">
+          <p><b style="font-size: 14px;">I get the warning: File size greater than 500 MB.</b></p>
+          <p>The solution is greater than 500 MB. You can still download the file. However, it will take more time.</p>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="1" rowspan="1">
+          <p><b style="font-size: 14px;">I get the error 100: Flow Control &lt;name&gt; Units property cannot be dynamic in for Transmission OPF Method = &quot;Large Scale&quot;.</b></p>
+          <p>This error message is not related to an underlying error. The issue is under investigation and a fix is being explored. Always refer the log file from the simulation run to know the correct error messages reported by the engine.<br />
+            <br />
+            <strong><img src="../assets/images/Blue_Book_Closed.gif" /> Note</strong>: After you raise a case with support team, please ensure to provide sufficient details as below:
+          </p>
+          <ol>
+            <li>Application Log File for Cloud Bridge</li>
+            <li>Simulation Details (Study ID/Simulation ID/Execution ID/Changeset ID/Solution ID)</li>
+          </ol>
+          <p style="margin-left: 40px;"><img alt="image.png" src="../assets/images/Troubleshooting Cloud Bridge and PLEXOS Cloud Issues/Simulation Details.jpg" style="width: 514px; height: 163px;" /></p>
+          <p>You can find the simulation details after you enable diagnostics in your Preferences in Cloud UI. To Enable the Diagnostics, navigate to your Username &gt; Preferences &gt; Diagnostics.</p>
+          <p><br />
+            <img src="../assets/images/Troubleshooting Cloud Bridge and PLEXOS Cloud Issues/Diagnostic.jpg" />
+          </p>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>

@@ -1,0 +1,852 @@
+Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">January 25, 2024</span>
+
+# January 2024 Release Notes
+
+ 
+
+# Highlights of the January 2024 Release:
+
+- [Solution Output Analysis (Map, Grid and Solution Reports)](#1one)
+  - Query Multiple Samples and Time Slices from the Output Data Grid
+  - Data Grid Solution Comparison
+  - Save Desired Map Types and Multiple Output Trend Options with Map
+    Layouts
+  - New Tab for Induced Flow and Highlighted Nodes now visible under
+    Congestion Insights
+
+    
+- [BI Analytics](#2two)
+  - Save BI Report Filters, Sorting and More for fast reuse with
+    Bookmarks
+
+    
+- [Model Execution](#3three)
+  - More Granular Calculation of Compute Credits when Running
+    Simulations
+  - Email notification for longer-running Simulations
+  - Clickable Model Names to Open the Simulation in Various States
+
+    
+- [Model Building and Editing (Desktop Integration and Excel)](#4four)
+  - Excel Add-In: Edit one-to-many Relationships in the Membership
+    Sheets 
+  - Excel Add-In: Retain Formula in Cells when Refreshing PLEXOS Data
+
+    
+- [Administration (Simulation Management and Storage
+  Management)](#5five)
+  - Unsubscribe Link in Email Notifications Coming from PLEXOS Cloud
+  - Set a Limit on the Maximum Number of Concurrent Cores for Users
+  - Manage the Maximum Number of  Credits per Month for Users
+
+    
+- [PLEXOS Cloud Marketplace](#6six)
+  - View Downloads and Likes for all Content Types in the PLEXOS Cloud
+    Marketplace
+  - Advanced Sorting options in the Marketplace
+
+    
+- [Integration and Automation - CLI/API](#7seven)
+- [Additional Improvements and Bug Fixes](#8eight)
+- [Known Issues](#9nine)
+
+ 
+
+## Solution Output Analysis (Map, Grid and Solution Reports)
+
+ 
+
+### Query Multiple Samples and Time Slices from the Output Data Grid
+
+**NOTE**: This feature is available only for **Analytics Tier**
+customers.
+
+ 
+
+Users can now query the output for multiple Samples or Time Slices at
+once from the Output Data Grid page. To support this, the Output Data
+Grid page now has the option to select Samples or Time Slices in bulk.
+Once you click on APPLY, all the selected Samples or Time Slices will
+have their results displayed. Thus, saving the time and effort to query
+each time for different samples. This option is accessible with Monte
+Carlo and Auto Samples Simulation types. For single runs, the Sample
+option will be disabled and default to ‘Mean’, and Time Slice will
+default to ‘All Periods’.
+
+ 
+
+**NOTE**: The Time Slice drop-down will only be displayed for Studies in
+which the Time Slice object is configured in the PLEXOS desktop.
+
+ 
+
+To access multi-select Option –
+
+ 
+
+1\. Go to a **Solution**
+
+2\. Navigate to the **Grid View**
+
+3\. Select the required Objects and Properties from the Properties Panel
+and click **APPLY**.
+
+4\. For selecting multiple Samples, click the **Sample drop-down**.
+
+5\. Choose the Samples and click **APPLY**.
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/MultiselectSamples.png"
+width="610" height="430" />
+
+ 
+
+**Multi-select  for Time Slice**:
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/Timeslice.png"
+width="616" height="259" />
+
+ 
+
+### Data Grid Solution Comparison
+
+**NOTE**: This feature is available only for **Analytics Tier**
+customers.
+
+ 
+
+The Comparison feature now focuses on comparing the output of multiple
+Solutions. Previously this was limited to view the output only in the BI
+Reports. Now Grid is also available to see the comparison between
+Solutions along with the BI Reports. This also provides the ability to
+select objects and properties within the chosen Solutions, offering you
+the freedom to choose various combinations of Models and Solutions from
+individual Solutions and Simulation Groups for comparison.
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/ComparedData.png"
+width="704" height="337" />
+
+  
+The maximum number of Solutions that can be selected at once is
+**seven**.
+
+ 
+
+**NOTE**:  Please note that to facilitate comparison, all Solutions
+being compared must share common Properties. If no common Properties are
+identified, a message will be displayed on the Properties Panel
+indicating that "there are no properties in common between the selected
+Solutions”.  
+ 
+
+The Solution Panel shows two accordions:
+
+- Individual Solutions for ad-hoc selections and
+- Another for Simulation Groups, ensuring an intuitive and organized
+  interface.
+
+ 
+
+Grid offers a range of Pivot View options, providing a versatile and
+comprehensive approach to data analysis.
+
+ 
+
+Refer the GIF below showing different Pivot View options.
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/PivotViewGif.gif"
+width="780" height="439" />
+
+ 
+
+Learn more about [**Solution Comparison in Data
+Grid**](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Solutions%2FSolution_Comparison_in_Data_Grid.htm).
+
+ 
+
+### Save Desired Map Types and Multiple Output Trend Options with Map Layouts
+
+**NOTE**: This feature is available only for **Analytics Tier**
+customers.
+
+ 
+
+Users can now save their preferred Map settings with the enhanced Map
+Layout option and save maps for the desired Objects and Properties , as
+well as Map Types (such as Dark, Light, Canvas, Satellite , etc.) inside
+the layout.
+
+Additionally, Map Layouts support saving the Output Trend, Aggregation
+Method, and Output Properties in the Timeslider, in addition to
+properties like Period Type, Sample, Phase, and Date Range. This
+refinement ensures that users can precisely retrieve their desired view
+when returning to the Map and apply their saved layout, delivering a
+more personalized and efficient user experience.
+
+- You can find this option under **Solutions -\> Map**
+- Within Map, there is an icon for **Layout**, click on that to see the
+  saved Layouts and ‘Save As’ option to save your Layout.
+
+ 
+
+To get quick sneak peak, follow the graphical representation below:
+
+ 
+
+**Step 1: Saving the Layout**
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/SaveMaplayout1.gif"
+width="649" height="366" />
+
+ 
+
+**Step 2: Applying the Saved Map Layout to see the previously applied
+changes in the Map  are same**
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/AppliedMaplayout.gif"
+width="649" height="366" />
+
+ 
+
+Learn more about [**Maps in PLEXOS
+Cloud**](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Solutions%2FUsing_Maps.htm&rhsearch=coud%20integrated%20desktop)
+
+ 
+
+### New Tab for Induced Flow and Highlighted Nodes now visible under Congestion Insights
+
+**NOTE**: This feature is available only for **Analytics Tier**
+customers.
+
+The usability of the Congestion Insights user interface has been
+enhanced to enable users to observe congestion insights into the factors
+that contribute to it.
+
+Allowing users to put strategies into place to reduce congestion,
+optimize resource allocation, and enhance overall efficiency in the
+system or area that is affected.
+
+Congestion Insights involves the identification and analysis of traffic
+or system congestion, aiming to understand the underlying factors
+contributing to it. This analysis may encompass various aspects, such as
+identifying bottlenecks, understanding peak usage times, and recognizing
+patterns that lead to congestion.
+
+ 
+
+**New UI :**
+
+ 
+
+- A new tab is added to see the Induced Flow.
+- The improved Congestion Insights panel also highlights the Congestion
+  name as a tag along with the Node name.
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/CongestionNewOldUI.png"
+width="737" height="442" />
+
+- By clicking on a Node From label, you can see the Node Flow, Node
+  Generation and Node Congestion Charge Decomposition.
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/NodeFrom.png"
+width="733" height="534" />
+
+ 
+
+Learn more about  [**Congestion Insights in PLEXOS
+Cloud**](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Solutions%2FCongestion_Analysis_in_PLEXOS_Cloud.htm&rhsearch=coud%20integrated%20desktop).
+
+ 
+
+ 
+
+## BI Analytics
+
+### Save BI Report Filters, Sorting and More for fast reuse with Bookmarks
+
+**NOTE**: This feature is available only for **Analytics Tier**
+customers.
+
+You can now save common filters, sorting, and other settings in BI
+Reports while they are in View mode, allowing you to make it easy for
+users to apply those settings when using the BI Report. This feature is
+known as Bookmarks , can return crucial insights quickly by saving
+specific views or states of a BI Report, instead of manually adjusting
+filters, sorting, or applying other settings each time.
+
+All users having access to the BI Report, which includes saved Bookmarks
+for it, can utilize the Bookmark feature.
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/BookmarkIcon.png"
+width="761" height="391" />
+
+ 
+
+Learn more about [**Bookmarks in BI
+Analytics**](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Reports%2FHow_BI_Analytics_Dashboard_Enhances_the_Reporting_Experience.htm&rhsearch=congestion).
+
+## Model Execution
+
+### More Granular Calculation of Compute Credits when Running Simulations
+
+**NOTE**: This feature is specifically applicable to customers utilizing
+the Usage-Based, for both the **Simulate** and **Analytics Tiers**.
+
+ 
+
+We have enhanced our existing credit calculation with a new more
+granular approach. The previous logic calculated credits in whole hours.
+Meaning a Simulation that ran for 20 minutes and one that ran for 65
+minutes would round up to the nearest whole hour.
+
+The new approach has a 15-minute minimum and then counts in 5-minute
+increments for the rest of the simulation. This provides a much more
+granular approach to credit calculation for small and large models
+alike. The Simulations page, KPIs, and email notifications will now show
+the consumed Compute Credits values in decimal format (two decimal
+points always- 2.00 to 4.95, etc.)
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/CreditUsage.png"
+width="812" height="302" />
+
+ 
+
+Learn more about **[Sub Hourly Credit
+Calculation](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FSub_Hourly_Credit_Calculation_in_PLEXOS_Cloud.htm&rhsearch=coud%20integrated%20desktop)**
+[**in PLEXOS
+Cloud**](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FSub_Hourly_Credit_Calculation_in_PLEXOS_Cloud.htm&rhsearch=coud%20integrated%20desktop).
+
+ 
+
+### Email notification for longer-running Simulations
+
+**NOTE**: This feature is available for both **Simulate** and
+**Analytics** **Tiers** customers.
+
+ 
+
+An email notification will be sent to the user for Simulations running
+for over 24 hours. They will be notified every 24 hours. This will help
+them analyze their credit usage and decide whether to continue with the
+running Simulation or cancel it. A notification with a link to the
+Simulation Management Page will be sent to the user who triggered the
+Simulation .
+
+An example of the notification email is shown below:
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/NotificationEmail.png"
+width="476" height="530" />
+
+ 
+
+### Clickable Model Names to Open the Simulation in Various States
+
+**NOTE**: This feature is available for both **Simulate** and
+**Analytics Tiers** customers.
+
+ 
+
+The Simulation Monitoring Dashboard enables you to monitor real-time
+progress updates, including status, key metrics, and logs for ongoing
+Simulations.
+
+Now you can access this page from the **Simulations tab** in PLEXOS
+Cloud by clicking on the Model names (highlighted in blue) for any In
+Progress and Completed Simulation.
+
+For In-Progress Simulations, now you can open the Simulation Monitoring
+Dashboard by clicking on a Model name in the Simulations grid. The
+dashboard opens in a seperate tab gives a real-time overview of the
+ongoing Simulation, showing the progress percentage, estimated time
+remaining, and other relevant information including the full Log.
+
+ 
+
+Below GIF shows how to open the Dashboard for In-Progress Simulations.
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/SimDashboardInProgress.gif"
+width="689" height="388" />
+
+For Completed Simulations, clicking the Model name redirects to the
+Solutions page for that Solution as shown in the below image:
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/SimDashboardCompleted.png"
+width="705" height="217" />
+
+ 
+
+Upon clicking the failed Simulations, a link is provided in the Action
+Menu that enables you to download the artifacts and view the logs .
+Below are the scenarios depicting the outcomes for click events on Model
+Names of different status:
+
+ 
+
+|  |  |
+|----|----|
+| **Simulation Status  ** | **Outcome** |
+| In-Progress | This will display the Simulation Monitoring Dashboard. |
+| Completed | If the Simulation is complete for that specific Model, clicking on it will display the Solutions page. |
+| Failed | If Simulation has failed and that Model Name is clicked, the Logs page will be displayed  . |
+
+ 
+
+Learn more about **[Simulation Management in PLEXOS
+Cloud](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Simulations%2FSimulation_Management.htm&rhsearch=congestion).**
+
+ 
+
+## Model Building and Editing (Desktop Integration and Excel)
+
+### Excel Add-In: Edit one-to-many Relationships in the Membership Sheets
+
+**NOTE:** This feature is available only for **Analytics Tier**
+customers.
+
+ 
+
+Input Data Editing and Synchronization   is now available for
+Memberships having one-to-many relationships between objects. To support
+this enhancement, a new column “Parent Object” was added to the
+Properties sheet for dynamic Input Properties to identify the Parent of
+the Properties with one-to-many relationships for each Object in the
+Class.
+
+ 
+
+This feature enhances Membership editing by using the alternative data
+table format equivalent to PLEXOS Desktop to synchronize one-to-many
+relationships using Excel Add-In. Additionally, users can also specify
+these one-to-many relationships in the Template Builder.  
+
+ 
+
+Previously, Input Data Synchronisation was available only for
+Memberships having one-to-one relationships between Objects. Now, with
+the introduction of the "Parent Object" column in the Properties sheet,
+users gain the ability to edit one-to-many relationships in the
+Membership sheets of Excel Add-In, which displays Membership data in a
+dedicated worksheet for both Static and Dynamic Properties. 
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/Flamingo/Parent%20Object%20column.png"
+width="324" height="395" />
+
+ 
+
+Learn more about editing one-to-many Relationships for any Memberships
+in the [Microsoft Excel
+Add-In](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm)
+article.
+
+ 
+
+ 
+
+### Excel Add-In: Retain Formula in Cells when Refreshing PLEXOS Data
+
+**NOTE:** This feature is available only for **Analytics Tier**
+customers.
+
+  
+The new Formula Persistence in Excel Add-In ensures that the worksheet
+formula and references to cells and ranges in synchronized worksheets
+are not broken during a page refresh when a user clicks the LOAD button.
+This helps users to define Model Inputs and Datafiles using Excel's
+calculations, Modeling, and Analytics. It enables the utilization of
+outputs from these calculations as inputs or datafiles for their PLEXOS
+Model, creating a seamless and efficient workflow. 
+
+ 
+
+Using worksheets synchronized to Model Solutions, users can create
+reports using Excel’s built-in data analysis tools, such as formulas,
+charts, and PivotTables to generate insights from PLEXOS solutions.
+These can automatically be refreshed when Models are updated and Run
+again.  
+   
+Additionally, the Schema sheet now allows users to specify write-only
+data, calculated in PLEXOS that are to be pushed to the PLEXOS Model and
+prevents accidental deletion of formulas in worksheets that are used to
+determine PLEXOS parameter values. See the GIF shown below for more
+understanding:
+
+ 
+
+ 
+
+ 
+
+ 
+
+## Administration (Simulation Management and Storage Management)
+
+### Unsubscribe Link in Email Notifications Coming from PLEXOS Cloud 
+
+**NOTE:** This applies to both **Simulate** and **Analytics** tier
+customers. 
+
+  
+Users have more options to manage their Email Preferences, ensuring they
+only receive notifications about the areas they consider important.   To
+manage preferences, users can disable specific email notifications they
+no longer wish to receive through the **Username \> Preferences** page.
+They can navigate to this page directly from email notifications from
+PLEXOS Cloud. 
+
+  
+Click on the **Preferences** option provided at the end of the email. 
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/Harrier/Unsubscribe%20Email%20notifications.png"
+width="392" height="416" />
+
+  
+The Preferences page allows user to set their email notification
+preferences for Storage, Credits, and Simulation-related Emails as shown
+below: 
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/Harrier/Email%20Preferences.png"
+width="576" height="281" />
+
+  
+**NOTE:** This action is specific to the Cloud Environment/Tenant that
+you are logged in. If your email is associated with multiple Cloud
+Environments, you will have to set the Preferences separately for those
+accounts.
+
+ 
+
+ 
+
+### Set a Limit on the Maximum Number of Concurrent Cores for Users
+
+**NOTE:** This applies to both **Simulate** and **Analytics** tier
+customers.  
+    
+Tenant Admin can now set the  maximum number of concurrent Cores users
+can leverage within their Tenant. This allows Admins to better manage
+overall usage and sharing of resources within their team. There is a
+default setting for users in the tenant with the ability to override it
+for individual users.
+
+ 
+
+- To manage this setting, navigate to the General tab under **Admin \>
+  Tenant Preferences** page. Enter the new value to be set as default
+  for the specific user in the **“Maximum Concurrent Cores per User”**
+  box and click on the **SAVE** button to apply the changes to your
+  tenant.  
+    
+  <img
+  src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/Harrier/Maximum%20number%20of%20cores.gif"
+  width="733" height="413" />
+- The saved changes apply immediately, and Existing Simulation will
+  continue to Run normally. But any new Simulations will Run as per the
+  new Core limits. When the new Core limit is reached the Run button on
+  the Run Configuration panel is disabled. It is enabled only when the
+  Cores are further available for the user to Run Simulations.
+- To set the maximum number of Concurrent Cores for individual users,
+  the Tenant Admin can use the **Admin \> Users** page and override the
+  number of assigned Cores for that specific user.  
+    
+  <img
+  src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/Harrier/Max%20core%20per%20user.png"
+  width="323" height="499" />
+
+By default, the value is set to the Total licensed Base Cores for the
+tenant, but an Admin can override this by setting any value below the
+total licensed Base Core for Credits based tenant. Click on the **SAVE**
+button to apply the changes to your tenant.    
+ 
+
+Learn more about the [Tenant Preferences
+page.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FTenant_Preferences_Page.htm)
+
+ 
+
+ 
+
+### Manage the Maximum Number of Credits per Month for Users
+
+**NOTE:** This applies to both **Simulate** and **Analytics** tiers
+customers having License Type **“Usage-based”**. 
+
+  
+A Compute Credits Tenant  Admin can set the maximum number of Credits
+that users can use per month. This helps the Tenant Admin prevent
+over-usage of Credits over the contract period.
+
+ 
+
+- To manage this setting, navigate to the **Admin \> Tenant
+  Preferences** page under the General tab. By default, the value is set
+  to the Total Credits purchased for the tenant. But you can enter the
+  desired credit limit value under the **“Monthly Credits limit per
+  User”** box and click on the **SAVE** button to apply the new credit
+  limit.  
+    
+  <img
+  src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/Harrier/Compute%20Credits%20limit%20per%20user%20per%20month.gif"
+  width="748" height="421" />
+- To set the Monthly credit limit for individual users, Admins can use
+  the **Admin \> Users** page and override the Credit limit for that
+  specific user anytime during the month. The new limit will be applied
+  immediately and the user's credit usage to date will be used towards
+  the new limit. 
+
+ 
+
+For example, if their previous Credit limit was 100 and was changed to
+50. So, if they have used 90 to date and try to Run a Simulation, the
+below shown message will appear on the Run Configuration panel:  
+  
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/Harrier/Out%20of%20Credits%20message%20in%20Run%20config%20panel.png"
+width="322" height="321" />
+
+**NOTE:** The message indicating zero credits will not be shown to users
+if their Tenant Admin has enabled the "Trigger Simulation when overall
+Credits is equal to or below zero" checkbox on the **GENERAL \> Tenant
+Preferences** page. When this checkbox is selected, users can Run a
+Simulation even when their Credit balance is at zero. 
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/Harrier/Trigger%20Simulation%20checkbox.png"
+width="388" height="170" />
+
+ 
+
+Learn more about the [Tenant Preferences
+page.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FTenant_Preferences_Page.htm)
+
+ 
+
+ 
+
+## PLEXOS Cloud Marketplace
+
+ 
+
+### View Downloads and Likes for all Content Types in the PLEXOS Cloud Marketplace
+
+Users can now track the engagement with Marketplace content by viewing
+the number of **Likes** and **Downloads** (includes file downloads and
+the number of times content was cloned to a user’s tenant).
+
+The number of likes serves as an indicator for users to assess the
+content's level of interest. A Thumbs Up button is available for users
+to express their appreciation for the content.
+
+Furthermore, clicking the **Download/Clone** icon allows users to either
+download the Content (such as tools or templates) or copy it to their
+tenant (such as BI Reports, Playbooks, etc.).
+
+Each click on the **Download** or **Clone** action on the Content
+increments the download counter by one.
+
+ 
+
+**NOTE**: User or tenant details are not shared with the Content owner
+when they like or download the content, ensuring privacy and
+confidentiality.
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/DownloadClone.png"
+width="508" height="632" />
+
+ 
+
+Learn more about **[PLEXOS Cloud
+Marketplace](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Marketplace%2FPLEXOS_Cloud_Marketplace.htm&rhsearch=congestion).**
+
+###  
+
+### Advanced Sorting options in the Marketplace
+
+  
+The availability of Sorting options in the Marketplace Content brings
+enhanced functionality and convenience to users, offering a more
+streamlined and efficient browsing experience. Here's a detailed
+breakdown on these options:
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/SortingOptions.png"
+style="border-style: solid;" width="457" height="323" />
+
+  
+**Sorting Options**:
+
+ 
+
+- **A -\> Z and Z -\> A**: These options allow users to arrange content
+  alphabetically, either in ascending (A -\> Z) or descending (Z -\> A)
+  order, making it easier to locate specific items quickly.
+- **Oldest**: Users can choose to sort content by the oldest items when
+  it was uploaded.
+- **Likes**: Sorting by number of likes enables users to discover
+  popular and well-received content, facilitating the identification of
+  high-quality items based on community preferences.
+- **Most Downloaded/Cloned**: This option allows users to sort content
+  based on download or clone counts, helping them find materials that
+  have been widely accessed by others.
+
+ 
+
+Learn more about **[PLEXOS Cloud
+Marketplace](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Marketplace%2FPLEXOS_Cloud_Marketplace.htm&rhsearch=congestion).**
+
+## Integration and Automation- CLI/API
+
+### Command to Reset a Local Study
+
+**NOTE:** This applies to both **Simulate** and **Analytics** tier
+customers.
+
+  
+With just one command, users can now quickly reset a Study on their
+local computer and clone the most recent study version from the Cloud.
+Refer below for the command syntax:
+
+ 
+
+- **study reset --studyId {uniqueStudyID}**
+
+ 
+
+This provides a more organized and effective way to reset a local folder
+in the event of Study synchronization issues. Additionally, this
+eliminates the need for users to execute two separate commands for
+deleting and fetching the latest study version from the Cloud.
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/Flamingo/CLI%20Reset%20Command.png"
+width="757" height="371" />
+
+ 
+
+ 
+
+## Additional Improvements and Bug Fixes
+
+1.  **Activity History for BI Reports**: The Activity History Panel on
+    the Study Overview page now shows all the activities for BI
+    Analytics. It now displays BI Analytics-related events such as BI
+    Reports added or removed.
+      
+2.  **Increased the Maximum Number of Solutions to compare in BI
+    Analytics**: The number of Solutions to compare in BI has increased
+    to 10.
+      
+3.  **Enhanced Timeslider to preserve Date Consistency in Output Trend
+    Adjustments**: On the **Solutions -\> Output Data Grid** page, the
+    Timeslider option in the Output trend has been improved to maintain
+    the dates unchanged when users adjust the period on the Output trend
+    chart. The ‘From’ and ‘To’ dates will remain unaffected. Due to this
+    change now, users can select or change the dates at their
+    convenience.
+      
+4.  **Option to choose Satellite as Map Types**: Support for selecting
+    ‘**Satellite** as Map types is now available. This option is
+    accessible within the Map display settings under **Solutions** tab,
+    providing support for selecting Satellite as the preferred map type.
+
+ 
+
+ 
+
+## Known Issues
+
+**Download Artifacts:** If a user downloads a zip-compressed Solution
+with a file size of more than 1 GB (Gigabyte) from the Solutions or
+Simulations page of the PLEXOS Cloud, the downloaded file may appear
+corrupted due to an incomplete download of the Solution.
+
+  
+We recommend using Cloud Integrated PLEXOS Desktop to download and open
+the Solution file by clicking on the icon shown in the image below:
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/Known%20Issues_Desktop%20Download%20Solution%20icon.png"
+width="1105" height="439" />
+
+ 
+
+-OR-
+
+  
+Use the CLI command below to download the Solution file:
+
+  
+     **plexos-cloud  solution files download --solutionId
+--outputDirectory –file**
+
+ 
+
+<img
+src="../../assets/images/RN_2024/Jan%202024%20Release%20SS/Known%20Issues_Download%20Solution%20using%20CLI.png"
+width="887" height="355" />
+
+ 
+
+ 
+
+**Cloud Burst Feature Notice:** We have identified some issues with the
+existing Cloud Burst feature. Our team is actively working on a
+solution, The resolution will be deployed shortly. If you face any
+issues with the Cloud Burst usage, kindly reach out to our [Support
+team](https://www.energyexemplar.com/support/). They will assist you in
+enabling the feature and guide you through the process. We appreciate
+your understanding and patience as we work to resolve this issue.
+
+ 

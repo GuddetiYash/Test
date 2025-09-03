@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="generator" content="Adobe RoboHelp 2022" />
+  <title>September 2024 Release Notes</title>
+  <meta name="topic-status" content="Draft" />
+  <link rel="stylesheet" type="text/css" href="../../assets/css/default.css" />
+  <meta name="rh-authors" content="Nageshwar, Pankaj" />
+  <meta name="rh-index-keywords" content="Jan 2024 Release,January 2024 Release Notes" />
+  <meta name="topic-comment" content="This article includes details about the September 24 Release changes." />
+<meta name="robots" content="noindex, nofollow" /></head>
+<body onload="displayLastModifiedDate()">
+  <p style="color: white; font-size:10px; text-align: right;">Last updated on: <span data-field="date" data-format="MMMM DD, YYYY" style="color: white; font-size: 10px;">October 09, 2024</span></p>
+  <h1>September 2024 Release Notes</h1>
+  <h1>Highlights of the September 2024 Release:</h1>
+  <p><a href="#1one">Solution Output Analysis (Map, Grid, and Solution Reports)</a></p>
+  <ol class="Decimal">
+    <li>Save Effort and Discover More with Extended PLEXOS Intelligence Capabilities</li>
+    <li>Effective Analysis with Intuitive Titles and Flexible Chart Options on the Grid tab</li>
+    <li>Optimized Property Panel for Easy Property Navigation on the Grid tab</li>
+  </ol>
+  <p> </p>
+  <p><a href="#2two">Model Execution</a></p>
+  <ol class="Decimal" start="4">
+    <li>Planning Distribution Now Only Supports Yearly Split</li>
+  </ol>
+  <p> </p>
+  <p><a href="#3three">Administration (Simulation Management and Storage Management)</a></p>
+  <ol class="Decimal" start="5">
+    <li>Enhanced License Usage Tracking within Central License Manager</li>
+  </ol>
+  <p> </p>
+  <p><a href="#4four">Marketplace</a></p>
+  <ol class="Decimal" start="6">
+    <li>Easily Identify Marketplace-Copied Playbooks with Marketplace Label and Icon </li>
+    <li>Efficiently Manage and Identify Layouts and Reports from the Marketplace</li>
+  </ol>
+  <p> </p>
+  <p><a href="#5five">User Announcements</a></p>
+  <ol class="Decimal" start="8">
+    <li>Retirement of Parquet v1 (Legacy v1) Solution Output Schema</li>
+  </ol>
+  <p> </p>
+  <p><a href="#6six">Additional Improvements and Bug Fixes</a></p>
+  <ol class="Decimal" start="9">
+    <li>Detailed Statistical Analysis with New Columns in Parquet Files</li>
+  </ol>
+  <p> </p>
+  <p><a href="#7seven">Known Issues</a></p>
+  <ol class="Decimal" start="10">
+    <li>Missing runstats.json File in Command Line Interface (CLI) </li>
+  </ol>
+  <hr />
+  <h2 id="1one">Solution Output Analysis (Map, Grid and Solution Reports)</h2>
+  <h3>[1] Save Effort and Discover More with Extended PLEXOS Intelligence Capabilities</h3>
+  <p>In the August 2024 Release, we introduced the <strong>PLEXOS Intelligence [Beta]</strong> feature, an innovative AI assistant that guides you through your Solutions. It allows you to interact with your Solutions by asking questions and identifying key areas for further exploration. <br />
+     <br />
+    In this release, we have extended the PLEXOS Intelligence capabilities to improve your user experience and provide greater access to information. </p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>General Questions and Answers Support:</strong> PLEXOS Intelligence now supports a broader range of queries, allowing you to ask general questions related to the PLEXOS platform. This enhancement extends beyond Solution-specific queries, enabling you to obtain information on any general topics such as: 
+      <ul>
+        <li>How to Run a Model? </li>
+        <li>How to select a Gurobi Tuner in PLEXOS Cloud? </li>
+        <li>What is the Parquet File Format?  </li>
+        <li>What is a Shadow Price Property? </li>
+      </ul>
+      <p>This enhancement provides you with a more versatile and comprehensive resource, improving accessibility to key concepts and facilitating a deeper understanding of the PLEXOS platform.<br />
+        <br />
+        <img height="465" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Woodpeckers/General Questions.png" width="973" />
+      </p>
+    </li>
+  </ul>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Integrated Help Center Documentation Links: </strong>When you ask any general questions related to the PLEXOS platform, PLEXOS Intelligence provides answers that include direct links to the relevant Help Center documentation.  <br />
+      <br />
+      This integration ensures that you have immediate access to detailed resources, enabling you to explore topics more thoroughly and independently to improve your overall PLEXOS experience.   
+    </li>
+    <br />
+    <li><strong>Congestion Analysis Query Support:</strong> PLEXOS Intelligence now also supports questions related to the Congestion Analysis. You can now inquire about Congestion details for specific dates and times, such as: 
+      <ul>
+        <li> Provide the Congestion status for line X at X time on X date. </li>
+        <li> Information on top 5 lines by hours Congested.</li>
+        <li>Shadow Prices for particular lines and other Congestion-related queries. </li>
+      </ul>
+      <p>This enhancement allows you to quickly retrieve critical Congestion Analysis data, streamlining workflows and enabling more informed decision-making.  <br />
+        <br />
+        <strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE:</strong> </strong> To receive answers related to Congestion Analysis, ensure that you Run the Model with Congestion Analysis enabled.  <br />
+        <br />
+        <img height="524" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Woodpeckers/Congestion Questions.png" width="973" />
+      </p>
+    </li>
+  </ul>
+  <p> </p>
+  <p>Learn more about PLEXOS Intelligence in the detailed <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Solutions%2FPLEXOS_Intelligence.htm">PLEXOS Intelligence [Beta]</a> help article. </p>
+  <p> </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" width="17" /></strong><strong>NOTE:</strong> This applies to <strong>Analytics </strong>Tier customers only.              </p>
+  <hr />
+  <h3>[2] Effective Analysis with Intuitive Titles and Flexible Chart Options on the Grid tab</h3>
+  <p>The Charting feature on the Grid tab under the Solutions page is now enhanced to improve your user experience and facilitate more effective data analysis. </p>
+  <p>The following are the new enhancements to the Charting feature under the Grid tab:</p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Improved Navigation with Output and Chart Settings Differentiation: </strong>The Grid tab is now enhanced to clearly differentiate the Output Settings and Chart Settings for easier navigation. The Output Settings allow you to select the Period type, Phase, and timeline for your data, while the Chart Settings allow you to control the chart itself by selecting the Primary and Secondary Axis points, Chart types, and more.
+      <p>This enhancement simplifies navigation, ensuring you can easily configure and distinguish between data settings and chart visualizations, leading to a more intuitive and efficient workflow.<br />
+        <br />
+        <img height="491" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Kingfisher/Output Settings &amp; Chart Settings.png" width="984" />
+      </p>
+    </li>
+  </ul>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Intuitive Chart Titles: </strong>The Chart title is now enhanced to reflect the selected Period type from the Output Settings and the chosen Primary Axis Properties from the Chart Settings. For instance, when you select &quot;Generation&quot; as the Primary Axis property and &quot;Interval&quot; as the Period type, the Chart title displays &quot;Generation by Interval.&quot;  <br />
+      <br />
+      This enhancement provides immediate context to your charts, allowing you to quickly grasp the data for better analysis.<br />
+      <br />
+      <img height="493" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Kingfisher/Chart Title.png" width="981" />
+    </li>
+  </ul>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Explore New Chart Types: </strong>The Charting feature now includes new Chart types for both the Primary and Secondary Axes. These include different stacked Charts for Lines, Bars, and Areas that display multiple data series stacked on top of one another. This is particularly useful for visualizing how various segments add up to the total, helping in tracking changes and identifying underlying patterns. <br />
+      <br />
+      Refer to the following GIF that represents the different Chart Types: <br />
+      <br />
+      <img height="493" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Kingfisher/Chart Types.gif" width="981" />
+    </li>
+  </ul>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Time Series and Duration Curve Data Types: </strong>Introduced new Data types in Chart Settings for Time Series and Duration Curve. These data types are crucial in charting for providing insights into time-dependent behavior and the distribution of values, enabling better decision-making and strategic planning. <br />
+      <br />
+      Refer to the following GIF that represents the different Data Types: <br />
+      <br />
+      <img height="493" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Kingfisher/Data Types.gif" width="981" />
+    </li>
+  </ul>
+  <p> </p>
+  <p>Learn more about these changes in the detailed <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FOutput_Data_Grid_Page.htm">Output Data Grid Tab</a> help article. <br />
+     </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong> </strong>This applies to <strong>Analytics </strong>tier customers only. </p>
+  <hr />
+  <h3>[3] Optimized Property Panel for Easy Property Navigation on the Grid tab</h3>
+  <p>The <strong>Properties </strong>panel on the <strong>Grid </strong>tab under the <strong>Solutions </strong>page now features a more organized layout, separating the class group properties from the membership output properties. For example, as shown in the screenshot below, the Generator Class now displays distinct parent class properties for <strong>Generators</strong> and membership output properties for <strong>Generator.Fuels,</strong> allowing you to view the generation by fuel more easily. </p>
+  <p> </p>
+  <p>This improved structure helps you quickly locate and manage relevant properties, streamlining your workflow and enabling more precise analysis of the Solution Output. </p>
+  <p><br />
+    <img height="493" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Kingfisher/Membership Output Properties - Latest.png" width="981" />
+  </p>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong> </strong>This applies to <strong>Analytics </strong>tier customers only. </p>
+  <hr />
+  <h2 id="2two">Model Execution</h2>
+  <h3>[4] Planning Distribution Now Only Supports Yearly Split</h3>
+  <p>The Planning Distribution Method now only supports the <strong>Year </strong>Horizon Unit, and until other intervals are supported, the   <strong>Day, Month, </strong>and<strong> Week</strong> Horizon Units will not be available. <br />
+      <br />
+    The Planning Distribution Method is part of the Distributed Run Type and allows you to split the Planning Horizon of the Model using Horizon Units such as Years. For example, if the Planning Horizon for a model is set to 10 years, and you Run the Model with the<strong> Horizon Units</strong> set to <strong>Year</strong> and request <strong>2 Number of Divisions, </strong>then each Virtual Machine will Run for five years. </p>
+  <p> </p>
+  <p>You can access the Planning Distribution Method from the <strong>Run Configuration Panel &gt; Custom Run Configuration </strong>under <strong>Distributed </strong>Run Type. </p>
+  <p> </p>
+  <p>Refer to the screenshot below to see how to use the Planning Distribution Method: </p>
+  <p><br />
+    <img height="493" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Thunderbird/Planning Distribution Method - New.png" width="981" />
+  </p>
+  <p> </p>
+  <p><strong><strong></strong></strong><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong></strong>This applies to both <strong>Simulate </strong>and <strong>Analytics</strong> tier customers.</p>
+  <p> </p>
+  <hr />
+  <h2 id="3three">Administration (Simulation Management and Storage Management)</h2>
+  <h3>[5] Enhanced License Usage Tracking within the Central License Manager</h3>
+  <p>A new <strong>Usage </strong>page is now available in the Central License Manager, empowering Tenant Admins with comprehensive visibility and control over license usage across their organization.</p>
+  <p> </p>
+  <p>The Usage page helps Tenant Admins with the following benefits:</p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Improved License Management: </strong>Gain precise control over license allocations, ensuring all users are properly licensed and renewals are managed proactively.</li>
+    <br />
+    <li><strong>Enhanced Compliance and Reporting:</strong> Comprehensive Data Export for License Analysis in CSV and Excel Formats. The <strong>Data Download</strong> feature in Central License Management (CLM) allows users to extract licensing data into CSV or Excel format for further analysis. It enhances the ability to efficiently analyze, track, and report on license management.<br />
+      <br />
+      <img height="212" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Sarus/Download icon.png" width="785" />
+    </li>
+    <br />
+    <li><strong>Time-Saving and Efficient Monitoring: </strong>With advanced filtering and export options, tracking license usage has never been simpler. This helps you focus on what matters most and optimize your operations.<br />
+      <br />
+      <img height="343" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Sarus/Usage tab_Homeview.png" width="791" />
+    </li>
+    <br />
+    <li><strong>Advanced Filtering Options: </strong>The Usage page includes robust date filtering capabilities to enhance usability. You can easily filter license data for the last 7 days, 30 days, or 90 days or specify a customizable date range to meet your specific reporting needs.</li>
+    <br />
+    <li><strong>Exportable Licensing History:</strong> The Usage page allows you to download the full history of license issuances for better record-keeping and external reporting. Click on the Download icon at the top right corner of the screen in either CSV or Excel format. This feature simplifies generating audit trails and ensures you always have access to critical data.</li>
+  </ul>
+  <p> </p>
+  <p>Learn more about the Usage page in the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FCentral_License_Manager_(CLM).htm">Central License Manager.</a><br />
+     </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong></strong>This applies to all <strong>Central License Manager</strong> customers.</p>
+  <hr />
+  <h2 id="4four">Marketplace</h2>
+  <h3>[6] Easily Identify Marketplace-Copied Playbooks with Marketplace Label and Icon</h3>
+  <p>The Marketplace-copied Playbooks now include a <strong>Source - Marketplace</strong> label and icon, making it easier to identify Studies and their associated Solutions that originate from the Marketplace. This enhancement improves clarity and streamlines the identification of content originating from the Marketplace.</p>
+  <p> </p>
+  <p>Refer to the following new enhancements where you can view the Marketplace label or icon: </p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Overview Page: </strong>The &quot;Created by&quot; section on the Overview page now displays a <strong>Source - Marketplace </strong>label when a Study is copied from the Marketplace. This allows for quick identification of Studies originating from the Marketplace.
+      <p> </p>
+      <img height="493" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Kestrels/Overview Page.png" width="981" />
+    </li>
+    <br />
+    <li><strong>Data Page:</strong> On the Data page, the <strong>Marketplace icon </strong>is visible for the<strong> Initial Commit</strong> if the Study is copied from the Marketplace. However, for later version commits, the Marketplace icon will not appear, ensuring that only the initial version is marked as Marketplace-originated. 
+      <p> </p>
+      <img height="493" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Kestrels/Data Page.png" width="981" />
+    </li>
+    <br />
+    <li><strong>Solutions Page:</strong> The <strong>Source - Marketplace </strong>label is added to the initial Solution of the copied Study on the Solution card, helping you easily identify and manage Marketplace-based Solutions for better organization.
+      <p> </p>
+      <img height="493" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Kestrels/Solutions Page.png" style="cursor: nwse-resize;" width="981" />
+    </li>
+  </ul>
+  <p> </p>
+  <p><strong><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong></strong> This applies to both <strong>Simulate</strong> and <strong>Analytics </strong>tier customers.</p>
+  <hr />
+  <h3>[7] Efficiently Manage and Identify Layouts and Reports from the Marketplace</h3>
+  <p><strong></strong></p>
+  <p>The <strong>Layouts </strong>section on the Map and the Grid tab within the Solutions page now includes new <strong>Study Layouts</strong> and <strong>All Layouts </strong>dropdowns. These dropdowns allow you to quickly locate and access layouts specific to the Playbooks copied from the Marketplace or any other relevant layouts, providing better organization and easier access to your layouts. </p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Study Layouts: </strong>When you copy a Playbook from the Marketplace, this dropdown will automatically populate with the layouts associated explicitly with that Playbook. This ensures you can quickly and easily find the layouts you need for your Studies. Additionally, the <strong>Source </strong>label is added to indicate the origin of the layouts:
+      <ul>
+        <li><strong>Source - Marketplace:</strong> Indicates that the layout comes from the Marketplace. </li>
+        <li><strong>Source - Others: </strong>Indicates all other user-created layouts other than Marketplace. </li>
+      </ul>
+    </li>
+    <br />
+    <li><strong>All Layouts: </strong>This dropdown lists all the layouts you’ve created across all your Studies, including the Study Layouts, giving you a comprehensive view of all available options. The <strong>Source </strong>label is also added here, marking the appropriate origin of the layouts.<br />
+      <br />
+      <img height="493" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Kestrels/Study Layouts &amp; All Layouts - New.png" style="cursor: nwse-resize;" width="981" />
+    </li>
+  </ul>
+  <p> </p>
+  <p>Similarly, the <strong>Reports </strong>and <strong>BI Reports</strong> tab now include a new<strong> Study Reports </strong>dropdown. This dropdown allows you to easily find and use the Reports associated with Playbooks copied from the Marketplace, streamlining report management and enhancing overall efficiency. </p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong></strong>
+      <p><strong>Study Reports: </strong>When you copy a Playbook from the Marketplace, this dropdown will automatically include both the Reports from the copied Playbook and study-specific Reports that are logically relevant for analysis. This ensures immediate access to the Reports you need for effective decision-making. Additionally, the <strong>Source </strong>label is added to indicate the origin of the reports: </p>
+      <ul>
+        <li><strong>Source - Marketplace: </strong> Indicates that the report comes from the Marketplace </li>
+        <li><strong>Source - Others:</strong> Indicates all other user-created reports other than Marketplace.</li>
+      </ul>
+      <p> </p>
+      <p><img height="454" src="../../assets/images/RN_2024/Sept 2024 Release SS/Team Kestrels/Study Reports.png" width="980" /></p>
+    </li>
+  </ul>
+  <p> </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE 1: </strong>If there are no associated Study Layouts or Reports, the respective dropdowns will not display any content.  <br />
+     </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE 2: </strong>This applies to both <strong>Simulate</strong> and <strong>Analytics </strong>tier customers.</p>
+  <hr />
+  <h2 id="5five">User Announcements</h2>
+  <h3>[8] Retirement of Parquet v1 (Legacy v1) Solution Output Schema</h3>
+  <p><span>The Parquet file format&#39;s Legacy (v1) schema will be deprecated and removed from use. You can still select the Legacy (v1) schema from the Run Configuration panel until 30 September 2024.</span> After this date, it will only be accessible via CLI until 30 October 2024. All Simulation Runs, regardless of the method used (CLI, API, or Run Configuration), will default to the Parquet v2 format. The Parquet Version 2 (v2) schema, launched in October 2023, is a newer and more efficient version of the Parquet file format. It is now the default choice for all Simulation Runs, offering improved data storage and retrieval capabilities. </p>
+  <p> </p>
+  <p>This transition from the v1 schema to the v2 schema is designed to reduce file sizes through enhanced compression techniques. </p>
+  <p> </p>
+  <p>Additionally, if you Run a Model via CLI without specifying the Parquet Version, the system will automatically select the default Parquet (v2) schema for that Run. Parquet v1 (Legacy v1) can still be used via CLI until October 30, 2024, by specifying the Parquet Version in the CLI. After the October 2024 release, all Runs initiated through any mechanism, including CLI and API, will default to the Parquet Version 2 Solution Output schema. </p>
+  <p> </p>
+  <p>Refer to the following screenshot for the Legacy (v1) schema option <strong>[Now Removed]</strong></p>
+  <p> </p>
+  <p><strong> <img height="454" src="../../assets/images/RN_2024/Aug 2024 Release SS/Team Thunderbird/Legacy V1 Schema.png" width="980" /></strong><br />
+     </p>
+  <p>Learn more about the Parquet file format in the<a href="../../CLI/Parquet_V2_Overview.htm"> Parquet V2 Overview</a> article.     </p>
+  <p> </p>
+  <p><strong><img height="12" src="../../assets/images/5 Minute Credit Calculation Mehod/Pin 3.png" style="cursor: nesw-resize;" width="17" /></strong><strong>NOTE: </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>tier customers.  </p>
+  <hr />
+  <h2 id="6six">Additional Improvements and Bug Fixes</h2>
+  <h3>[9] Detailed Statistical Analysis with New Columns in Parquet Files</h3>
+  <p>The Solutions’ files, such as the Aggregated_series within the SQLite database and the AggregatedSeries.parquet file, are now enhanced to include the following additional statistical columns alongside the previously existing columns (such as SERIESID, SUM, MIN, MAX, VALUECOUNT): </p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Median: </strong>Provides the middle value in your data set, offering a robust measure of central tendency that is less affected by outliers. </li>
+    <li><strong>First Quartile: </strong>Marks the 25th percentile, helping to understand the lower range of your data distribution. </li>
+    <li><strong>Third Quartile: </strong>Marks the 75th percentile, giving insights into the upper range of your data distribution. </li>
+    <li><strong>Mode:</strong> Identifies the most frequently occurring value in your data set, useful for understanding common trends. </li>
+    <li><strong>Standard Deviation:</strong> Measures the dispersion or variability of your data, indicating how much variation exists from the average. </li>
+  </ul>
+  <p> </p>
+  <p>These new columns allow for a more detailed statistical analysis of your Solutions. This enables you to better understand data distribution, variability, and trends, making it easier to derive meaningful insights. </p>
+  <hr />
+  <h2 id="7seven">Known Issues</h2>
+  <h3>[10] Missing runstats.json File in Command Line Interface (CLI)</h3>
+  <p>When downloading LogDiagnostic files after enqueuing a simulation via CLI, the <strong>runstats.json</strong> file is missing, while other files like <strong>summfile.csv, stepfile.csv, </strong>and<strong> iterfile.csv </strong>are successfully downloaded.<br />
+     <br />
+    This is a known issue and will be resolved in the upcoming October 2024 release.</p>
+  <p> </p>
+</body>
+</html>

@@ -1,0 +1,272 @@
+# August 2021 Release Notes
+
+### In this article:
+
+- [Temporarily disabled features](#0tempd)
+- [Cloud Bridge versioning enhancements](#0cbversion)
+- [Cloud Bridge proxy authentication](#0cbproxy)
+- [AI-based Simulation Configuration recommendations](#3run)
+- [Email preferences](#1email)
+- [Simulation management](#2sim)
+- [Saved filters for Monte Carlo chart analysis](#4saved)
+- [Improved solution cards](#5solution)
+- [Output trend chart labels](#6chart)
+- [Solution output data grid enhancements](#7solution)
+- [Map style options](#8map)
+- [Output data in the object inspector](#9output)
+- [API enhancements](#10api)
+
+ 
+
+<div id="0tempd" class="note">
+
+### Temporarily disabled features
+
+The August release contains significant improvements to how Cloud Bridge
+and PLEXOS Cloud manage changes to studies. Due to these changes, there
+are two features that are currently disabled.
+
+ 
+
+- Editing input values on an object in PLEXOS Cloud
+- Congestion analysis (Analyze Congestion)
+
+ 
+
+To allow our teams time to fully implement related changes to PLEXOS
+Cloud, we disabled these features temporarily. We will enable them in an
+upcoming release.
+
+</div>
+
+ 
+
+## Cloud Bridge versioning enhancements
+
+Cloud Bridge now has versioning architecture that improves the ability
+to detect changes made on PLEXOS desktop and upload them to PLEXOS
+Cloud.
+
+ 
+
+## Cloud Bridge proxy authentication
+
+Cloud Bridge now supports proxy authentication.
+
+ 
+
+## AI-based Simulation Configuration recommendations
+
+During simulation configuration, PLEXOS Cloud will now recommend
+settings based on previous successful runs. The simulation
+recommendation is found in Run Configuration under **Models \>\> Run**.
+
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/Recommendation.jpg"
+style="margin-top: 5px;border-left-style: solid;border-top-style: solid;border-right-style: solid;border-bottom-style: solid"
+width="600" />  
+ 
+
+## Email preferences
+
+You can now choose to receive email notifications when your active
+simulations reach certain statuses and when the publish to reports
+process completes for a solution.
+
+To access Preferences, go to **\[User name\] \>\> User Preferences**.
+
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/User_Pref.jpg"
+style="margin-top: 4px; border-style: solid;" width="600" />  
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/User_Pref_2.jpg"
+style="border-style: solid;" width="600" />  
+ 
+
+## Simulation management
+
+To distinguish between administrative and individual user simulation
+management, simulation management in Administration options is now
+called “Admin Simulation Management”. Admin Simulation Management shows
+all simulations for an organization, while Simulation Management shows
+only a user’s own simulations.
+
+### Admin Simulation Management
+
+\[Username\] \>\> Administration \>\> Admin Simulation Management
+
+ 
+
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/Administration.jpg"
+style="border-style: solid;" width="600" />  
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/Admin%20Run%20Man.jpg"
+style="border-style: solid;" width="600" />  
+ 
+
+### Simulation Management
+
+We renamed "Run Management" to "Simulation Management".
+
+ 
+
+\[Username\] \>\> Simulation Management
+
+ 
+
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/Sim%20Man.jpg"
+style="border-left-style: solid;border-top-style: solid;border-right-style: solid;border-bottom-style: solid"
+width="600" />  
+ 
+
+We added the following functionality to the Simulation Management page:
+
+- **Refresh button** – Updates the data cards and table with most recent
+  data
+- **Simulation tags column** – Shows tags associated with each run to
+  improve filtering of table data
+- **Simulation messages dialog** – Click to open a dialog that shows all
+  messages logged for the simulation
+- **Hide columns menu** – Click to open a menu to hide/show which tags
+  are visible
+- **Current Core Usage card** – Shows total cores currently in use out
+  of the total available cores
+- **Time zone support** - Added Support for time zones in Run Management
+  filters
+
+Also, settings and preferences in Simulation Management now persist when
+you leave the page and return.
+
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/Sim_Management.jpg"
+style="margin-top: 5px;border-left-style: solid;border-top-style: solid;border-right-style: solid;border-bottom-style: solid"
+width="700" />  
+  
+ 
+
+## Monte Carlo Chart Analysis
+
+### Saved Filters
+
+You can now save filters for future use in the Advanced Filters section
+of the Monte Carlo Chart Analysis page.
+
+ 
+
+To get to chart analysis, select a successful Monte Carlo solution, then
+click the Chart Analysis icon in the top right of Insights.
+
+ 
+
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/Chart_Analy_Icon.jpg"
+style="margin-top: 6px; border-style: solid;" width="500" />
+
+To save a filter, on the Chart Analysis screen, open the Advanced
+Filters section and set your filter settings. Then click Save Filter.
+Your saved filters will appear under Saved Filters in the Advanced
+Filters section.
+
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/Chart_Advanced_Filters.jpg"
+style="margin-top: 7px; border-style: solid;" width="600" />  
+ 
+
+## Solutions
+
+### Improved solution cards
+
+Solution cards for in-progress simulations now automatically refresh
+every five seconds and show the following information:
+
+- Status symbol. Learn more about simulation statuses
+  <a href="/articles/KB_Article/Solution-status-descriptions-PLEXOS-Cloud"
+  target="_blank">here</a>.
+- Date and time simulation was triggered
+- Triggered by
+- Configuration settings
+- Engine
+- Solver
+- Artifacts to view and download, including solutions files and
+  simulation logs
+- Real time engine logs
+
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/Solution%20Card.jpg"
+style="margin-top: 8px;border-left-style: solid;border-top-style: solid;border-right-style: solid;border-bottom-style: solid"
+width="600" />  
+ 
+
+### Output trend chart labels
+
+Added labels to output trend charts to clearly communicate units.
+
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/Chart_labels.jpg"
+style="margin-top: 9px;border-left-style: solid;border-top-style: solid;border-right-style: solid;border-bottom-style: solid"
+width="600" />  
+ 
+
+### Solution output data grid enhancements
+
+We renamed Solution Data Grid to Solution Output Data Grid. Use the
+Solution Output Data Grid to view output data in a grid format. It
+supports copying cells and right clicking to export/copy data. You can
+also do a full export to csv/excel. Additionally:
+
+ 
+
+- We added a drop-down filter called **Pivot** from which you can select
+  a List, Name, or Property
+  - **List** – Shows a list view of selected data with the columns Date,
+    Name, Property, Object Type, Value, Unit
+  - **Name** – Groups selected data by object name
+  - **Property** – Groups selected data by property
+- The Solution Output Data Grid supports unlimited objects
+- Choose up to five properties at at time to view in the grid
+- 6 hours, 6 days, 6 weeks, 6 months and 6 years worth of data can be
+  displayed at a time
+
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/Pivot_dropdown.jpg"
+style="margin-top: 10px; border-style: solid;" width="600" />  
+ 
+
+### Map style options
+
+On the map views in Setup and Solutions, we added a drop-down menu for
+selecting different map styles. Available options are Street, (default),
+Light, Dark, Outdoors, Satellite, and Canvas. Your last selected map
+style is saved so it will persist when you navigate away and return.
+
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/Map%20Styles.jpg"
+style="margin: 10px; border-style: solid;" width="600" />  
+ 
+
+### Output data in the object inspector
+
+We added an Output Data tab in the object inspector that shows the
+selected object’s output properties and values. To access the object
+inspector, click on an object on the Insights map in Solutions. The
+object inspector panel will open on the right. The Output Data tab only
+appears when the selected object has associated solution data.
+
+<img
+src="https://portal.energyexemplar.com/help/walkme/SFKB/PLEXOS%20Cloud%20Release%20Notes/Aug2021/Output%20data%20tab.jpg"
+style="margin: 11px; border-style: solid;" width="600" />  
+  
+ 
+
+## API enhancements
+
+- Simulation state and orchestration fixes
+- Newer Azure Scale Set support
+- OData performance enhancements
+- Changed Webhook Runtime Metric values from timespan formatted string
+  to long milliseconds
+- Added new 'NewRetryId' property on Failed status webhook requests
+
+ 

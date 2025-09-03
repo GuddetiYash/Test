@@ -1,0 +1,2370 @@
+<div id="rh-topic-header" class="topic-header rh-hide">
+
+<div class="logo">
+
+ 
+
+</div>
+
+<div class="nav">
+
+<div class="title" title="CLI Toolkit">
+
+CLI Toolkit
+
+</div>
+
+<div class="gotohome"
+title="Click here to see this page in full context">
+
+<a href="#" onclick="rh._.goToFullLayout()">Click here to see this page
+in full context</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div id="rh-topic-header-shadow" class="topic-header-shadow rh-hide">
+
+ 
+
+</div>
+
+Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">August 22, 2025</span>
+
+# CLI Toolkit
+
+### In this article:
+
+- [What is the CLI?](#apricot)
+- [Installation](#bananap)
+- [Using the CLI with a proxy server](#proxy)
+- [Built-in help](#cameroon)
+- [Upgrading](#diana)
+- [Authentication Process](#elephant)
+- [Automation](#frog)
+- [Study Management](#gator)
+- [Simulation Management](#help)
+- [Solution Management](#illinois)
+- [Insights](#insights)
+- [Executive Views](#views)
+- [Troubleshooting the CLI](#kangaroo)
+- [Notes on global command options](#jelly)
+
+ 
+
+## **What is it?**
+
+The PLEXOS Cloud Toolkit (also called the Command Line Interface or CLI)
+automates the end-to-end simulation workflow. The diagram below provides
+an overview of the processes that can be automated with the CLI, and how
+the PLEXOS Cloud Desktop Integration, Excel Add-In, Cloud Bridge, and
+Reporting applications can function along with your workflow.
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/CLI%20diagram.png" width="503"
+height="263" />
+
+</div>
+
+ 
+
+The CLI supports many basic commands, which can be understood further
+using the built-in help functionality on any command. The CLI can be
+leveraged from the command line, or also through batch files or
+scripting in different programming languages.
+
+ 
+
+PLEXOS Command Line Interface (CLI) is used for integration with the
+PLEXOS Cloud environment. The basic areas the CLI supports are:
+
+ 
+
+- Authentication
+- Local user environments
+- Simulation
+- Solutions
+- Study Management
+- Self-upgrading
+- Automation
+
+Read more to learn more about the CLI and its functionalities below.
+
+ 
+
+## **Installing the CLI**
+
+To install the CLI, perform the following steps:
+
+1.  Click the grid icon located in the top-right corner of the **PLEXOS
+    Cloud** dashboard to open the **Marketplace**.  
+    ![](../assets/images/New%20folder/Cli%20Tool%20kit.png)
+
+2.  Navigate to the **Tools** tab within the Marketplace.
+
+3.  Find the **PLEXOS Cloud Toolkit** for your operating system (Windows
+    or Linux).
+
+4.  Click the **Download** button to install the **CLI**.  
+      
+    <img src="../assets/images/CLI/Installation/CLI.png" width="878"
+    height="421" />
+
+ 
+
+ 
+
+After the installer downloads, navigate to your Downloads and finish
+installing the application.
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/CLI3.png" width="277" height="228" />
+
+</div>
+
+ 
+
+After installing the CLI, you should follow the steps below to configure
+your Path environment variable, after which you will be able to open the
+application from the command line and start automating processes.
+
+ 
+
+### Setting a Path Environment Variable
+
+A PATH environment variable tells the command line what directories need
+to be searched to find a command, in this case those related to
+"plexos-cloud." This needs to be set to allow PLEXOS to trigger CLI
+commands regardless of the install location on your machine.   
+  
+1. From the Windows Search bar enter "Settings" to open the **Windows
+Settings** screen. Alternatively, you can go to Windows Explorer, right
+click and click Properties.  
+  
+2. On the Settings screen enter "environment variables" in the Settings
+Search and select **Edit the system environment variables.**
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/CLI4.png" style="border-style: solid;"
+width="290" height="304" />
+
+</div>
+
+  
+3. A System Properties dialog will appear. In the lower right-hand
+corner, click on** Environment Variables**.   
+  
+4. From the Environment Variables screen, select Path from the User
+Variables section and click **Edit**. Alternatively, if multiple users
+leverage the same machine you can edit the System Variable for Path
+below.  
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/CLI5.png" style="border-style: solid;"
+width="289" height="319" />
+
+</div>
+
+  
+5. Click **New** to create an environment variable.  
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/CLI6.png" style="border-style: solid;"
+width="286" height="317" />
+
+</div>
+
+  
+6. Paste the file path for CLI application, then Click **OK**  
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/CLI7.png" style="border-style: solid;"
+width="287" height="318" />
+
+</div>
+
+  
+7. Click **OK** to exit out of the Windows Settings screen.
+
+ 
+
+## **Using the CLI with proxy server**
+
+If you have an HTTP or SOCKS5 proxy server on your network between a
+host running the CLI and your API endpoint, you must set `https_proxy`
+with the hostname or IP address of the proxy server. The `https_proxy`
+environment variable holds the hostname or IP address of your proxy
+server.
+
+The `https_proxy` is a standard environment variable. As with any
+environment variable, the specific steps you use to set it depends on
+your operating system.
+
+ 
+
+### Format of https_proxy
+
+The `https_proxy` variable is set with hostname or IP address of the
+proxy server in URL format, as in the following example:
+
+1.  `https_proxy=http://proxy.example.com`
+
+ 
+
+If the proxy server requires a username and password, you must include
+the credentials, as in the following example:
+
+1.  `https_proxy=http://username:password@proxy.example.com`
+
+ 
+
+If the proxy server uses a port other than 80, you must include the port
+number, as in the following example:
+
+1.  `https_proxy=http://username:password@proxy.example.com:8080`
+
+ 
+
+If the proxy server is a SOCKS5 proxy, you must specify the SOCKS5
+protocol in the URL, as in the following example:
+
+1.  `https_proxy=socks5://socks_proxy.example.com`
+
+ 
+
+### Set https_proxy in Linux
+
+To set the `https proxy` environment variable in Linux:
+
+1.  Use the command specific to your shell. For example, in bash, use
+    the export command, as in the following example:
+    1.  `export https_proxy=http://my.proxyserver.com:8080`
+
+ 
+
+2.  To make this change persistent, add the command to the appropriate
+    profile file for the shell. For example, in bash, add a line like
+    the following example to your .bash_profile or .bashrc file
+    1.  `https_proxy=http://username:password@hostname:port export $https_proxy`
+
+ 
+
+### Set https_proxy in Windows
+
+Users can configure the https_proxy setting from the Advanced system
+settings on Windows using various methods, such as the run command,
+search bar, or Windows button. The steps provided below are specifically
+for Windows 10 or above. However, you can locate the Advanced system
+settings on your computer similarly to perform the change.
+
+To set the https_proxy environment variable in Windows:
+
+1.  Open **File Explorer.**
+      
+2.  Right -click on **This PC** and select **Properties.  
+      
+    <img
+    src="../assets/images/CLI/Using%20the%20CLI%20with%20proxy%20server/Properties%20Latest.png"
+    width="500" height="346" />**
+      
+3.  In the right panel of the **System** window, click **Advanced system
+    settings.  
+      
+    <img
+    src="../assets/images/CLI/Using%20the%20CLI%20with%20proxy%20server/Advanced%20System%20Settings.png"
+    width="658" height="353" />**
+      
+4.  In the **System Properties** window, go to **Advanced** tab and
+    select **Enviornment Variables.  
+      
+    <img
+    src="../assets/images/CLI/Using%20the%20CLI%20with%20proxy%20server/Enviornment%20Variables.png"
+    width="404" height="423" />**
+      
+5.  Under **User Variables,** clcik **New.  
+    <img
+    src="../assets/images/CLI/Using%20the%20CLI%20with%20proxy%20server/Click%20New.png"
+    width="406" height="447" />**
+      
+6.  For **Variable name,** enter `https_proxy`.
+      
+7.  For **Variable value,** enter your proxy server information.  
+      
+    ![](../assets/images/CLI/Using%20the%20CLI%20with%20proxy%20server/Variable%20name%20and%20Variable%20Values.png)
+
+ 
+
+## **Built-in Help**
+
+To gain a better understanding of the CLI and its functionalities,
+explore the built-in help.  
+To view a list of possible top-level commands enter one of the following
+in your command line:
+
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud.exe --help  
+plexos-cloud.exe -h  
+plexos-cloud.exe -?
+
+</div>
+
+ 
+
+<div>
+
+A sample output is displayed below. You can see a list of Options and
+Commands available for the CLI. 
+
+ 
+
+**![](../assets/images/Blue_Book_Closed.gif) NOTE:** You can enter
+plexos-cloud, plexos-cloud.exe, or pxc to specify the CLI application.  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/CLI8.png" width="534" height="309" />
+
+</div>
+
+<div>
+
+  
+**Example:**  
+  
+The help can be used to learn more about specific subcommands too. For
+example, to learn more about environment specific commands, enter:  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+plexos-cloud environment --help  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/rtaImage.png" width="570" height="245" />
+
+</div>
+
+<div>
+
+  
+You can learn more about the possible options and arguments associated
+with each command through the help too. To learn more about the set
+subcommand enter:
+
+</div>
+
+<div style="margin-left: 40px;">
+
+  
+plexos-cloud environment set --help
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/CLI10.jpg" width="568" height="214" />
+
+</div>
+
+  
+This tells the user that they can change their current environment using
+a command that resembles:  
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud.exe environment set NA
+
+</div>
+
+  
+In this case, NA is the PLEXOS Cloud environment the user is choosing to
+set. Users can set their environment to NA, APAC, or EMEA depending on
+their region.  
+  
+**![](../assets/images/Blue_Book_Closed.gif) NOTE**: Changing
+environments will log a user out and require them to log into the new
+environment.  
+ 
+
+## **Upgrading**
+
+The CLI can upgrade itself. You can check if an upgrade is available
+with the following command:  
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud.exe upgrade check
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/CLI11.jpg" width="550" height="112" />
+
+</div>
+
+  
+Make sure to set the correct environment before checking if an upgrade
+is available. If an upgrade is available, the user will be notified. An
+upgrade may have occurred due to changes in the PLEXOS Cloud Backend
+APIs or critical bug fixes. The user has a choice of whether to install
+the upgrade or not, but upgrade check communicates to the user when
+PLEXOS Cloud may not function as expected without the upgrade.  
+  
+If there is an upgrade available, the following command will install
+it:  
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud.exe upgrade install
+
+</div>
+
+  
+**![](../assets/images/Blue_Book_Closed.gif) NOTE:** We encourage you to
+run an upgrade check after every release to make sure you have the
+latest version of the CLI installed.  
+ 
+
+### Disabling Upgrades
+
+If users would like to disable upgrades at a user/system level, set the
+environment variable "EE_CLI_UPGRADE_DISABLED". If this environment
+variable is found, the upgrade command shown above will no longer exist
+as an available command.   
+ 
+
+## **Authentication Process**
+
+<span contrast="auto">In the CLI, there are two ways to log in to a
+specific
+environment: </span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+<span contrast="auto"></span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+- <span contrast="auto">SSO</span>
+
+- <span contrast="auto">Client
+  Credentials</span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+  
+To see a list of the authentication sub commands enter the following
+command:
+
+ 
+
+***      plexos-cloud.exe auth --help***  
+ 
+
+If your requirement is to use the CLI directly without scripts, login
+via SSO workflow is recommended.Entering the status sub command will
+notify you where you are currently logged in, and in which
+environment. When users log in to PLEXOS Cloud through CLI and their
+email has access to multiple tenants within a single environment, they
+will receive a prompt to switch to a different tenant. To change the
+tenant after logging in, users must log out and then log in again to
+access the tenant selection page.
+
+ 
+
+1.  To trigger the login via SSO, enter the following command:  
+      
+          ***pxc auth login  
+      
+    <img src="../assets/images/CLI/CLI%20login%20command.png" width="742"
+    height="418" />***
+      
+2.  The user will get redirected to the **PLEXOS Cloud Sign In** page.  
+      
+    <img src="../assets/images/CLI/PLEXOS%20Cloud%20Sign%20In%20page.png"
+    width="746" height="355" />
+      
+3.  Enter the user email and click on the **CONTINUE** button.
+      
+4.  If the user’s email has access to multiple tenants within a single
+    environment, they will get redirected to the **Select a tenant to
+    continue** page. Users who belong to a single tenant will be logged
+    in to their respective tenant without being prompted to select a
+    tenant.  
+      
+      
+5.  By default, the Primary Tenant is selected but the user can select
+    the desired Tenant from the list and click on the **CONTINUE**
+    button.  
+      
+    **NOTE:** When an Admin creates a user in a specific tenant, it will
+    be designated as the **Primary** Tenant for that user. The user will
+    only see the Primary tag associated with their primary tenant
+    name.  
+      
+    <img src="../assets/images/CLI/Select%20a%20tenant%20screen.png"
+    width="755" height="359" />
+      
+6.  After successful login, users will notice a message in the Command
+    Prompt along with the Environment and Tenant Name.  
+      
+    <img src="../assets/images/CLI/Tenant%20Name%20in%20CLI.png" width="758"
+    height="365" />
+
+ 
+
+<span contrast="auto"></span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+#### <span contrast="auto">Login via Service Principal:</span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+<span contrast="auto">If your requirement is to trigger automatic
+workflows against the CLI without human interaction during the
+authentication process, login via Service Principal (OIDC clients) is
+recommended.</span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"></span>
+
+ 
+
+**To obtain the OIDC client credentials, you may reach out to the Energy
+Exemplar support team. **
+
+ 
+
+Once acquired, these credentials can be distributed to the intended
+users, eliminating the need to individually grant permissions on their
+respective accounts. These client credentials provide access to various
+resources, including Studies, Simulations, Changesets for Studies, etc.,
+at the PLEXOS Cloud account level.
+
+<span contrast="auto"></span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+<span contrast="auto">Logging into PLEXOS Cloud via Service Principal
+can be accomplished with the below
+command:</span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+<span contrast="auto"></span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+*<span contrast="auto">             **plexos-cloud auth login
+--service-principal --tenant-id \<id\> --client-id \<id\>
+--client-secret
+\<secret\>**</span>***<span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>**
+
+<span contrast="auto"></span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+<span contrast="auto">The above used fields are described
+below:</span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+<span contrast="auto"></span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+- **<span contrast="auto">Tenant ID</span>**<span contrast="auto">: The
+  tenant ID provided by Energy
+  Exemplar.</span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+- **<span contrast="auto">Client ID</span>**<span contrast="auto">: The
+  OIDC client ID (username) generated from the CLM (Central License
+  Manager). </span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+- **<span contrast="auto">Client Secret</span>**<span contrast="auto">:
+  The OIDC client secret generated from the CLM. This works like a
+  password.</span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+- **<span contrast="auto">Service-Principal</span>**<span contrast="auto">: 
+  It is the flag in the CLI to use this
+  workflow.</span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+<span contrast="auto"></span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+<span contrast="auto">It is important to note that these clients are
+treated like separate users themselves, so any resources (Studies, etc.)
+created by them will be owned by that client, therefore, to grant access
+to a user logged into their PLEXOS cloud account, they can utilize the
+below mentioned CLI command:</span><span contrast="auto"></span>
+
+<span contrast="auto"></span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+*<span contrast="auto">             **plexos-cloud study
+grant-user-access --studyId \<id\> --userEmail \<email
+address\>**</span>**<span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>***
+
+<span contrast="auto"></span><span ccp-props="{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"> </span>
+
+## **Automation**
+
+The CLI is meant to be used for building integrations and automation. As
+with most CLIs, all output goes to two separate standard output streams:
+stdout and stderr. The current documentation only displays examples sent
+to the stderr stream because we are showing human-readable output meant
+for interactive use cases.  
+For example, to view the developer-friendly output for the upgrade
+check, enter the following command:  
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud.exe upgrade check -aut
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Automation1.jpg" width="659"
+height="245" />
+
+</div>
+
+  
+The global option can be used on all commands and subcommands to send
+serializable object-based contracts to the stdout stream to be consumed
+by any scripting language.  
+  
+All automation messages are wrapped in an object type of
+MessageNotification. The important properties on the MessageNotification
+object are:
+
+- EventType
+  - CommandResponse: This event type is returned when the command is
+    finished executing and this is the final response.
+  - ProgressEvent: This event type is returned when the command is in
+    the middle of executing and some progress information is returned.
+- EventData
+  - This is a serializable object that contains the data contract for
+    this specific command.
+- Message
+  - This is readable information that can be displayed somewhere if
+    desired
+- Status
+  - The status of the Command can be Success, Failed, or Running.
+
+In the above example, after checking for an upgrade, we can see that we
+got back a CommandResponse EventType, meaning that the command is
+finished executing and this is the final response. Its Status is
+Success, meaning that the command successfully returned with no errors.
+On the EventData property, we get the serialized object contract for the
+upgrade check command, which has a single property, upgrade, telling the
+user it is checking for an upgrade.  
+  
+Some commands may require multiple steps while giving information back
+to the user along the way. The next command in this demonstration, the
+auth login command is a good example. In the web login workflow, the CLI
+must pop open a browser window and wait for the user to accept
+authorization permission. In commands that take multiple steps, several
+ProgressEvent commands may be written before the final CommandResponse
+is returned. For example, if you enter the following command:  
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud auth login --automation
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Automation2.jpg" width="664"
+height="328" />
+
+</div>
+
+ 
+
+You can see above that the CLI returned two MessageNotification objects,
+the first of which is an EventType of ProgressEvent, and its Status is
+Running, meaning that this command has not yet finished command
+execution but it is still giving information back. After the user
+allowed authentication, the CLI returned the CommandResponse and Success
+status. In both messages, the EventData was an object specific to this
+command, with 3 properties: IsLoggedIn, Environment, and UserName.
+
+### Formattable Output
+
+In the above examples, each message is serialized to the console in a
+formatted manner: multi-line and indented JSON objects. This would
+require consumers to parse multiple lines being sent to stdout and use
+scripting logic to determine the end of messages. Instead, the --format
+global option can be used to make this process easier. Since
+MessageNotification responses are already JSON objects, the only format
+option that makes sense for use with the --automation option is the
+JSONL format. This will print JSON objects on a one-object per-line
+basis.
+
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud auth login --automation --format JSONL
+
+</div>
+
+ 
+
+Each message will be sent as a single line (which wraps around the
+console window), which allows the user to deserialize each line written
+to stdout into a separate object instance. Another global option related
+to automation use cases is the option. This will prevent any interactive
+messages (not actual error messages) from being written to the stderr
+stream.
+
+## Study Management
+
+Study management use cases and their outputs are best understood in the
+automation output format. Refer to the Automation section for more
+information.  
+The following options are available for Study management commands by
+entering the following command:  
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud study --help
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Study%20Management.jpg" width="667"
+height="347" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+ 
+
+Many of the commands you see in Study Management are meant to align to
+those seen in Cloud Bridge or PLEXOS desktop.
+
+ 
+
+### Creation
+
+The first step before creating a Study is to first validate the database
+to make sure that it is in the format we expect for a Cloud upload. 
+
+The following video covers the process of creating a Study through CLI:
+
+ 
+
+ 
+
+ 
+
+ Here are the subcommands available for Study validation:  
+  
+\>\>\>\>\>\>\>
+105a7a176130cf4cea80354b32df0bde490a0772:Getting_Started/Configuration/CLI_Toolkit.htm
+      plexos-cloud study validate --help
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Creation.jpg" width="661" height="217" />
+
+</div>
+
+ 
+
+ 
+
+You can see above that the path to the input xml database is a
+requirement for this command. If you enter the following command, you
+will see the output screenshot below the command appear in the CLI:  
+  
+plexos-cloud study validate --database “Path to xml file”
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Creation2.jpg" width="895"
+height="108" />
+
+</div>
+
+ 
+
+After validating the Study, you can proceed to create the Study with the
+following command line entry (view the help to understand which commands
+are required):
+
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud study create --name "Name of Study" --description
+"Description for study" --database "Path to xml file" --automation
+--format JSONL --quiet
+
+</div>
+
+  
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Creation3.png" width="679"
+height="445" />
+
+</div>
+
+  
+As you can see above, the Study has now been uploaded and the final
+returns the object contract for this command in its EventData property.
+This object contains the StudyId of the newly created study. This
+StudyId will be used for actions against this study, but one could also
+use the list command to query the studies API for studies.  
+  
+In the event another let us say a Study with the same name already
+exists, then the following error message would appear in the command
+line:  
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Creation4.png" width="690"
+height="291" />
+
+</div>
+
+ 
+
+It returns that the Status is Failed along with a high-level error
+message.
+
+ 
+
+### Cloning
+
+If a teammate has access to a Study that they have not uploaded, they
+could use the clone command to pull down the Study.  
+  
+**![](../assets/images/Blue_Book_Closed.gif) NOTE:** The studyId and the
+path to the local directory to save the Study are both required inputs.
+Extra options are provided to create the local directory or overwrite
+files. For example, the command below returns the following from the
+CLI:  
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud.exe study clone --studyId  --“Path to file”
+--createDirectory
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+ <img src="../assets/images/CLI/Creation5.jpg" width="774" height="66" />
+
+</div>
+
+  
+Assuming the user was setup for access to this Study, this command will
+download and initialize the tracked study in its latest state in the
+given directory location.
+
+ 
+
+### Viewing Study Changesets
+
+For some operations, a changesetId for a study may be required. Users
+can query the list of available changesets for a Study they have access
+to with the following command:
+
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud study changeset list --studyId
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Creation6.jpg" width="773"
+height="243" />
+
+</div>
+
+  
+This will return a list of all commits made to the Study.  
+You can also view the Changeset ID  for only the most recent commit with
+the following command:  
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud study changeset get-latest --studyId
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Creation7.jpg" width="767" height="62" />
+
+</div>
+
+ 
+
+The get-status changeset command will inform the user of the current
+state of a given Study, if the Study is currently in-sync with changes
+on the master, or if any pending incoming/outgoing changes need to be
+pushed or pulled.
+
+ 
+
+### Reset a Local Study
+
+With just one command, users can now quickly reset a Study on their
+local computer and clone the most recent study version from the Cloud.
+Refer below for the command syntax:
+
+ 
+
+          study reset --studyId {uniqueStudyID}  
+ 
+
+<img src="../assets/images/CLI/CLI%20Reset%20Command.png" width="630"
+height="309" />
+
+  
+This provides a more organized and effective way to reset a local folder
+in the event of Study synchronization issues. Additionally, this
+eliminates the need for users to execute two separate commands for
+deleting and fetching the latest study version from the Cloud.
+
+ 
+
+ 
+
+### Pushing and Pulling Study Changes
+
+If changes have been made to a local Study, they can be pushed using the
+command. This command requires a studyId and a message (description of
+changes). For example:
+
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud.exe study changeset push --studyId --message "Sample
+Message"
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Creation8.jpg" width="733" height="75" />
+
+</div>
+
+ 
+
+Users will notice the following error message, if a conflict arises
+while Pulling or Pushing the Local Study changes through the Command
+Line Interface (CLI) to the PLEXOS Cloud:  
+  
+**          UNIQUE constraint failed due to conflict when performing
+study sync operation because at least one field was modified by two
+users at the same time.**
+
+          <img
+src="../assets/images/CLI/Constraint%20error%20message%20in%20CLI.png"
+width="735" height="289" />
+
+ 
+
+This error typically occurs due to conflicts, where you might already
+have some changes, you are trying to pull, or you have upgraded your
+local XML with a newer/older version of PLEXOS before pulling the
+changes.
+
+ 
+
+Changes since the most recent changeset are required, if there have been
+no changes you will receive an error message. If there are changes to
+push then you will only get a successful "Changes Pushed" message at the
+end of the push operation. You will also be informed of the new
+ChangesetId as shown below.  
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Creation9.jpg" width="704" height="58" />
+
+</div>
+
+  
+The new changeset can also be confirmed by using the study changeset
+list --studyId command. If there are no changes found, the CLI will
+output "Study has no changes to push."  
+  
+If there are pending changes on the server that have not yet been pulled
+down locally, they can be pulled using this command:  
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud.exe study changeset pull --studyId
+
+</div>
+
+ 
+
+ 
+
+### Archive, Unarchive, or Delete a Study
+
+To eliminate the need for manual or batch Study deletions from the
+**Admin \> Storage Management \> STUDIES** tab in PLEXOS Cloud, users
+can Archive, Unarchive, or Delete Studies directly from the Command Line
+Interface (CLI) using the command below:
+
+ 
+
+- pxc study archive –studyId
+- pxc study unarchive –studyId
+- pxc study delete –studyId
+
+ 
+
+#### Archive a Study
+
+Archiving a Study makes it inactive in the PLEXOS Cloud. This prevents
+users from accessing inactive Studies and helps manage their Tenant
+Storage.  Only the Study Owner or an Admin can Archive a Study by
+providing a specific Study ID. Use the command below to Archive the
+Study via CLI:  
+  
+          **pxc study archive –studyId
+“16a4fcb9-8ee0-4910-89ed-7aae6a4e4487”**
+
+       
+  <img src="../assets/images/CLI/Study%20Archive%20from%20CLI.png"
+width="664" height="191" />
+
+ 
+
+**NOTE:** The Archived Study will get automatically deleted based on the
+number of days configured by your Tenant Admin in the **Tenant
+Preferences \> STORAGE** tab.  
+ 
+
+<img
+src="../assets/images/CLI/Archived%20study_auto%20delete%20schedule.png"
+width="714" height="340" />
+
+ 
+
+  
+Once Archived, only an Admin can restore the Study via CLI using the
+command below:  
+   
+**          pxc study unarchive –studyId
+ ”74e6e1db-xxxx-yyyy-zzzz-341103321b7d”**
+
+ 
+
+-OR-  
+   
+From PLEXOS Cloud, navigate to the **Admin \> Storage Management \>
+STUDIES** tab. In the Actions column, click on the **Unarchive** icon
+for the desired Study. Refer to the GIF below for more understanding:
+
+ 
+
+ 
+
+<img src="../assets/images/CLI/Unarchive%20a%20Study%20via%20Cloud.gif"
+width="647" height="308" />
+
+ 
+
+ 
+
+#### Unarchive a Study
+
+Unarchiving a Study makes the Study available in the PLEXOS Cloud. Only
+the Study Owner can Unarchive a Study by providing a specific Study ID.
+Once, Unarchived, the Study can be viewed by all users that have access
+to it. Use the command below to Unarchive a Study via CLI:
+
+ 
+
+**          pxc study unarchive –studyId
+“16a4fcb9-8ee0-4910-7aae6a4e4487”**
+
+ 
+
+       
+  <img src="../assets/images/CLI/Unarchive%20Study%20from%20CLI.png"
+width="619" height="169" />
+
+ 
+
+ 
+
+#### Delete a Study
+
+Deleting a Study removes it from PLEXOS Cloud, freeing up Storage space
+in your tenant. Before deleting a Study, the user must Archive it first.
+Only the Tenant Admin can Delete a Study by providing a specific Study
+ID, if you are not an Admin then contact your Tenant Admin to Delete a
+Study. Once Deleted, there is no ability to recover a Study. Use the
+command below to Delete a Study via CLI:
+
+ 
+
+**          pxc study delete –studyId
+“16a4fcb9-8ee0-4910-7aae6a4e4487”**
+
+ 
+
+       
+  <img src="../assets/images/CLI/Delete%20Study%20from%20CLI.png"
+width="612" height="171" />
+
+ 
+
+### Download the XML and Timeseries Files for a Study
+
+Using the Command Line Interface (CLI), you can now retrieve the XML and
+Timeseries files for a specific Study version. This enhancement allows
+you to download and use the XML and Timeseries files from the Study
+Changeset for automation or validation, eliminating the need for a
+one-time clone. 
+
+ 
+
+To download the XML and Timeseries files for a Study, you need the
+following:
+
+ 
+
+- Study ID
+- Changeset ID
+- Output Directory (path)
+
+ 
+
+Use the command below to download the XML and Timeseries files for a
+Study:  
+ 
+
+- **pxc  study changeset download –studyId** “enter studyId”
+  **–changesetId** “enter changesetId” **-o** “output file path”  
+    
+  <img
+  src="../assets/images/CLI/Download%20Timeseries%20and%20XML%20files%20command.png"
+  width="15119052" height="741841" />
+
+ 
+
+### Study Stats
+
+You can view the number of geocoded objects in a studyusing the pxc
+study stats geocoded-objects command. This is helpful when trying to
+determine if you have forgotten to geocode an object in a specific
+class. Enter the following command to extract this information:  
+ 
+
+pxc study stats geocoded-objects --studyId
+f22937c5-d263-4084-83ca-aa2cbd81ad5b --changesetId
+cd437e2d-e84f-4df1-b11c-3927e3b496  
+ 
+
+<img src="../assets/images/CLI/Study%20Stats.jpg" width="705"
+height="293" />
+
+ 
+
+The studyId and changesetId are both required input parameters for this
+command.
+
+ 
+
+### Viewing a list of Studies in a directory
+
+You can view a list of the studies in a given directory path using the
+study list-local-studyIDs command. This can help improve workflows and
+reduce confusion when you are working with multiple XML files stored in
+the same folder. The command can be called as shown below:
+
+ 
+
+pxc study list-local-studyIDs --studyDir "PathToStudyDir"  
+ 
+
+<img src="../assets/images/CLI/Study%20List.jpg" width="673"
+height="68" />
+
+ 
+
+### Simulation Groups
+
+A Simulation Group is a collection of simulations that can be run in
+batch. Users can create and edit these groups so that they don't have to
+manually select multiple Models each time they want to run them, and can
+instead simply run a predefined group. You can trigger operations
+related to Simulation Groups using the pxc study settings command.
+Currently, the only type enabled in the study settings command is the
+SimulationGroup type.  
+  
+Users can create, delete, and list Simulation Groups, and
+add-configurations to existing Simulation Groups. Enter the following
+command in the CLI and you will be directed to the help options
+available for the command:
+
+ 
+
+pxc study settings -?
+
+ 
+
+    
+The add-configurations command takes the follow required inputs in the
+format below:  
+ 
+
+pxc study settings add-configurations --studyId "studyId" --settingId
+"settingId" --type SimulationGroup --path "File path to JSON payload
+file"
+
+   
+You can find an example of the JSON file structure with the following
+command:  
+ 
+
+pxc study settings add-configurations --type SimulationGroup
+--showExample
+
+   
+The create command creates a new study setting based on the type and the
+information specified in the JSON file.
+
+<div style="margin-left: 40px;">
+
+pxc study settings create --studyId "studyId" --type SimulationGroup
+--path "File path to JSON payload file"
+
+</div>
+
+   
+The list command lists the study settings available for a given study.
+The command can be called as shown below:  
+ 
+
+pxc study settings list --studyId "studyId"  
+  
+<img src="../assets/images/CLI/Study%20Sim.jpg" width="735"
+height="133" />
+
+  
+As shown above, the command outputs the Name, groupId, Status, and Type
+of each setting associcated with the study. The groupId;"\> and studyId
+are required inputs to execute the command above. You can also execute
+simulation groups via the CLI using the following command:
+
+pxc simulation run-group --groupId "groupId" and --studyId "studyId"  
+ 
+
+ 
+
+## Simulation Management
+
+### Simulation Engine
+
+The simulation engine command displays different commands related to the
+various engines to run simulations against. Currently, the only command
+available that be executed against engines is the  simulation engine
+list command. This command simply lists the different engines available
+in PLEXOS to run simulations against.
+
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud simulation engine list
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Simulation%20Engine.jpg" width="744"
+height="439" />
+
+</div>
+
+ 
+
+### Simulation Capability
+
+The simulation capability  command lists all the available scalesets
+available to run simulations against. For example, the following
+command:
+
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud simulation capability list
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Simulation%20Capability.jpg" width="744"
+height="267" />
+
+</div>
+
+  
+The data return from the capability oData endpoint for each scale set is
+the following:
+
+- Type : Custom Scaleset Name
+- Cores : Number of CPU cores
+- Memory : Memory size in GB
+- BaseClockSpeed : Base clock speed of each CPU core
+- OperatingSystem : Scale set host operating system. Typically either
+  'Linux' or 'Windows'
+
+ 
+
+### List Simulations (and general API list commands)
+
+Several of the command areas for each API (studies, solutions, and
+simulations) offer a list command, which gives the ability to query the
+API oData endpoints to search for records.  
+The help command for the simulation list  provides the following
+outputs:
+
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud simulation list --help
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/List%20Simulations.jpg" width="732"
+height="370" />
+
+</div>
+
+  
+This allows the user to use not required options to filter the records
+by important identifying information, such as simulationId , studyId ,
+executionId , or changesetId . One can also order by any of the
+supported properties using the --orderBy option, and can order in
+descending order by pairing with the --descending option.
+
+ 
+
+### Tracking Simulation Retries
+
+When users enter the command **"pxc simulation list --simulationId
+\<xxxxxxxx\>,"** they will notice these additional fields in the
+response. The **RetryCount** field assist users in tracking the number
+of retries made for any failed Simulation, while the **Retries** field
+specifies the Status and Simulation ID for which this retry occurred.
+
+<img src="../assets/images/CLI/Track%20Simulation%20Retries.png"
+width="550" height="470" />
+
+ 
+
+Tracking Simulation Retries allows users to easily determine whether a
+Failed Simulation has been Retried or not. Additionally, users can
+quickly identify which specific Simulation prompted the Retry.
+
+Please note that if a simulation was retried three times, we only
+receive RetryCount and Retry details for the initially triggered
+Simulation ID. The remaining Simulation IDs will have a RetryCount of 0
+and no retry details. Refer to the example below, Showing the RetryCount
+as 3 and Retry details available only for the First Simulation ID, while
+the other Simulation IDs will have a RetryCount of 0 and no retry
+details.
+
+<img src="../assets/images/CLI/Simulation%20retries%20for%201%20ID.png"
+width="348" height="389" />
+
+ 
+
+<img src="../assets/images/CLI/Retry%20count%200.png" width="344"
+height="306" />
+
+  
+  
+Since this is backed by an oData API endpoint, a maximum of 250 results
+will be returned. One could use the  --top and  --skip options to
+paginate through results if more than 250 results are required. Note
+that Odata pagination requires ordering by a property. We are working on
+a more generic architecture to allow the user to dynamically search for
+records.  
+  
+For example, to view the last 10 simulations for a Study enter the
+following command:  
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud simulation list --studyId  --orderBy CreatedAt --descending
+--top 10
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/List%20Simulations22.jpg" width="713"
+height="665" />
+
+</div>
+
+ 
+
+The list returns slimmed-down information from simulation records.  
+  
+**![](../assets/images/Blue_Book_Closed.gif) NOTE: **The CreatedAt and
+LastUpdatedAt times are reported as GMT/UTC times, whereas data exported
+from PLEXOS Cloud will reflect your Time Zone settings under
+Preferences.
+
+ 
+
+### Building Simulation Requests
+
+PLEXOS CLI has the ability to generate a simulation request based on a
+previous simulation request. This allows users to mitigate the need to
+generate a simulation state from scratch. The following command will
+show you the options available for the build-request-from-previous
+command:
+
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud simulation build-request-from-previous --help
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Building1.png" width="695"
+height="272" />
+
+</div>
+
+  
+Required options include the filename, outputDirectory, and the
+simulationId.  
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/CLI/Building2.jpg" width="913"
+height="472" />
+
+</div>
+
+  
+Re-running a previous simulation exactly as-is is rarely a valuable
+action without changes. The user can manually make any modifications to
+the saved JSON file to get desired new behavior, e.g. modifying the
+model name, changeset id, engine version, etc. However, there are a few
+helpful options in this command to accomplish changing some of the most
+common simulation parameters:
+
+- studyId: The unique identifier of the desired study
+- changesetId: The unique identifier of the desired changeset
+- modelName: Name of the model to run
+- requestedCores: Number of CPU cores required for simulation
+- requestedMemory: Amount of memory in gigabytes required for simulation
+
+ 
+
+### Enqueuing Simulations
+
+We are actively working on making this easier, but the only current way
+to enqueue a Smulation through the CLI is by having an example request
+body JSON file for the API built up.  The easiest way to do this today
+is by using the above example to build a request using a previously Run
+Simulation as a starting point. For brand-new Simulations that do not
+have a good starting point to use as a base template, it is recommended
+to kick off that first Run using the PLEXOS Cloud interface. Otherwise,
+a good understanding of the API request structure is required. We will
+cover a few basics here. Here is a very simple example of the request
+body for enqueuing a Simulation:
+
+ 
+
+<img src="../assets/images/CLI/Enque.jpg" style="border-style: solid;"
+width="817" height="324" />
+
+ 
+
+This is a very simple example of Running a single Simulation on Windows
+for a given checked-in changeset and Model.  
+  
+The following command will output a full list of all available request
+properties, their formats, and if they are required or not:  
+ 
+
+plexos-cloud.exe simulation enqueue --showExample
+
+ 
+
+New Enqueue subcommands have been integrated into the CLI, streamlining
+the process of queuing various types of Simulations. These additions
+offer users a more straightforward approach to enqueue requests,
+enabling them to tailor their customization requests. The aim is to
+simplify the automation of Simulation enqueuing and facilitate the
+execution of basic Simulations. Many Simulations only necessitate
+essential information such as Study ID, CPU cores and memory allocation,
+Model Names, etc. To aid users, default settings have been established,
+rendering most arguments optional.
+
+ 
+
+Enqueueing simulations with JSON files have been left unchanged.
+
+  
+             plexos-cloud simulation enqueue --file \<filePath\>
+
+ 
+
+However, six new subcommands correlate to simulation types that can be
+enqueued:
+
+  
+             plexos-cloud simulation enqueue standard - Simulation type
+None  
+             plexos-cloud simulation enqueue stochastic  
+             plexos-cloud simulation enqueue monte-carlo - Monte Carlo
+V2  
+             plexos-cloud simulation enqueue chronological-split  
+             plexos-cloud simulation enqueue gurobi - Gurobi tuning
+
+             plexos-cloud simulation enqueue custom-plexos - Standard
+with ability to pass custom arguments to the PLEXOS
+
+ 
+
+**Required**
+
+ 
+
+1.  **Study ID -**  --studyId \<studyId\>
+2.  **Models -**  --models \<model name\>  
+      
+    **NOTE:** For multiple models, use the flag again. For example,
+    --models \<model name\> --models \<model name 2\>
+3.  **Engine ID -** --engineId \<engineId\>
+
+ 
+
+**Optional for all simulations**
+
+ 
+
+1.  Json Only: **--jsonOnly** - Prevents running simulations, prints out
+    the JSON request to the console for the user to copy and customize.
+2.  Changeset ID: **--changesetID \<id\>** - Changeset ID, latest from
+    study is default
+3.  CPU Cores: **--cpuCores \<cores\>** - appsettings will have default
+4.  Memory in GB: **--memoryInGb \<GB\>** -  appsettings will have
+    default
+5.  Locale: **--locale \<locale code\>** - 1033 (en-US) is default
+6.  ParquetVersion: **--parquetVersion \<version\>** - appsettings will
+    have default
+7.  SimulationDataTypes: **--simulationDataTypes \<type\>** -
+    appsettings will have default
+8.  SimulationRunType: **--simulationRunType \<type\>** - appsettings
+    will have default
+9.  EnableSnapshots: **--enableSnapshots** - Enables PLEXOS snapshots.
+10. SnapshotInterval: **--snapshotInterval \<interval** - Designates the
+    interval in minutes to upload PLEXOS snapshot data if
+    --enableSnapshots is specified.
+11. ExportContractPath: **--exportContractPath \<directoryPath\>** -
+    Exports the built request contract to the desired directory path.
+
+ 
+
+**Simulation specific arguments (optional)**
+
+  
+**Custom Plexos** - Desired arguments specifically for the PLEXOS
+Engine.  
+  
+             **--custom-arguments "\<args\>"**  
+  
+**Stochastic** - How many VM instances/samples to spin up. The default
+is provided in appsettings.  
+  
+             **--instance-count \<count\>**  
+  
+**Monte Carlo** - Number of divisions, default in appsettings.  
+  
+            ** --split-divisions \<splitCount\>**  
+  
+**Chronological Splits** - Number of divisions, default in
+appsettings.  
+  
+              **--split-divisions \<splitCount\>**  
+  
+**Split Step** - The desired chronological step type to split on.
+Default present in appsettings.
+
+  
+              ** --split-steps \<stepType\>**  
+  
+**Run as Single Instance** -Runs the split in a single instance. The
+default is false.
+
+  
+              **--run-as-single-instance**  
+  
+**Gurobi Tuning** -Maximum time to spend tuning the model in seconds.   
+  
+**             --max-tune-time \<seconds\>**
+
+ 
+
+Tune trials - Number of trials to run when tuning the model.
+
+            **  --tune-trials \<trials\>**
+
+ 
+
+MIP gap - Maximum MIP gap.  
+  
+            ** --mip-gap \<gap\>**  
+ 
+
+------------------------------------------------------------------------
+
+##  
+
+### Filter Engine Versions 
+
+The **CLI** supports engine version filtering in the **pxe simulation
+engine list** command. These options allow you to narrow down the list
+of engine versions, making it easier to view and select only the ones
+relevant to your simulations.
+
+ 
+
+**You can filter the results using:**
+
+ 
+
+- **--beta:** Shows only beta versions.
+    
+- **--os windows/linux:** Shows only versions for the selected operating
+  system.
+    
+- **--available-to-all:** It only shows public builds that are available
+  to all users.
+
+ 
+
+------------------------------------------------------------------------
+
+### Simulation Progress
+
+The simulation progress  command returns the current progress of the
+simulation. The command accepts a simulationId and queries information
+about the current state of the simulation. The simulation progress
+command is structured as follows:
+
+  
+plexos-cloud simulation progress --simulationId
+
+  
+The phase and message information displays if and only if the status is
+Running AND if the phase and message information are available.
+Otherwise, the command only returns the "Current Status" information if
+the current simulation status is something other than Running. For
+example, if the status is AssignedToQueue, then the progress command
+returns Assigned to Pool.
+
+ 
+
+### Solution Stitching
+
+The simulation solution-stitching  command allows you to stitch together
+solution files from Distributed Run Types that use the Monte Carlo
+Distrbution Method. The required inputs are the **Parent Simulation**
+executionId, number of cores, and memory.
+
+  
+plexos-cloud simulation solution-stitching --executionId "executionId"
+--cores "cores" --memory "memory"
+
+ 
+
+## **Solution Management**
+
+Once a simulation has been moved into a "Completed" status
+(CompletedSuccess, CompletedError, or Failed), there are some commands
+in the solution area of the CLI to help with accessing the output data
+produced by that simulation.  
+  
+We can first use the solution list command, which is communicating with
+an odata API and works in a similar manner to the simulation list and
+study list of data querying commands covered above. Enter the following
+command to view your options:  
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud solution list --help  
+ 
+
+</div>
+
+<img src="../assets/images/CLI/Solution%20Management.jpg" width="718"
+height="464" />
+
+  
+For example, to look for any Solutions produced by the Simulation
+started at the end of the Simulation enqueue command example above, we
+can Run this command using the --simulationId option.  
+ 
+
+plexos-cloud solution list --simulationId.  
+ 
+
+<img src="../assets/images/CLI/Solution%20Management2.jpg" width="717"
+height="291" />
+
+ 
+
+This will list all SolutionType records for all Solutions created by a
+simulation. A SolutionType is a grouping of output files, for example,
+the Parquet solution type will contain all parquet files constituting
+the output database in parquet format. A Solution has a one-to-one
+mapping with a Model run on a simulation. Because multiple models can be
+run on a simulation, there may be multiple Solutions tied to a
+simulationId  , with each Solution having multiple Solution types.
+
+ 
+
+### Solution Files Commands
+
+There is a files sub-command under the solution area to gain insight
+into the files behind each of these solution types. Enter the following
+command:
+
+  
+plexos-cloud solution files list --help  
+ 
+
+<img src="../assets/images/CLI/File%20Commands.jpg" width="698"
+height="245" />
+
+  
+We can see that only the solutionId is required, and there is an
+optional option to filter by type, with each (strongly typed) possible
+value listed. I could pass in just the solutionId and list all files for
+all solution types:  
+ 
+
+plexos-cloud solution files list --solutionId  
+ 
+
+<img src="../assets/images/CLI/File%20Commands2.jpg" width="685"
+height="322" />
+
+  
+This will give you a grouping of all files by type, with the size of
+each file. To learn more about the files stored in a zip file, you can
+use  the  --IncludeArchiveEntries command. A sample output for the
+command is shown below:  
+ 
+
+<img src="../assets/images/CLI/File%20Commands3.jpg" width="675"
+height="417" />
+
+  
+You can see that within the specified type Raw zip file, there are a
+number of different files including the PLEXOS_Param.xml file stored.
+Once the desired solution files are discovered, they can also be
+downloaded using this command:  
+ 
+
+plexos-cloud.exe solution files download --help  
+ 
+
+<img src="../assets/images/CLI/File%20Commands4.jpg" width="677"
+height="273" />
+
+  
+**![](../assets/images/Blue_Book_Closed.gif) NOTE:** The only required
+options are solutionId and outputDirectory. There are some convenience
+options related to the output directory to create the directory and
+overwrite any conflicting local files. The rest of the options are for
+filtering specific types/files to be downloaded, but they are optional
+and downloading all files for the entire solution is supported.  
+  
+Using the existing solution files download  command with the existing
+--file  option, we can also download just a single entry from out of the
+zip archive by passing the fileName of the entry given back in the above
+--includeArchiveEntries command. For example, if all I want out of this
+sizeable Solution.zip file is the small PLEXOS_Param.xml file:  
+ 
+
+pxc solution files download --solutionId
+6c5406b9-0a24-4ad8-8a1e-2edea6a7de40 --type Raw --file "FilePath"
+--outputDirectory "PathtoOutputDir" –-automation  
+  
+<img src="../assets/images/CLI/File%20Commands5.jpg" width="807"
+height="245" />
+
+  
+When downloading solution files, you can also view live status updates
+as your download progresses. This is helpful in the event that a file
+size becomes too large while downloading, or if you want to know which
+file is being downloaded and its size. A sample command is shown
+below:  
+ 
+
+pxc solution files download --solutionId
+64e2498f-7641-4d9f-9041-79fcd2041d68 -d "PathToOutputDir" --type Log  
+ 
+
+<img src="../assets/images/CLI/File%20Commands6.png" width="796"
+height="117" />
+
+  
+The solutionId  and outputDirectory are both required input parameters
+for this command. The solution functionalities explored in this section
+can best be leveraged for automation using scripting.  
+ 
+
+#### Solution Reports List
+
+Access and view a list of Solution Reports associated with a specific
+View ID that has been shared with you. This command eliminates your need
+to navigate through the Executive View interface to view the Solution
+Reports. It is  beneficial for users who prefer command-line operations
+or require quick, scriptable access to report data, thereby enhancing
+productivity and simplifying the process of report management in the
+PLEXOS Cloud.
+
+ 
+
+**     pxc solution view list**
+
+ 
+
+![](../assets/images/CLI/Solution%20Reports%20via%20CLI.png)
+
+ 
+
+ 
+
+### Upload Solution Reports
+
+Upload your Solution Reports directly from the CLI using the below
+mentioned command:
+
+ 
+
+          **pxc solution solution-report-upload --file
+\<pathtojsonfile\> --reportName \<reportName\>**
+
+         <img
+src="../assets/images/CLI/Solution%20Reports%20upload%20via%20cli.png"
+width="1024" height="172" />
+
+ 
+
+With this enhancement, users can create and upload Solution Reports by
+specifying the JSON file path and Report Name. Once uploaded, these
+reports will be readily accessible in the CLI using the command below:
+
+ 
+
+**          pxc solution list-reports**  
+ 
+
+         <img src="../assets/images/CLI/Solution%20list%20via%20CLI.png"
+width="418" height="148" />
+
+ 
+
+You can also view these Reports at this path in the PLEXOS Cloud:
+**Solutions \> Reports \> My Reports** dropdown.
+
+ 
+
+<img src="../assets/images/CLI/My%20Reports%20in%20PLEXOS%20Cloud.png"
+width="623" height="296" />
+
+ 
+
+### Publish Solutions to BI
+
+You can publish Solutions to Business Intelligence (BI) directly through
+the Command Line Interface (CLI). By using the following command, you
+can add Solutions to the BI by specifying the **solutionId** and
+**changesetId**:
+
+**solution bi publish --solutionId \<solutionId\> --changesetId
+\<changesetId\>**
+
+ 
+
+<img
+src="../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Publish%20solution%20to%20BI%20via%20CLI.png"
+width="729" height="150" />
+
+Further, you can check the Solution status in the Solution page \> BI
+Analytics tab as follows:  
+  
+<img
+src="../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/save%20solution%20to%20bi%20_solutions%20page.png"
+width="738" height="211" />
+
+ 
+
+### Check Solution Status
+
+Quicky check the status of a specific BI Published Solution using its
+Solution ID with the following command:  
+  
+     **pxc solution bi status --solutionId \<Enter Solution Id\> **
+
+ 
+
+**<img
+src="../assets/images/RN_2024/Dec%202024%20Release%20SS/Flamingp/Solution%20Status.png"
+width="602" height="163" />**
+
+### List all BI Published Solutions
+
+View all BI Published Solutions under your tenant or filter by a
+specific Study ID for better organization and tracking with the
+following commands:
+
+     **pxc solution bi list  **
+
+ 
+
+<img
+src="../assets/images/RN_2024/Dec%202024%20Release%20SS/Flamingp/Solution%20bi%20list.png"
+width="613" height="391" />
+
+**NOTE:** It fetches BI Published Solutions from all Studies under your
+tenant, regardless of Study access.
+
+-OR-
+
+**pxc solution bi list --studyId \<Enter Study Id**\>
+
+ 
+
+<img
+src="../assets/images/RN_2024/Dec%202024%20Release%20SS/Flamingp/Solution%20list%20with%20Study%20Id.png"
+width="615" height="348" />  
+ 
+
+### Delete BI Published Solutions
+
+Using the Solution ID, you can delete any BI Published Solution across
+all Studies under your tenant.
+
+ 
+
+     **pxc solution bi delete --solutionId \<Enter Solution Id\>**
+
+<img
+src="../assets/images/RN_2024/Dec%202024%20Release%20SS/Flamingp/Delete%20BI%20Solution.png"
+width="632" height="102" />
+
+ 
+
+### Downloading Solution Reports in CSV Format
+
+With the "***pxc solution solution-reports***" command, you can now get
+the list of Solution Reports directly from the command line,
+streamlining automation processes that involve Solution Reports. Please
+note that specifying the output directory is mandatory when using this
+command.
+
+ 
+
+In order to utilize this command effectively, users should be aware of
+the corresponding report ID.
+
+To assist with this, the "***pxc solution list-reports***" command has
+been implemented to provide you with a list of reports with their names
+and IDs. This empowers you to easily select the desired report ID from
+the list and proceed to download the associated solution report in CSV
+format. 
+
+ 
+
+<img
+src="../assets/images/RN_2023/August%202023%20Release%20Screenshots/ListSolutionReports.png"
+width="515" height="447" />
+
+ 
+
+This integration aims to enhance your experience and efficiency when
+working with Solution Reports.
+
+ 
+
+### Archive, Unarchive, and Delete Solutions
+
+For better storage management, you can now Archive, Unarchive, or Delete
+any Solution directly from the CLI. By integrating these capabilities
+into your automation processes, you can eliminate the need for manual or
+batch Solution deletion from the **Admin \> Storage Management \>
+SOLUTIONS** tab in PLEXOS Cloud. 
+
+ 
+
+#### Archive Solution
+
+Enter the following command to Archive a Solution using its Execution
+ID:
+
+ 
+
+- **pxc solution archive –executionID** “Enter the execution ID
+  available at the Admin \> Storage Management \> SOLUTIONS \> Execution
+  Id column”  
+    
+  <img src="../assets/images/CLI/Solution%20Archive%20command.png"
+  width="718" height="42" />
+
+ 
+
+#### Unarchive Solution
+
+Enter the following command to Unarchive a Solution using its Execution
+ID:
+
+ 
+
+- **pxc solution unarchive –executionID** “Enter the execution ID
+  available at the Admin \> Storage Management \> SOLUTIONS \> Execution
+  Id column”  
+    
+  <img src="../assets/images/CLI/Solution%20Unarchive%20command.png"
+  width="726" height="72" />
+
+ 
+
+#### Delete Solution
+
+Enter the following command to Delete a Solution using its Execution ID:
+
+ 
+
+- **pxc solution delete –executionID** “Enter the execution ID available
+  at the Admin \> Storage Management \> SOLUTIONS \> Execution Id
+  column”  
+    
+  <img src="../assets/images/CLI/Delete%20Solution%20command.png"
+  width="737" height="69" />
+
+ 
+
+Please note that when initiating a batch Run with multiple Models
+sharing the same execution ID, deleting any single Model using that
+execution ID will delete all associated Models. Please exercise caution
+when using execution IDs for deletions.
+
+ 
+
+<img src="../assets/images/CLI/Batch%20Solution%20Delete.png"
+width="789" height="222" />
+
+ 
+
+## **Insights**
+
+Insights allows you to learn more information about your models.  Enter
+the following command to view your options:  
+ 
+
+<div style="margin-left: 40px;">
+
+plexos-cloud insights --help  
+ 
+
+</div>
+
+<img src="../assets/images/CLI/Insights1.jpg" width="641"
+height="256" />
+
+  
+Insights currently take a single command get-machine-recommendation
+which provides machine recommendations for a group of models.
+
+plexos-cloud insights get-machine-recommendation --help  
+ 
+
+<img src="../assets/images/CLI/Insights2.jpg" width="646"
+height="228" />
+
+  
+The  studyId, changesetId, and  modelName  are requred inputs for the
+command.
+
+ 
+
+## Executive Views
+
+#### a) Command to create and publish Executive Views
+
+Users can now create and publish Executive Views via the Command Line
+Interface (CLI). This improvement provides several benefits, such as the
+efficient publishing or automation of Views, making the sharing of
+critical reporting and data easier. It optimizes resources, streamlines
+the process, and reduces manual efforts.
+
+  
+Users can utilize the Command-Line Interface (CLI) to publish Views that
+incorporate Solution and BI Reports, by using the following CLI command:
+
+***pxc solution view publish --file {filePath}***
+
+ 
+
+<img
+src="../assets/images/RN_2023/November%20Release%20SS/CLIViewpublish.png"
+width="626" height="136" />
+
+ 
+
+The above command includes path to a JSON file which contains View name,
+View Description, tenant ID and Study Id, etc. as shown in the image
+below -
+
+ 
+
+<img
+src="../assets/images/RN_2023/November%20Release%20SS/PublishView.png"
+width="666" height="222" />
+
+**Definition of the Parameters used in the above shown JSON sample**:
+
+ 
+
+- **Name**: This is the unique name of the View in the tenant
+- **Tenant ID**: This is the company’s tenant Id  
+- **Study ID**: This is the Study ID of the Study which is used for
+  publishing the View.
+- **ShowCreatedBy** : This is the flag to show or hide the name of the
+  Analyst who created the View.
+- **ShowCreatedOn**: This is the flag to show the date on which View is
+  created. It should be ‘True’ always.
+- **DatasetID**: This is the Solution ID 
+- **BIReportDatasetId**: This can be empty. Not required to pass any
+  value in this parameter.
+- **DatasetType**: This determines the type of the Dataset.  ‘0’ - Used
+  for Solution, ‘1’ - Solution Comparision; Please use only ‘0’ as the
+  value here, as we currently do not support any other values. 
+- **Type**: This is the type of report (BI or Solution Report) that you
+  are publishing. ‘0’ is for BI Report and ‘1’ is for Solution Report.
+- **Model Name**: Model Name is the Model on which this Solution was
+  triggered.
+- **Original Report Name**: Solution/BI Report name that you are using
+  for publishing the View)  
+   
+
+ 
+
+#### b) Command to get the download details of a Solution Report 
+
+  
+By executing the following command, users can obtain details about the
+Solution Report    available for download. This information can then be
+used to retrieve Solution data and download the Report in .csv format.  
+   
+***pxc solution view get-downloadable-report-details --viewId \[ \]    
+ ***
+
+ 
+
+<img
+src="../assets/images/RN_2023/November%20Release%20SS/ViewDownload.png"
+width="659" height="225" />
+
+ 
+
+#### c) Command to fetch the Solution/BI Report Details 
+
+ 
+
+This CLI command can be used to fetch the Solution or BI Report details
+of a View which then can be used to download the Report in .csv
+format.  
+This command will return ViewID, reportId, name of the View, datasetId
+and type of Report.
+
+ 
+
+*pxc solution view get-report-data --outputDirectory {DirectoryName}
+--file {fileName} --reportId {reportId} --solutionId {solutionId}
+--viewId {viewId}*
+
+ 
+
+*<img
+src="../assets/images/RN_2023/November%20Release%20SS/CLIGetReport.png"
+width="707" height="170" />*
+
+## **Troubleshooting the CLI**
+
+The new centralized log collection feature consolidates essential log
+files and configuration data into a single, user-defined location on
+your machine to streamline diagnostics and support for the Command Line
+Interface (CLI). This enhancement simplifies log management and
+facilitates ease of access and share for support resolution.  
+  
+![](../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Centralized%20log%20files.png)
+
+Previously scattered across multiple directories, log files for PLEXOS
+Desktop, Central License Manager, and CLI are now automatically stored
+in a single, user defined folder, making retrieval straightforward.  
+       
+
+To define the destination folder for centralized log collection, run the
+following command in Command Prompt:
+
+**     pxc environment diagnostic-information -d "Folder path where the
+Log Files will be stored"**  
+  
+<img
+src="../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Log%20files%20collection%20comand.png"
+width="736" height="143" />
+
+Upon completion, a confirmation message will appear. Logs are saved in
+the "PLEXOS-Logs-\<Date of Collection\>" folder for easy access.  
+ 
+
+<div>
+
+**![](../assets/images/Blue_Book_Closed.gif) NOTE:** Log files will
+automatically delete after 30 days. Additionally, if you are facing
+issues with the CLI, please share your logfile with EE Support so we can
+help you address the problem.  
+ 
+
+### Study Repair Command
+
+The  study repair-local  command attempts to repair the cloud sync of a
+local study when the data has been corrupted or the study has been
+moved. If you enter the command and PLEXOS can find your database in the
+correct file path and there appears to be no corruption, the following
+message will be output by the CLI:  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<span style="font-family:'Courier New';">The local Study folder from
+Study Id "studyId" was found in location "FilePath". The Study is an
+active study in cloud environment and is tied to input project file at
+location "FilePath". If study is not working correctly, recommend using
+the study delete local command and recloning to a new folder, followed
+by replacing local study data.</span>
+
+</div>
+
+## **Global Command Options**
+
+<div>
+
+Global command options for --format and --quiet relate to how the
+console output from the CLI behaves. JSON is the default, but if the
+data structure is flat the CLI could return the list of records in CSV
+or Table format too.  
+  
+The --quiet command is important to note for automation use cases. When
+a user is writing commands against the CLI in an interactive manner some
+extra context/information may be given for clarity. For example, when
+using the simulation command, a count of the number of records is given
+at the very bottom for user convenience.  
+  
+Different commands may print multiple messages to give extra context,
+but there is a separation between what we consider "output data" and
+"output messages". For example, a user may want to parse the JSON of the
+simulation records returned to do some further in-memory filtering, but
+these extra messages for context would pose a parsing challenge instead
+of allowing the user to just take the data directly. For this reason, we
+have separated the command output streams between all "output data"
+being sent to stdout and all "output messages" being sent to stderr. If
+a user wants to tie directly into a command's output data, they can use
+the global --quiet option to turn off any messages being written to
+stderr.
+
+</div>

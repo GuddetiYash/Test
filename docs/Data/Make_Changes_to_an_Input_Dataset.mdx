@@ -1,0 +1,139 @@
+Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">June 26, 2024</span>
+
+ 
+
+# Make Changes to an Input Dataset
+
+ 
+
+Because PLEXOS Desktop is required to update input data, you must be an
+existing PLEXOS Desktop customer to complete these steps.
+
+Currently, PLEXOS Cloud does not have features for changing an input
+dataset. Input data can be viewed but not changed. To make changes to an
+input dataset, follow these steps:
+
+## Overview
+
+1.  On your local machine, open the project folder that contains the
+    input data you want to change.
+
+2.  Open the project’s XML file in PLEXOS Desktop.
+
+3.  Make the desired data changes.
+
+4.  Save the XML file.
+
+5.  Upload the XML file to PLEXOS Cloud using PLEXOS Desktop or via CLI.
+
+    For detailed steps on how to upload the Study from PLEXOS Desktop
+    check  the article, [PLEXOS Cloud Integration with PLEXOS
+    Desktop](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Cloud_Integration_with_PLEXOS_Desktop%2FPLEXOS_Cloud_Integration_with_PLEXOS_Desktop.htm) ,
+    and from CLI check the article, [ CLI
+    Toolkit](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=CLI%2FCLI_Toolkit.htm)
+
+6.  Return to PLEXOS Cloud. Your updated input data will be available in
+    the Study drop-down menu.
+
+ 
+
+Example: Update the Chile_Demo dataset
+
+**NOTE**: If you do not have the Demo_Chile dataset, please request it
+from Energy Exemplar support.
+
+1.  Open the Chile_Demo.zip file on your local machine.
+
+2.  Then open the XML file in PLEXOS Desktop. Notice many of the
+    properties are defined in CSV files.  
+      
+    <img
+    src="http://portal.energyexemplar.com/help/walkme/SFKB/Make%20changes%20to%20an%20input%20dataset/example_1.jpg"
+    style="margin-top: 10px; margin-bottom: 8px;" width="600" />
+
+3.  Make a simple data change that is easy to track. For this example,
+    change the **La_Silla_FV** generator’s **VO&M Charge** from "0.1" to
+    "2".  
+      
+    <img
+    src="http://portal.energyexemplar.com/help/walkme/SFKB/Make%20changes%20to%20an%20input%20dataset/example_2.jpg"
+    style="margin-top: 12px; margin-bottom: 12px;" width="600" />  
+      
+    <img
+    src="http://portal.energyexemplar.com/help/walkme/SFKB/Make%20changes%20to%20an%20input%20dataset/example_3.jpg"
+    style="margin-top: 12px; margin-bottom: 15px;" width="500" />
+
+4.  Save the XML file.
+
+5.  You can make any other data or settings changes in a similar manner.
+    You can also adjust any values in the CSV files either in PLEXOS
+    Desktop or externally in Excel/other software. Be sure to save the
+    XML file.
+
+6.  Upload the XML file to PLEXOS Cloud using PLEXOS Desktop or via CLI.
+
+    For detailed steps on how to upload the Study from PLEXOS Desktop
+    check  the article , [PLEXOS Cloud Integration with PLEXOS
+    Desktop](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Cloud_Integration_with_PLEXOS_Desktop%2FPLEXOS_Cloud_Integration_with_PLEXOS_Desktop.htm) and
+    from CLI check the article,[ CLI
+    Toolkit](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=CLI%2FCLI_Toolkit.htm)
+
+ 
+
+## View Input Properties
+
+1.  Go to **Solutions**.
+2.  Select a solution.
+3.  On the Insights pane, open the **Properties** drop-down menu and
+    turn on **Generators**.
+4.  On the map, click on a generator. The Map & Bus Diagram will open.
+5.  Click the **Properties** tab.  
+    <img
+    src="http://portal.energyexemplar.com/help/walkme/SFKB/Make%20changes%20to%20an%20input%20dataset/example_8.jpg"
+    style="margin-top: 17px; margin-bottom: 18px;" width="600" />
+
+For more information about viewing data on the map, see the
+"Visualize Solution Data" section of
+<a href="../Getting_Started/Getting_Started_Using_PLEXOS_Cloud.htm"
+target="_blank">Getting Started with PLEXOS Cloud</a>.
+
+ 
+
+## View Advanced Configuration
+
+1.  While you cannot currently adjust input data in PLEXOS Cloud, you
+    can view Model settings by selecting **Run \>\> Advanced
+    Configuration**  
+    <img
+    src="http://portal.energyexemplar.com/help/walkme/SFKB/Make%20changes%20to%20an%20input%20dataset/example_9.jpg"
+    style="margin-top: 18px; margin-bottom: 18px;" width="419"
+    height="157" />
+
+## Edit Input Properties and view Connections for Map objects on the SETUP page
+
+**NOTE:** This change is applicable for both **Simulate** and
+**Analytics** tier customers.
+
+  
+You can now edit the Input Properties for any object available on the
+map from the **SETUP** tab of the **Data** page. You do not have to Run
+the Simulation to view or edit the Input Properties and view Connections
+(Map or Bus diagram) for the selected object on the map. This feature
+saves time by allowing you to edit the Input Properties and view
+Connections on the SETUP page before running a Simulation. Previously,
+you could edit the Input Properties and View Connections for the
+selected map objects in the Map and Grid tab of the Solutions page.
+
+  
+**NOTE:** When you make changes to the Input Properties and click on the
+**APPLY** button, the new version of that Study gets created. You can
+view and manage the Study version in the **VERSIONS** tab.
+
+ 
+
+<img
+src="../assets/images/Make%20Changes%20to%20an%20Input%20Dataset/Edit%20Input%20properties%20before%20Running%20a%20Simulation.gif"
+width="639" height="360" />
+
+ 

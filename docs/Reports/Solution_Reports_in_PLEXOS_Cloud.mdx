@@ -1,0 +1,1359 @@
+# Solution Reports in PLEXOS Cloud
+
+Users can now create and customize their own reports in PLEXOS Cloud to
+filter meaningful insights from their solution data. The Solution
+Reports on PLEXOS Cloud run on configurations that are provided as part
+of a valid JSON file.  
+ 
+
+You can read more in this article about:   
+ 
+
+- <span style="font-size:12pt;">[Navigating and Viewing
+  Reports](#Navigating_and_Viewing_Reports)</span>
+- <span style="font-size:12pt;">[Searching
+  Reports](#Searching_Reports)</span>
+- <span style="font-size:12pt;">[Viewing Charts and Exporting
+  Data](#Viewing_Charts_and_Exporting_Data1)</span>
+- <span style="font-size:12pt;">[Adding and Modifying
+  Reports](#Adding_and_Modifying_Reports)</span>
+- <span style="font-size:12pt;">[Understanding the Configuration
+  JSON File ](#Understanding_the_Configuration_JSON_File)</span>
+- [User Defined Property
+  Calculation](#User%20Defined%20Property%20Calculation)
+- <span style="font-size:12pt;">[Available EE
+  Reports](#Available_EE_Reports)</span>
+- <span style="font-size:12pt;">[Aggregation and
+  Transpose](#Aggregation_and_Transpose)</span>
+- <span style="font-size:12pt;">[Auto Split
+  Feature](#Auto_Split_Feature)</span>
+- <span style="font-size:12pt;">[Date Range
+  Filter](#Date_Range_Filter)</span>
+
+ 
+
+**NOTE:** This feature is applicable only for **Analytics Tier**
+customers.
+
+------------------------------------------------------------------------
+
+## Navigating and Viewing Reports
+
+### **\[A\] Navigating to Reports **
+
+1.  To navigate to reports, go to a successful solution and click on the
+    **Reports** icon.  
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/New/Reports%20Tab.png"
+    style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);"
+    width="803" height="399" />
+2.  From there, the Reports panel should be visible to view **EE
+    Reports** and **My Reports** under the dropdowns.  
+    <img src="../assets/images/Solution%20Reports%20Menu.jpg"
+    style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />
+
+  
+**EE Reports** contains a list of pre-defined Solution output reports.
+These Reports are built to address common analysis scenarios and are
+useful as is or as a starting point to build your own Reports. **My
+Reports** contains a list of custom reports from the configuration files
+that this user and others in their organization have uploaded.
+
+ 
+
+### **\[B\] Viewing a Report **
+
+Select any **EE Report** or **My Report** by clicking the checkbox
+beside it. The Report will then be rendered and displayed on the
+righthand side as tabs.  
+ 
+
+<img src="../assets/images/EE%20Report.jpg"
+style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />   
+  
+**![](../assets/images/Blue_Book_Closed.gif) NOTE:** A maximum of 5
+Reports can be selected at a time.   
+ 
+
+### **\[C\] Drill Into Functionality**
+
+Users can use the Drill Into functionality to gain further insight into
+Solution Report data. If you are analyzing Generation for Monthly or
+Daily data and want a better understanding of when the Generation is
+occurring on a more granular basis, Drill Into can fulfill this purpose.
+
+1.  After selecting a **Report** (from EE Reports or My Reports) from
+    the Reports![](../assets/images/Reports%20Icon.jpg) tab, right-click
+    on a cell and **Drill Into **will appear as an option.   
+    <img src="../assets/images/Drill%20Into%20Reports.jpg"
+    style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />
+2.  If you click **Interval**, you go can go down one level and view the
+    daily as well as monthly data. If you click on **Year**, you can go
+    up one level and view data for 2020.   
+    <img src="../assets/images/Drill%20Into%20Yearly.jpg"
+    style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />
+3.  After clicking **Year**, you see the data for 2023 summarized in the
+    table. You also have an additional option: **Reset**, which** **will
+    take you to the initial data view for the Report.  
+    <img src="../assets/images/Reports%20Reset.jpg"
+    style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />  
+      
+    For example, the results below if you click** Day** to view
+    daily** **data for January, It will show all the results for
+    January.  
+    <img src="../assets/images/Drill%20Into%20Day.jpg"
+    style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />
+
+------------------------------------------------------------------------
+
+## Searching Reports
+
+Reports can be easily searched by clicking the search icon beside
+**Reports**. This search bar will filter through all **EE Reports** and
+**My Reports** available based on the search criteria. 
+
+ 
+
+<img src="../assets/images/Searching%20Reports.jpg"
+style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" /> 
+
+------------------------------------------------------------------------
+
+## Viewing Charts and Exporting Data
+
+1.  To export the report data, you can click on the cloud icon
+    <img src="../assets/images/Download%20Cloud_32.jpg"
+    style="width: 31.9886px;height: 32.9943px" width="16" height="16" />in
+    the top right-hand corner of the screen. All columns and values in
+    the report will be exported, even if the columns are collapsed. You
+    can choose to export the data in either .csv or .xslx format.   
+    <img src="../assets/images/Export%20as%20CVS_EXCEL.jpg"
+    style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />
+2.  You can chart your data as shown below. Select the desired data
+    range by clicking cells your clicking and dragging to select a
+    region, then right click and select **Chart Range**. Multiple chart
+    types will appear. From here, you can select the chart format and
+    display your data.   
+    <img src="../assets/images/Chart%20Range.jpg"
+    style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />
+3.  If you navigate to the right-hand corner of the chart window, you
+    can select one of three options.   
+    ![](../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/chartoptions.png)
+4.  If you click on the three parallel lines <img
+    src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/Three%20Parallel.png"
+    style="width: 31px; height: 32px;" width="16" height="16" />, you
+    will be presented with the following tabs. You can modify the chart
+    type under **Settings**, set the data range under **Data**, and
+    change chart formatting under **Format**. You can also use the
+    arrows on the bottom right of the window to change the color
+    scheme.   
+    <img
+    src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/chartchange.png"
+    style="cursor: nwse-resize;" />
+5.  The <span style="font-weight:bold;">chain </span>icon <img
+    src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/Chain%20Icon.png"
+    style="width: 31px; height: 32px;" width="16" height="16" /> will
+    link and unlink the chart to the grid. If linked, the highlighted
+    report data will sync with the charted data. The download icon <img
+    src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/Download%20Icon.png"
+    style="width: 31px; height: 32px;" width="32" height="32" /> allows
+    you to export the chart in PNG format. This is useful for sharing
+    the chart or embedding it in a presentation or document. 
+
+------------------------------------------------------------------------
+
+# Adding and Modifying Reports 
+
+Users have three different options for creating a Report. The first
+option is to export an existing **Report** and modify it. The second
+option is to start from scratch. The third is to **Save as Report** from
+the Output Data Grid. The first and third options are recommended since
+they present the JSON schema for you and are straight forward. 
+
+ 
+
+### **\[A\] Creating a New Report **
+
+1.  To create a new **Report**, click on the + sign next to the Reports
+    header as shown below.   
+    <img
+    src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/newreport.png"
+    style="width: 246.989px; height: 525px;"
+    alt="Graphical user interface, application Description automatically generated" />
+2.  A dialog box will appear where you can drag and drop or browse to
+    upload your configuration JSON file.   
+    <img
+    src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/uploadandsave.png"
+    style="width: 589.972px; height: 232.997px;"
+    alt="Graphical user interface, application Description automatically generated" />
+
+ 
+
+**![](../assets/images/Blue_Book_Closed.gif) NOTE:** The number of
+columns per Report is limited to 50. You also cannot upload a report
+with the same name as an existing report.  
+ 
+
+### **\[B\] Modifying an Existing Report **
+
+To modify an existing **EE Report**, right click on it and select either
+**Export** or **Save As**.  
+ 
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/exportorsave.png"
+style="width: 340.98px; height: 468.991px;"
+alt="Graphical user interface Description automatically generated" /> 
+
+  
+**Export** exports the Report to a JSON file where it can be modified.
+You can then upload the JSON file, which creates a new Report under My
+Reports. **Save As** immediately creates a new Report under My Reports
+in PLEXOS Cloud.  
+ 
+
+Reports under EE Reports cannot be edited. They can only be duplicated
+with **Save As**, or exported and reimported as user reports to be
+edited. Only reports in the My Reports section can be edited. To edit a
+Report, right click the report and select the **Edit** option to edit
+the file. 
+
+ 
+
+![Graphical user interface, application Description automatically
+generated](../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/myreportoptions.png) 
+
+ 
+
+This allows you to edit the JSON file in PLEXOS Cloud itself. After
+updating the Report, you can either **Update** the Report or **Save As**
+to generate a new Report. 
+
+ 
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/editincloud.png"
+style="width: 567.997px; height: 297.969px;" width="1499" height="787"
+alt="Text Description automatically generated" />   
+ 
+
+### **\[C\] Save as Report from Data Grid**
+
+You can save data from the Solutions Data Grid as a Solutions Report
+through the **Save as Report** function. Navigate to the Data Grid and,
+query the desired data from your Solution, then click **Apply**. In the
+top right-hand corner of your window, you can select the button for
+**Save as Report**.  
+ 
+
+**![](../assets/images/Blue_Book_Closed.gif) NOTE:** This functionality
+is currently available for only Daily, Weekly, Monthly, Quarterly, and
+Yearly reported data.  
+ 
+
+![](../assets/images/image.png) 
+
+After clicking **Save as Report**, the window shown below should appear.
+Here, you can enter the **Report Name** and **Group Name**. The Group
+Name is the group under which the selected properties will be added.
+After entering the values, click **Save**.   
+ 
+
+**![](../assets/images/Blue_Book_Closed.gif) NOTE:** The Report name
+must be unique. The Solution Reports support up to 50 columns of data,
+which means that the combination of Objects and Properties cannot be
+more than 50 in the Data Grid.   
+ 
+
+![](../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/Save%20as%20Report.png) 
+
+  
+After clicking **Save**, the following popup will appear. Click on
+**View Report** or the **Reports** icon ![](images/) to be directed to
+your Report. 
+
+ 
+
+![Graphical user interface, text Description automatically generated
+with medium
+confidence](../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/View%20Report.png) 
+
+You should now be able to view your Report as shown below:  
+ 
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/Report%20Display.png"
+style="width: 604px; height: 532px;"
+alt="Table Description automatically generated" />   
+ 
+
+------------------------------------------------------------------------
+
+# Understanding the Configuration JSON File
+
+Users can supply a custom-defined JSON configuration file via the
+configurator with the following sample schema. A sample configuration
+file is attached along with this article. Read more to understand the
+attributes structure of the file. 
+
+A free third-party tool can be used to edit the JSON file to maintain
+neater and more consistent formatting. 
+
+#### **\[A\] Components of the JSON file **
+
+The following fields explain the JSON schema field by field:  
+ 
+
+1. **reportName**: The name you choose for the report.  
+ 
+
+2\. **filters**: This is where you set the reporting period type and
+simulation phase.  
+ 
+
+a\. **periodTypeId**: Day: 1, Week: 2, 3: Month, 4: Year, Quarter: 7.
+
+b\. **phaseId**: 1: LT, 2: PASA, 3: MT, 4: ST.   
+ 
+
+3\. **propertyGroups**: All the reported groupNames that are rendered in
+PLEXOS Cloud as expandable and collapsible column groups.   
+ 
+
+a\. **groupName**: The name of the column group. This category heading
+is what appears above the group of child property names in PLEXOS Cloud,
+and can optionally be expanded and collapsed. 
+
+b\. **phaseId**: (optional) Allows you to define phase for the Group
+that is different from the Report level phase.
+
+c\. **children**: Child properties under the column group
+(groupName). Each child takes information from your Solution data, and
+is described with the information below:  
+ 
+
+i\. **name** (string): The property name, which should not exceed 50
+characters. This is the column name that appears below the groupName. 
+
+ii\. **hidden** (boolean): (optional) A field to define if the property
+is shown when column group is not expanded. If set to True, the property
+will be hidden unless the groupName is expanded. If set to False, the
+property will be displayed when the groupName is not expanded. If not
+defined, the value will default to False. 
+
+iii\. **UoM** (string): (optional) A field to define Unit of Measure
+(UoM) of the property. If not defined, the UoM is the PLEXOS default for
+the output property. 
+
+iv\. **filters**: (object, each filter property is an array of strings):
+(optional) A field to define filters. Users can supply category filters
+or object/unit level filters as arrays. Each array can contain up to 10
+filter items.  
+ 
+
+1\. Object filter: The user can list any object name in the system, such
+as generator, fuel, region, etc. 
+
+                        "filters": { 
+
+                            "objects": \[ 
+
+                                "East", 
+
+                                "North" 
+
+                            \], 
+
+                         }
+
+ 
+
+2\. Category filter: The user needs to follow a specific pattern in
+defining the categories (ClassName_CategoryName) 
+
+                        "filters": { 
+
+                            "categories": \[ 
+
+                                "Generator_Coal", 
+
+                                "Generator_Oil" 
+
+                            \] 
+
+                        },   
+ 
+
+v\. **phaseId**: (optional) A field to define phase for the property
+that is different from the Report or Group level phase (1: LT, 2: PASA,
+3: MT, 4: ST). 
+
+vi\. **formula** (string): If this value requires computation using
+multiple properties, such formula can be provided here. To supply a
+formula the user needs to follow a specific pattern
+(ChildClassName_CollectionName_PropertyName) to access the property from
+solution file, combined with arithmetic operators to return computed
+values reported in the model solution. Currently, addition, subtraction,
+multiplication, division, and exponentiation are supported. 
+
+vii\. **id** (string): (optional) A field to define unique id used to
+calculate derived children. Derived children are values that are
+computed in the UI based on the values of child properties. The child id
+can be defined freely by the user and has nothing to do with the
+solution data. It is only referred to in the browser in order to compute
+derived child properties. Below are a few rules that must be followed
+when supplying values for the column id:  
+ 
+
+1\. id must be unique 
+
+2\. id should start with c. For example, "c1", "c2".   
+ 
+
+d\. **derivedChildren**: Value is computed in the browser, using the
+child properties’ id as reference and value is computed in UI.   
+ 
+
+i\. There must be less than 50 columns total of child and derived child
+properties. 
+
+  
+  
+An example of the JSON file and its formatting is shown below:  
+  
+ 
+
+<span style="color:#FFFFE0;">`{     `</span>
+
+<span style="color:#FFFFE0;">`    "configType": "InAppReportingConfig", `</span>
+
+<span style="color:#FFFFE0;">`    "schemaVersion": "v1", `</span>
+
+<span style="color:#FFFFE0;">`    "reportName": "Example Report", `</span>
+
+<span style="color:#FFFFE0;">`    "reportConfig": { `</span>
+
+<span style="color:#FFFFE0;">`        "reportName": "Example Report", `</span>
+
+<span style="color:#FFFFE0;">`        "filters": { `</span>
+
+<span style="color:#FFFFE0;">`            "periodTypeId": 4, `</span>
+
+<span style="color:#FFFFE0;">`            "phaseId": 1 `</span>
+
+<span style="color:#FFFFE0;">`        }, `</span>
+
+<span style="color:#FFFFE0;">`        "propertyGroups": [ `</span>
+
+<span style="color:#FFFFE0;">`            { `</span>
+
+<span style="color:#FFFFE0;">`                "groupName": "System Energy Positions", `</span>
+
+<span style="color:#FFFFE0;">`                "children": [ `</span>
+
+<span style="color:#FFFFE0;">`                    { `</span>
+
+<span style="color:#FFFFE0;">`                        "name": "Generation Coal Oil", `</span>
+
+<span style="color:#FFFFE0;">`                        "hidden": true, `</span>
+
+<span style="color:#FFFFE0;">`                        "UoM": "MWh", `</span>
+
+<span style="color:#FFFFE0;">`                        "filters": { `</span>
+
+<span style="color:#FFFFE0;">`                            "categories": [ `</span>
+
+<span style="color:#FFFFE0;">`                                "Generator_Coal", `</span>
+
+<span style="color:#FFFFE0;">`                                "Generator_Oil" `</span>
+
+<span style="color:#FFFFE0;">`                            ] `</span>
+
+<span style="color:#FFFFE0;">`                        }, `</span>
+
+<span style="color:#FFFFE0;">`                        "formula": "Generator_Generators_Generation", `</span>
+
+<span style="color:#FFFFE0;">`                        "id": "c1" `</span>
+
+<span style="color:#FFFFE0;">`                    }, `</span>
+
+<span style="color:#FFFFE0;">`                    { `</span>
+
+<span style="color:#FFFFE0;">`                        "name": "Battery Generation", `</span>
+
+<span style="color:#FFFFE0;">`                        "hidden": true, `</span>
+
+<span style="color:#FFFFE0;">`                        "formula": "Battery_Batteries_Generation", `</span>
+
+<span style="color:#FFFFE0;">`                        "id": "c2" `</span>
+
+<span style="color:#FFFFE0;">`                    }, `</span>
+
+<span style="color:#FFFFE0;">`                    { `</span>
+
+<span style="color:#FFFFE0;">`                        "name": "Dump Energy", `</span>
+
+<span style="color:#FFFFE0;">`                        "hidden": true, `</span>
+
+<span style="color:#FFFFE0;">`                        "formula": "Region_Regions_Dump Energy", `</span>
+
+<span style="color:#FFFFE0;">`                        "id": "c3" `</span>
+
+<span style="color:#FFFFE0;">`                    }, `</span>
+
+<span style="color:#FFFFE0;">`                    { `</span>
+
+<span style="color:#FFFFE0;">`                        "name": "Unserved Energy", `</span>
+
+<span style="color:#FFFFE0;">`                        "hidden": true, `</span>
+
+<span style="color:#FFFFE0;">`                        "formula": "Region_Regions_Unserved Energy", `</span>
+
+<span style="color:#FFFFE0;">`                        "id": "c4" `</span>
+
+<span style="color:#FFFFE0;">`                    } `</span>
+
+`                `<span style="color:#FFFFE0;">`], `</span>
+
+<span style="color:#FFFFE0;">`                "derivedChildren": [ `</span>
+
+<span style="color:#FFFFE0;">`                    { `</span>
+
+<span style="color:#FFFFE0;">`                        "name": "Total Generation", `</span>
+
+<span style="color:#FFFFE0;">`                        "hidden": false, `</span>
+
+<span style="color:#FFFFE0;">`                        "formula": "c1+c2" `</span>
+
+<span style="color:#FFFFE0;">`                    } `</span>
+
+<span style="color:#FFFFE0;">`                ] `</span>
+
+<span style="color:#FFFFE0;">`            } `</span>
+
+<span style="color:#FFFFE0;">`        ] `</span>
+
+<span style="color:#FFFFE0;">`    } `</span>
+
+<span style="color:#FFFFE0;">`} `</span>
+
+####  
+
+An example how the values defined in your JSON file translate to PLEXOS
+Cloud is shown below where: (1) reportName (2) groupName and, (3)
+children:  
+ 
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/marking.png"
+style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);"
+width="1213" height="568" />
+
+### **\[B\] Operators and Global Constants **
+
+The table below summarizes the operators that are currently
+supported.   
+ 
+
+|  |  |
+|----|----|
+| **Operators ** | **Example ** |
+| Addition +  | Generator_Generators_Fuel Cost + Line_Lines_Wheeling Cost  |
+| Subtraction -   | Generator_Generators_Fuel Cost - Line_Lines_Wheeling Cost  |
+| Multiplication \*  | Generator_Generators_Fuel Cost\*1.15  |
+| Division /  | Generator_Generators_Fuel Cost/1.15  |
+| Exponentiation ^ (only supported in derived children)  | Generator_Generators_Fuel Cost^2  |
+
+ 
+
+We also support the following global constants: 
+
+ 
+
+These global constants can be used in formulas. For example, to
+calculate the NPV, you can reference derived children and global
+constants as follows: 
+
+(c1+c2+c3+c4+c5+c6+c7)/(1+ee.reports.gv.ltdiscountfactor)^(ee.reports.gv.daterangeyear-ee.reports.gv.modelyear)  
+ 
+
+### **\[C\] View Included Output Properties with View Details**
+
+You can now gather more information about the properties enabled in your
+Solution Report (JSON file) and Model. The View Details table will list
+the properties enabled in your Solution Report. If a specified property
+from your Solution Report is not present in the properties reported in
+your Model, the property will appear as red text in the View Details
+table.  
+
+ 
+
+Right-click on a **Report** \> **View Details** as shown below: 
+
+ 
+
+![](../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/View%20Details.png) 
+
+ 
+
+The values in Red are Properties that have not been Reported in your
+model. To export these Report Details (the Child Class Name, Collection
+Name, and Property Name) as a .xlsx file, click **Save**. Using this
+information you can the enable the missing (red) properties in your
+Report object, after which they should appear when you run the Model
+again. 
+
+ 
+
+![](../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/Report%20Deails%20for%20Energy%20Balance.png)
+
+ 
+
+ 
+
+**![](../assets/images/Blue_Book_Closed.gif) NOTE:** The .xlsx files
+will not have properties in red like in the View Details table. The
+.xlsx file will have the format shown below with the Child Class Name,
+Collection Name, and Property Name listed for every property enabled in
+the JSON file. Make sure that all these properties are enabled in Report
+within PLEXOS.
+
+ 
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/xlsx%20files.png"
+style="width: 696px; height: 79px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />
+
+------------------------------------------------------------------------
+
+# User Defined Property Calculation
+
+Custom column calculation is a basic mathematical operation such as
+multiplication, division, addition, and subtraction that you can perform
+on the generated Solution Reports under the Solutions page. This article
+helps you understand how to perform these mathematical calculations on
+Solution Reports and view them in BI Analytics to see the
+custom-generated values. 
+
+ 
+
+You can perform the following custom mathematical calculations in the
+schema version of the generated Solution Reports file: 
+
+- Multiplication by float 
+- Division by float 
+- Addition by float 
+- Subtract by float 
+
+ 
+
+For example, in the screenshot below, the Build Cost is defined with the
+formula:  
+**"Generator_Generators_Annualized Build Cost +
+Battery_Batteries_Annualized Build Cost".**
+
+ 
+
+If you wish to convert this cost into **Gigawatt (GW)** units or perform
+any other custom calculation, you can edit the existing formula to
+include simple mathematical operations such as multiplication, division,
+addition, or subtraction. In this scenario, to convert Build Cost to GW
+units, you can add the division method to obtain the desired value:    
+**"Generator_Generators_Annualized Build Cost +
+Battery_Batteries_Annualized Build Cost / 1000". **  
+   
+Refer to the below shown Schema Version of the Report, where we have
+added another column name as Build Cost in Gigawatt with updated formula
+(/1000) and unique id number (c6).
+
+![](../assets/images/Custom%20Column%20Calculations/New/Example%20Latest.png)
+
+ 
+
+Follow the below-mentioned steps to perform the Custom column
+calculations for your Reports and view them in the BI Analytics to see
+the custom-generated values. 
+
+1.  Edit the Report  
+2.  Run the Model with the customized Report 
+3.  Publish the Solution to BI Analytics 
+4.  View the Simulation Messages  
+
+### **Step !: Edit the Report**
+
+### 
+
+1.  On the **Solutions** page, go to the **Reports** tab and navigate to
+    **My Reports.** 
+      
+2.  Hover over to your desired Report and click on the **Kebab menu**
+    (three-dot option).  
+3.  Click **Edit.   
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/Click%20Edit.png"
+    width="912" height="452" />**  
+    NOTE: You can view the Schema version of your selected Report with
+    its Group Name, Column Name, Formula, Column ID, etc. In the below
+    screenshot you can view the Emission Cost column with its Column
+    Name as CO2 Cost, Emission Cost Formula, Column ID along with other
+    parameters.   
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/Emission%20Report%20-Column%20Callouts.png"
+    width="912" height="452" />
+      
+4.  Now, let's assume you want to create another CO2 Cost column with
+    the addition of 1000 to the current CO2 Cost values. You can simply
+    add another Schema parameters as shown in the above screenshot for
+    your new column, with new Column Name, Formula Calculation with +
+    1000, and a different Column ID.    
+      
+    For example, in the GIF below, you can see we have added a new
+    column as **Custom CO2 Cost,** updated the **Emission Formula with +
+    1000,** and changed the **Column ID.**  
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/Calculated%20Column%20Calouts.png"
+    width="912" height="452" />
+      
+5.  Click on the **UPDATE** button to update the existing Report after
+    successfully adding these parameters. OR, click on the **SAVE AS**
+    button to save it as a new Report.  
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/Click%20Update.png"
+    width="912" height="452" />
+      
+6.  Once the Report is updated, the newly created column with the
+    applied custom mathematical calculation appears.  
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/Custom%20CO3%20Cost.png"
+    width="912" height="452" />
+      
+7.  Verify the values and Run the Model again with your newly created
+    Report.  
+
+ 
+
+### Step II: Run the Model with the customized Report 
+
+You can run the Model either from the **Solutions** page or from the
+**Models** page. Follow the below-mentioned steps to add a Report to
+your Model from the Run Configuration panel. 
+
+ 
+
+1.  On the **Solutions** panel, click on the **Kebab menu** (three-dot
+    option) and click **Run.   
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/Click%20Run.png"
+    width="923" height="466" />**
+      
+2.  On the Run Configuration panel, go to Custom **Run Configuration \>
+    Advanced Configuration** and select the newly created Report from
+    **Solution Report** dropdown.    
+      
+    Refer to the GIF below for example:  
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/Select%20Report%20from%20Run%20Configuration.gif"
+    width="925" height="461" />
+      
+3.  After all the relevant selections, click **RUN MODEL. **
+
+  
+Learn more about the Run Configuration Panel in the detailed [Run
+Configuration Panel](../Models/Run_Configuration_Panel.htm) article.
+
+ 
+
+### Step III: Publish the Solution to BI Analytics 
+
+Follow the below-mentioned steps to publish the Solution to BI
+Analytics 
+
+1.  Click on the **Kebab menu** (three-dot option) and select **Add to
+    BI.** Alternatively, you can add your Solution to **BI Analytics**
+    from the BI Analytics tab.   
+    From Kebab Menu:  
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/Add%20to%20BI.png"
+    width="925" height="461" />  
+      
+    From the BI Analytics tab:  
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/From%20BI%20Tab.png"
+    width="925" height="461" />
+      
+2.  After the Solution is successfully added to BI Analytics, click
+    **+** icon to add a new report.  
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/Click%20+%20Icon%20on%20BI%20Analytics.png"
+    width="927" height="465" />
+      
+3.  Select the required Data variables, such as Value, Property Name,
+    Collection Type and you can also add Filters to sort the BI
+    Analytics for your newly added Report.   
+       
+    Refer to the example below for the BI Analytics dashboard:  
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/New/Latest%20Custom%20Column%20Calculation%20image.png"
+    width="930" height="464" />
+
+### Step IV: View the Simulation Messages 
+
+ The **Simulation Messages** under the **Simulation** page allows you to
+verify the Solution Reports, was processed successfully or not. Follow
+the below-mentioned steps to view the Simulation Messages: 
+
+1.  Navigate to the **Simulations** page. 
+      
+2.  Locate the Model for which you performed the custom column
+    calculations. 
+      
+3.  Click on the **Kebab Menu** (three-dot option) and select
+    **Simulation Messages. **
+      
+4.  On the Simulation Messages window, locate the status for your
+    Solution Reports. If the Model has successfully processed your added
+    Report, then you can view the status as **“Info: Solution reports
+    processing was successful.” **  
+      
+    Refer to the GIF below to view the Simulation Message for Solution
+    Reports:  
+    <img
+    src="../assets/images/Custom%20Column%20Calculations/Successful%20Simulation%20Message.gif"
+    width="925" height="458" />
+
+# Available EE Reports
+
+Energy Exemplar provides a library of out of box reports that can be
+applied in various use cases, such as IRP planning, Generation by Type,
+Gas planning, System overview etc. Many of the reports contain study
+specific information, such as Category names and Object names. The
+properties you’ve chosen to report may not be same as those reported for
+the report, in which case no results will be show. Users may take the EE
+reports as templates, save them as their own reports, and then modify
+the study specific fields to fit their study.  
+ 
+
+###  **<span id="IRP_Report"></span>IRP Report**
+
+The IRP Report provides a yearly overview of system utility costs,
+capacity positions, build and retirement of units and transmission
+lines, and load and generation. This provides insights on how you can
+expect to plan for changes in load and policy over time when allocating
+resources to expand and operate your system.   
+ 
+
+To properly view the report, make sure you have the following solution
+data reported:   
+ 
+
+- Generator_Generators_Total System Cost 
+
+- Generator_Generators_Fuel Cost 
+
+- Generator_Generators_Emissions Cost 
+
+- Physical Contract_Physical Contracts_Net Generation Cost 
+
+- Battery_Batteries_VO&M Cost 
+
+- Battery_Batteries_UoS Cost 
+
+- Line_Lines_Wheeling Cost 
+
+- Generator_Generators_FO&M Cost 
+
+- Physical Contract_Physical Contracts_Fixed Cost 
+
+- Battery_Batteries_FO&M Cost 
+
+- Line_Lines_FO&M Cost 
+
+- Generator_Generators_Annualized Build Cost 
+
+- Battery_Batteries_Annualized Build Cost 
+
+- Generator_Generators_Retirement Cost 
+
+- Battery_Batteries_Retirement Cost 
+
+- Line_Lines_Retirement Cost 
+
+- Market_Markets_Net Cost 
+
+- Region_Regions_Planning Peak Load 
+
+- Generator_Generators_Firm Capacity 
+
+- Battery_Batteries_Firm Capacity 
+
+- Physical Contract_Physical Contracts_Generation Capacity 
+
+- Market_Markets_Firm Capacity 
+
+- Generator_Generators_Capacity Built 
+
+- Generator_Generators_Capacity Retired 
+
+- Battery_Batteries_Power Capacity Built 
+
+- Line_Lines_Export Capacity Built 
+
+- Region_Regions_Native Load 
+
+- Region_Regions_Load 
+
+- Generator_Generators_Generation 
+
+- Battery_Batteries_Generation 
+
+- Physical Contract_Physical Contracts_Generation 
+
+- Market_Markets_Net Purchases 
+
+- Region_Regions_Dump Energy 
+
+- Region_Regions_Unserved Energy  
+   
+
+### **<span id="Generation_by_Type"></span>Generation by Type **
+
+This report details the yearly and monthly generation in GWh from
+different energy sources in the LT, and the total summed generation per
+year. These reports can provide insight on how capacity expansion favors
+generation sources over time.   
+ 
+
+To properly view the report, make sure you have the following solution
+data reported:   
+ 
+
+- Generator_Generators_Generation 
+
+###  **<span id="Market_Prices_Report"></span>Market Prices Report **
+
+Users looking to assess the profitability of putting a generator on the
+market can now use the Market Price Report. This report presents the
+market prices at individual hubs, and reports spark pricing, which
+considers the carbon pricing on marginal generation resources.   
+ 
+
+To properly view the report, make sure you have the following solution
+data reported:   
+ 
+
+- Region_Regions_Price 
+
+- Fuel_Fuels_Total Price 
+
+- Emission_Emissions_Price 
+
+- Region_Regions_Generation 
+
+- Region_Regions_Unserved Energy 
+
+ 
+
+### **<span id="Zonal_Summary_Report"></span>Zonal Summary Report** 
+
+This report allows users to tell a complete story about price
+forecasting results by presenting outcomes such as zonal price
+forecasting, net interchanges between zones, generation per technology
+and zone, generation capacity per zone, and zonal peak load. The
+reported data can provide users with an easy way to explain trends in
+zonal pricing behavior.   
+ 
+
+To properly view the report, make sure you have the following solution
+data reported:   
+ 
+
+- Generator_Generators_Generation 
+
+- Zone_Zones_Price 
+
+- Zone_Zones_Net Interchange 
+
+- Zone_Zones_Peak Load 
+
+- Zone_Zones_Generation Capacity 
+
+ 
+
+### **<span id="Fuel_Consumption_Report"></span>Fuel Consumption Report **
+
+Users looking to understand fuel consumption can now report the amount
+of fuel burned by fuel category. This can be helpful for understanding
+fuel usage over time and drawing conclusions based on comparisons with
+other fuels.   
+ 
+
+To properly view the report, make sure you have the following solution
+data reported:   
+ 
+
+- Fuel_Fuels_Offtake 
+
+###  **<span id="Energy_Balance_Report"></span>Energy Balance Report **
+
+This report provides a high-level overview of how energy is balanced
+within the system. This report summarizes properties including load,
+native load, generation, and unserved and dump energy to help users
+understand how the system is balancing energy constraints.   
+ 
+
+To properly view the report, make sure you have the following solution
+data reported:   
+ 
+
+- Region_Regions_Native Load 
+
+- Region_Regions_Load 
+
+- Region_Regions_Generation 
+
+- Region_Regions_Net Market Sales 
+
+- Region_Regions_Transmission Losses 
+
+- Region_Regions_Unserved Energy 
+
+- Region_Regions_Dump Energy   
+   
+
+### **<span id="Gas_System_Summary_Report"></span>Gas System Summary Report **
+
+This report summarizes key data points from a gas system model. This
+includes properties such as Gas Demand and Gas Excess for Gas Demand,
+End Volume for Gas Storage, and Take Quantity for Gas Storage
+objects.   
+ 
+
+To properly view the report, make sure you have the following solution
+data reported:   
+ 
+
+- Gas Demand_Gas Demands_Demand 
+
+- Gas Demand_Gas Demands_Excess 
+
+- Gas Demand_Gas Demands_Served Demand 
+
+- Gas Demand_Gas Demands_Shortage 
+
+- Gas Contract_Gas Contracts_Take Quantity 
+
+- Gas Storage_Gas Storages_End Volume 
+
+- Gas Storage_Gas Storages_Net Injection  
+   
+
+### **<span id="Hydrogen_Production_Report"></span>Hydrogen Production Report **
+
+Understanding the economics of hydrogen generation is becoming more
+important as it plays a role in decarbonizing our energy systems. This
+report summarizes the production and consumption aspects of hydrogen
+generation. Among other properties, users can report the Load,
+Production, and Production Cost, and the Demand and Shortage associated
+with the Gas Demand.   
+ 
+
+To properly view the report, make sure you have the following solution
+data reported:   
+ 
+
+- Power2X_Power2X_Load 
+
+- Power2X_Power2X_Production Rate 
+
+- Power2X_Power2X_Capacity Factor 
+
+- Power2X_Power2X_Production Cost 
+
+- Power2X_Power2X_Price Paid 
+
+- Gas Demand_Gas Demands_Demand 
+
+- Gas Demand_Gas Demands_Shortage 
+
+- Gas Demand_Gas Demands_Price Paid  
+   
+
+### **Gas Storage Report **
+
+This report provides a high-level summary of gas system Storage
+parameters. Users can report the Max Volume, Withdrawal, Shadow Price,
+and more to understand the energy and cost attributes that define gas
+storage in the system.   
+ 
+
+To properly view the report, make sure you have the following solution
+data reported:  
+ 
+
+- Gas Storage_Gas Storages_Max Volume 
+
+- Gas Storage_Gas Storages_Initial Volume 
+
+- Gas Storage_Gas Storages_Injection 
+
+- Gas Storage_Gas Storages_Withdrawal 
+
+- Gas Storage_Gas Storages_End Volume 
+
+- Gas Storage_Gas Storages_Production Cost 
+
+- Gas Storage_Gas Storages_Shadow Price 
+
+# <span id="Aggregation_and_Transpose"></span>Aggregation and Transpose
+
+###  **Aggregation**
+
+The Aggregation method handles to fulfill the requirement of getting the
+values for **Sum**, **Average**, **Min**, and **Max**.  
+In this method, we have provided the functionality to edit the “Json”
+file of the report. In that file, you can add the required Aggregation
+function (**SUM**, **AVG**, **MIN**, and **MAX**).
+
+The reporting for aggregation needs to be flexible enough to handle
+different aggregation methods. For example, **Generation** output you
+would want to get the total of all aggregated generators while Market
+Price you would want to get the average of all aggregated regions.   
+The Aggregation method allows you to fulfill these requirements for
+getting the values for Sum, Average, Min, and Max in your Reports.
+
+###  **Follow the steps below to use the Aggregation method in your reports:**
+
+1\. Open any **Successful Solution**  
+2. Go to **Reports**  
+3. Check any report to see the data. For example – the **IRP report**  
+ 
+
+<div style="margin-left: -0.02in">
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/IRP%20Report.png"
+style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />
+
+</div>
+
+  
+   
+  4. Make a copy of it, if you do not want to alter the data of your
+original Report.  
+  5. Right-click on the selected Report and click **Save As**  
+   
+ 
+
+<div style="margin-left: 40px;">
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/Save%20As%20Right-Click.png"
+style="width: 352px; height: 196px;"
+alt="Graphical user interface, application Description automatically generated" />
+
+</div>
+
+ 
+
+6\. Enter a unique name for this Report and click on **Save As **once
+again.  
+ 
+
+<div style="margin-left: 40px;">
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/Save%20Report.png"
+style="width: 454px; height: 346px;"
+alt="Graphical user interface, text, application Description automatically generated" />
+
+</div>
+
+ 
+
+7\. The copy of this Report will be saved under **Custom Reports (My
+Reports)**
+
+8\. Now to make changes in the JSON file, right-click on the report and
+click **Edit**  
+ 
+
+<div style="margin-left: 0.03in">
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/editIRPreport.png"
+width="1234" height="703" />
+
+</div>
+
+ 
+
+8\. It will open the JSON file where you can edit the Aggregate function
+for the required field.
+
+9\. As shown in the example below, the edit is being done on “Peak Load”
+and the current value of "aggregateFunction" is set as ‘0’.  
+ 
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/Aggregate%20Function.png"
+style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />
+
+In the example below, you can see we have edited the "aggregateFunction"
+value as “MAX” to get  the  max value for **Peak Load**  
+ 
+
+<div>
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/Aggregate%20Function%20Max.png"
+style="width: 545px; height: 282px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);"
+alt="Text Description automatically generated" />
+
+</div>
+
+ 
+
+11\. Click on **Update** to save the changes.
+
+12\. It will return you the data with MAX values for the field, “Peak
+Load” as you can see in the image below.  
+ 
+
+<div style="margin-left: 0.03in">
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/updatedMAXdata.png"
+width="1156" height="668" />
+
+</div>
+
+ 
+
+### Transpose
+
+Transposing the data in your Report means swapping the rows and columns.
+It is very useful when you need to rearrange the data for rows in
+columns or vice versa.
+
+  
+In this release, we have introduced this feature so that you can quickly
+switch data between columns and rows.
+
+ 
+
+**To Apply Transpose in your report, follow the below steps**:
+
+Click on the Transpose icon
+![](../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/Transpose.png) located
+at the top left of the report table.
+
+ 
+
+<div style="margin-left: -0.2in">
+
+<img
+src="../assets/images/Solution%20Reporting%20in%20PLEXOS%20Cloud/Transpose%20Report.png"
+style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />
+
+</div>
+
+ 
+
+This action will transpose your data as you can see in the below
+example, the columns become rows and the rows have become columns.  
+  
+You can click the sign **‘\>**’ to expand the row further.  
+Click on the same icon to get back to the original view (default view).
+
+##  Auto Split Feature
+
+Auto-Split feature allows to report each individual category or object
+in the system by just enabling a flag. 
+
+You no longer needed to hardcode object names in reports. This enables
+Solution reports to be Study agnostic.
+
+In Solutions Reports, alongside “reportByCategory” and
+“reportByObjects”, you can now retrieve data by Sample Ids by using the
+flag "reportBySamples". There is a new flag under "auto populate
+children" called "reportBySamples". At once only one of them can be true
+for one property, others will be false.
+
+ 
+
+For instance, consider the following configuration:
+
+The Auto sample generation flag in Solution Reports as shown below
+
+{
+
+  "Formula": "Generator_Generations_Generation",
+
+   "reportBySamples": true
+
+}
+
+- "Formula" corresponds to the formula or data source you want to
+  analyze.
+- "reportBySamples": “true”, is the flag that enables the
+  auto-generation of sample data.
+
+## <img src="../assets/images/RN_2023/October%202023/ReportBySamples.png"
+style="padding: 26px;" width="618" height="367" />
+
+In the above example, “reportBySample” is set to true then for Monte
+Carlo studies with 20 samples, in this case, there will be 20 columns
+generated and with each column will fetch report data against that
+sample as shown in the below image:
+
+ 
+
+Generation (Sample1) Generation(Sample2) ... Generation(SampleN)
+
+ 
+
+<img src="../assets/images/RN_2023/October%202023/ResultTable.png"
+style="padding: 25px;" width="629" height="294" />  
+<span style="font-size:11pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">This
+enhancement offers users the ability to create comprehensive reports
+tailored to their specific needs, ensuring a more versatile and
+efficient reporting experience.</span></span></span>
+
+ 
+
+## Date Range Filter 
+
+**Date Range** Filter will improve your data analysis and reporting with
+Solution Reports. This helps in customizing your Reports by specifying
+start and end dates in the YYYY-MM-DDT00:00:00 format directly in the
+Report's JSON file. It is a simple and flexible way to customize your
+reports. The advantage of this feature is it allows you to filter out
+any data that is not relevant to the time period of interest.
+
+ 
+
+For example, if you wish to retrieve the data for only January 2023, you
+can set the date range as:
+
+  
+“date range”: \[“2023-01-01T00:00:00”, “2023-01-31T23:59:59”\]
+
+ 
+
+<img
+src="../assets/images/RN_2023/November%20Release%20SS/DateFilter.png"
+width="640" height="306" />
+
+<div style="left: 60px;top: 18547.9px;">
+
+ 
+
+</div>
+
+ 

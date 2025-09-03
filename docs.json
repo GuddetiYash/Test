@@ -1,0 +1,223 @@
+{
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Your Docs",
+  "colors": {
+    "primary": "#ff0000"
+  },
+  "navigation": {
+      "group": "Additional Resources",
+      "pages": 
+        "docs/additional-resources/acceptable-use-policy",
+        "docs/additional-resources/chat-with-support",
+        "docs/additional-resources/feedback",
+        "docs/additional-resources/xpert"
+    },
+    {
+      "group": "Admin",
+      "pages": 
+        "docs/admin/admin",
+        "docs/admin/central-license-manager-clm",
+        "docs/admin/central-license-manager-efficient-synchronization",
+        "docs/admin/enabling-plexos-cloud-excel-add-in",
+        "docs/admin/managing-storage",
+        "docs/admin/study-level-permission",
+        "docs/admin/tenant-preferences-page",
+        "docs/admin/turning-on-cloud-burst",
+        "docs/admin/update-your-password",
+        "docs/admin/usage-page",
+        "docs/admin/user-management"
+    },
+    {
+      "group": "CLI",
+      "pages": 
+        "docs/cli/cli-automation-document",
+        "docs/cli/cli-toolkit",
+        "docs/cli/parquet-v2-overview",
+        "docs/cli/plexos-cloud-python-sdk"
+    },
+    {
+      "group": "Cloud Integration with PLEXOS Desktop",
+      "pages": 
+        "docs/cloud-integration-with-plexos-desktop/plexos-cloud-integration-with-plexos-desktop"
+    },
+    {
+      "group": "Data",
+      "pages": [
+        "docs/data/data-overview",
+        "docs/data/downloading-and-uploading-geocodes",
+        "docs/data/editing-polygons-and-components",
+        "docs/data/geocoding-object-in-plexos-cloud",
+        "docs/data/make-changes-to-an-input-dataset",
+        "docs/data/managing-study-version-in-plexos-cloud",
+        "docs/data/map-settings",
+        "docs/data/microsoft-excel-add-in",
+        "docs/data/output-data-grid-page",
+        "docs/data/understanding-the-setup-tab",
+        "docs/data/version-management-in-plexos-cloud",
+        "docs/data/viewing-the-chart-analysis-dashboard"
+      ]
+    },
+    {
+      "group": "Datahub",
+      "pages": [
+        "docs/datahub/datahub-overview",
+        "docs/datahub/using-datahub-via-the-user-interface"
+      ]
+    },
+    {
+      "group": "Getting Started",
+      "pages": [
+        {
+          "group": "Configuration",
+          "pages": [
+            "docs/getting-started/configuration/plexos-cloud-licensing-options"
+          ]
+        },
+        "docs/getting-started/getting-started-using-plexos-cloud",
+        "docs/getting-started/mapping-cloud-to-desktop-terminology",
+        "docs/getting-started/minimum-system-requirements",
+        "docs/getting-started/plexos-cloud-workspace",
+        "docs/getting-started/preferences-page"
+      ]
+    },
+    {
+      "group": "Marketplace",
+      "pages": [
+        "docs/marketplace/frequently-asked-questions",
+        "docs/marketplace/marketplace-overview",
+        "docs/marketplace/plexos-cloud-marketplace",
+        "docs/marketplace/publishing-playbooks-to-the-marketplace",
+        "docs/marketplace/publishing-reports-to-the-marketplace"
+      ]
+    },
+    {
+      "group": "Models",
+      "pages": [
+        "docs/models/distributed-monte-carlo-chronological",
+        "docs/models/models-overview",
+        "docs/models/object-editing-in-plexos-cloud",
+        "docs/models/run-configuration-panel"
+      ]
+    },
+    {
+      "group": "PLEXOS Intelligence",
+      "pages": [
+        "docs/plexos-intelligence/example-prompts-for-plexos-intelligence",
+        "docs/plexos-intelligence/plexos-intelligence-ai-policy",
+        "docs/plexos-intelligence/plexos-intelligence-overview"
+      ]
+    },
+    {
+      "group": "Release Notes",
+      "pages": [
+        {
+          "group": "2021 Release Notes",
+          "pages": [
+            "docs/release-notes/2021-release-notes"
+          ]
+        },
+        {
+          "group": "2022 Release Notes",
+          "pages": [
+            "docs/release-notes/2022-release-notes"
+          ]
+        },
+        {
+          "group": "2023 Release Notes",
+          "pages": [
+            "docs/release-notes/2023-release-notes"
+          ]
+        },
+        {
+          "group": "2024 Release Notes",
+          "pages": [
+            "docs/release-notes/2024-release-notes"
+          ]
+        },
+        {
+          "group": "2025 Release Notes",
+          "pages": [
+            "docs/release-notes/2025-release-notes/april-2025-release-notes",
+            "docs/release-notes/2025-release-notes/august-2025-release-notes",
+            "docs/release-notes/2025-release-notes/february-2025-release-notes",
+            "docs/release-notes/2025-release-notes/january-2025-release-notes",
+            "docs/release-notes/2025-release-notes/july-2025-release-notes",
+            "docs/release-notes/2025-release-notes/june-2025-release-notes",
+            "docs/release-notes/2025-release-notes/march-2025-release-notes",
+            "docs/release-notes/2025-release-notes/may-2025-release-notes"
+          ]
+        },
+        "docs/release-notes/plexos-cloud-release-notes"
+      ]
+    },
+    {
+      "group": "Reports",
+      "pages": [
+        "docs/reports/analyze-monthly-plexos-cloud-usage",
+        "docs/reports/bi-solution-comparison",
+        "docs/reports/executive-view-in-plexos-cloud",
+        "docs/reports/how-bi-analytics-dashboard-enhances",
+        "docs/reports/integrated-resource-planning-irp",
+        "docs/reports/solution-reports-in-plexos-cloud",
+        "docs/reports/support-for-secondary-y-axis-in-bi"
+      ]
+    },
+    {
+      "group": "Simulation Analytics",
+      "pages": [
+        "docs/simulation-analytics/simulation-analytics"
+      ]
+    },
+    {
+      "group": "Simulations",
+      "pages": [
+        "docs/simulations/credit-calculation-method",
+        "docs/simulations/credit-refund-policy",
+        "docs/simulations/manage-study-level-simulation-preferences",
+        "docs/simulations/pre-and-post-simulation-tasks",
+        "docs/simulations/simulation-groups",
+        "docs/simulations/simulation-management",
+        "docs/simulations/simulation-monitoring-dashboard",
+        "docs/simulations/simulations-overview"
+      ]
+    },
+    {
+      "group": "Solutions",
+      "pages": [
+        {
+          "group": "Nodal Analysis Tab",
+          "pages": [
+            "docs/solutions/nodal-analysis-tab/understanding-congestion-and-analysis",
+            "docs/solutions/nodal-analysis-tab/best-practices-for-using-the-dashboard",
+            "docs/solutions/nodal-analysis-tab/congestion-analysis-in-plexos-cloud",
+            "docs/solutions/nodal-analysis-tab/custom-icons-with-maps",
+            "docs/solutions/nodal-analysis-tab/dashboard-in-plexos-cloud-beta",
+            "docs/solutions/nodal-analysis-tab/enabling-pivot-view",
+            "docs/solutions/nodal-analysis-tab/frequently-asked-questions",
+            "docs/solutions/nodal-analysis-tab/overview-to-the-enhanced-solutions",
+            "docs/solutions/nodal-analysis-tab/solution-comparison-in-data-grid",
+            "docs/solutions/nodal-analysis-tab/solutions-overview",
+            "docs/solutions/nodal-analysis-tab/using-maps"
+          ]
+        },
+        {
+          "group": "Troubleshooting",
+          "pages": [
+            "docs/solutions/troubleshooting/cloud-connectivity-and-performance-tests",
+            "docs/solutions/troubleshooting/issue-with-compressing-files",
+            "docs/solutions/troubleshooting/locale-error-when-running-a-simulation",
+            "docs/solutions/troubleshooting/plexos-cloud-workspace-session-not-found",
+            "docs/solutions/troubleshooting/proxy-settings-for-plexos-cloud",
+            "docs/solutions/troubleshooting/troubleshooting-help-menu-issues",
+            "docs/solutions/troubleshooting/troubleshooting-overview",
+            "docs/solutions/troubleshooting/troubleshooting-plexos-cloud-issues",
+            "docs/solutions/troubleshooting/understanding-errors-in-plexos-cloud",
+            "docs/solutions/troubleshooting/unzipping-files-in-plexos-cloud-workspace"
+          ]
+        }
+      ]
+    }
+  ]
+}

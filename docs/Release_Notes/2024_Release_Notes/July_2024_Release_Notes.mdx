@@ -1,0 +1,737 @@
+Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">August 03, 2024</span>
+
+# July 2024 Release Notes
+
+ 
+
+# Highlights of the July 2024 Release:
+
+[Solution Output Analysis (Map, Grid, and Solution Reports)](#1one)
+
+1.  Simultaneous Data Analysis with Charts and Pivot View
+2.  Adjust Report and Property Panel Sizes for Optimal Viewing
+3.  Quickly Locate Objects with New Search Functionality on the Maps Tab
+4.  Analyze Interface Class Congestion to Prevent Overload
+
+ 
+
+[Model Execution](#2two)
+
+5.  Optimize Simulations with Supercharged High-Memory VMs
+6.  Avoid Simulation Failures with a Warning Message for Missing Report
+    Object
+7.  Updates to the Models Page Interface
+
+ 
+
+[Model Building and Editing (Desktop Integration and Excel)](#3three)
+
+8.  Simplified Deletion of Objects and Properties in Excel Add-In for
+    Efficient Data Management
+9.  Automated Data Loading Process in One Click
+10. Targeted Membership Data Retrieval for Multiple Classes and Objects
+
+ 
+
+[BI Analytics](#4four)
+
+11. Instant Data Refresh with Refresh button on BI Reports and Executive
+    Views
+
+ 
+
+[Administration (Simulation Management and Storage Management)](#5five)
+
+12. Storage Notifications for Admin and Non-Admin Users for Optimal
+    PLEXOS Cloud Usage
+13. Addition of Datasets Info in the Subscription Page
+14. Download Datasets and User Information with a Click
+
+ 
+
+[Integration and Automation - CLI/API](#6six)
+
+15. Access the Solution Reports via the Command Line Interface (CLI)
+
+ 
+
+[Additional Improvements and Bug Fixes](#7seven)
+
+16. Access Additional Playbook Files for Enhanced Usability
+17. Streamlined Node Load Calculation with Demand Curtailed Property
+
+------------------------------------------------------------------------
+
+## Solution Output Analysis (Map, Grid and Solution Reports)
+
+### \[1\] Simultaneous Data Analysis with Charts and Pivot View
+
+The **Grid** tab on the **Solutions** page now allows you to easily
+switch between **Chart** and **Pivot** views while maintaining your
+preferred data orientation. This enhancement enables you to analyze data
+in Pivot view and compare visualizations in Chart view in various
+formats, empowering you to interpret and present data more effectively
+according to your specific requirements. 
+
+ 
+
+The Pivot view allows you to analyze and summarize large sets of data in
+a flexible and dynamic way with aggregate functions such as SUM, COUNT,
+AVG, MIN, and MAX. On the other hand, the Chart view provides a visual
+representation of data, allowing you to analyze the Solution Output
+through various forms such as Line, Bar, Area, and Scatter Charts.
+
+ 
+
+You can now leverage this simultaneous analysis to examine Solutions for
+a complex or large set of data and make informed decisions in
+real-time. 
+
+ 
+
+Refer to the GIF below to view the Chart and Pivot view
+representations: 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Team%20Kingfisher/Pivot%20and%20Chart%20View.gif"
+width="717" height="340" />
+
+ 
+
+Learn more about the Chart and Pivot views in the complete [Output Data
+Grid](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FOutput_Data_Grid_Page.htm)
+and [Enabling Pivot
+View](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Solutions%2FEnabling_Pivot_View.htm)
+articles. 
+
+ 
+
+**NOTE:** This applies to **Analytics** Tier customers only. 
+
+------------------------------------------------------------------------
+
+### \[2\] Adjust Report and Property Panel Sizes for Optimal Viewing 
+
+The width of the **Reports** and **Properties** List panels on the Maps,
+Grid, Reports, and BI Analytics tabs under the Solutions page can now be
+resized. You can adjust the panel sizes according to your preferences or
+workflow needs, providing greater flexibility. This enhancement allows
+you to easily read lengthy or overlapping names of Reports and
+Properties by increasing the panel width to fit the full names. 
+
+ 
+
+To resize the width of the Report or Properties panel, select and drag
+the panels to increase or decrease the width as shown in the GIF below.
+The system stores these updated width preferences, ensuring a smoother
+user experience when you reload or return to that page later. 
+
+ 
+
+**Example of the Reports panel:**
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Team%20Kingfisher/Risize%20-%20Reports%20Panel.gif"
+width="717" height="338" />
+
+ 
+
+**Example of the Properties panel:**
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Team%20Kingfisher/Resize%20-%20Properties%20Panel.gif"
+style="cursor: nwse-resize;" width="718" height="341" />
+
+ 
+
+**NOTE:** This applies to **Analytics** Tier customers only. 
+
+------------------------------------------------------------------------
+
+### \[3\] Quickly Locate Objects with New Search Functionality on the Map Tab
+
+The **Map** tab on the **Solutions** page now includes search
+functionality that allows you to quickly locate point objects such as
+Nodes, Generators, Transformers, etc., on the Map. This enhancement
+saves you time in finding specific point objects, providing a more
+user-friendly interface, and making it easier for you to interact with
+the Map. 
+
+ 
+
+The search functionality is not compatible with searching for line
+objects, such as transmission lines (gas, electric, water), and
+polygons, such as areas, regions, zones, etc., on Maps. 
+
+ 
+
+Refer to the GIF below for an example: 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Team%20Canary/Search%20Box%20on%20Maps%20Tab.gif"
+width="720" height="343" />
+
+ 
+
+Learn more about the Maps tab in the complete [Maps in PLEXOS
+Cloud](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Solutions%2FUsing_Maps.htm)
+article. 
+
+ 
+
+**NOTE:** This applies to **Analytics** Tier customers only. 
+
+------------------------------------------------------------------------
+
+### \[4\] Analyze Interface Class Congestion to Prevent Overload
+
+The **Interface** class on the **Map **tab under the **Solutions** page
+can now be used to view **Congestion** details and **Flow Contribution**
+for Lines and Transformers. The Interface is a collection of Lines (AC
+and/or DC) in the transmission network that together deliver power from
+one area to another. Previously, you could not view the Congestion for
+the Interface class. 
+
+ 
+
+With this enhancement, you can now view Congestion for the Interface
+class on a Congestion card, as shown in the screenshot below.
+Additionally, you can view the newly added FLOW CONTRIBUTION column for
+the Interface class, which details the Lines and Transformers. 
+
+ 
+
+Refer to the screenshot below for the FLOW CONTRIBUTION and Congestion
+card for the Interface class. 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Team%20Canary/Interface%20Congestion%20New.png"
+width="719" height="339" />
+
+ 
+
+You can view the FLOW CONTRIBUTION column for the Interface class
+regardless of whether there is a Shadow Price, but to view the
+Congestion for the Interface class, the Shadow Price must be greater
+than 0. 
+
+ 
+
+Learn more on how to view the Congestion analysis in detailed
+[Congestion Analysis in PLEXOS
+Cloud](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Solutions%2FCongestion_Analysis_in_PLEXOS_Cloud.htm)
+article. 
+
+------------------------------------------------------------------------
+
+## Model Execution
+
+### \[5\] Optimize Simulations with Supercharged High-Memory VMs
+
+**NOTE:** Please reach out to your Customer Success Manager to request
+high-memory Virtual Machines (VMs) if needed.   
+ 
+
+PLEXOS Cloud now supports **high-memory Virtual Machines (VMs**) for
+Models that require more memory than current VM options available on the
+Run Configuration panel. These high-memory VMs provide more RAM on
+specific core configurations, offering extra power for your Simulations.
+This allows you to Run long and memory-intensive Models smoothly without
+being limited by the memory constraints of standard VMs.  
+
+The high-memory VMs have a higher Credit rate than standard VMs and are
+available upon request. In the Run Configuration panel, they are labeled
+as **1.5X, 2X, 3X**, and so on, allowing you to distinguish between
+standard VMs and high-memory VMs. 
+
+ 
+
+For example, if an 8-core Virtual Machine is labeled as 2X in the Run
+Configuration panel, it will consume twice the normal Credits for that
+Simulation. Generally, a standard 8-core Virtual Machine consumes 0.67
+Credits for the first 5 minutes of a Simulation. If it is labeled as a
+high-memory VM with 2X, it will consume 1.34 Credits for the first 5
+minutes of the Simulation. 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Team%20Thunderbird/2X%20New%20New.png"
+width="722" height="365" />
+
+ 
+
+**NOTE:** This applies to both **Simulate** and **Analytics** Tier
+customers with Credit-Based Subscriptions. 
+
+------------------------------------------------------------------------
+
+### \[6\] Avoid Simulation Failures with a Warning Message for Missing Report Object
+
+Each Model requires a **Report** object membership to Run successfully
+without any Simulation failures. You will now not be able to Run a Model
+if the Report object membership is missing. 
+
+ 
+
+Whenever you try to Run a Model without a Report object membership, the
+system will display an error message on the Run Configuration panel
+indicating the ***“selected Model is missing a Report object membership.
+Add a Report object to avoid Simulation failure.”* **
+
+ 
+
+Example of an error message on the Run Configuration panel: 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Team%20Thunderbird/Error%20Message%20New.gif"
+width="716" height="361" />
+
+ 
+
+**NOTE:** This applies to both **Simulate** and **Analytics** Tier
+customers. 
+
+------------------------------------------------------------------------
+
+### \[7\] Updates to the Models Page Interface
+
+To enhance user experience and usability, we have implemented a few
+refinements to the Models page interface. These updates provide a more
+intuitive and efficient interaction with the platform. Refer to the
+details of the changes as mentioned below:
+
+ 
+
+- Renamed **Duplicate** to **Copy** and **View Objects and Properties**
+  to **Preset Details**.
+    
+- Re-located the **Duplicate** and **Delete** options under the
+  **Actions** column.
+
+ 
+
+            <img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Falcon/Models%20page%20UI%20enhancements.png"
+width="649" height="224" />
+
+ 
+
+These enhancements are designed to create a smoother and more efficient
+user experience.
+
+ 
+
+**NOTE:** This applies to both **Simulate** and **Analytics** Tier
+customers.
+
+------------------------------------------------------------------------
+
+## Model Building and Editing (Desktop Integration and Excel)
+
+### \[8\] Simplified Deletion of Objects and Properties in Excel Add-In for Efficient Data Management
+
+In the Excel Add-In, the ClassName and ClassName{Property} sheets now
+support the deletion of objects and properties. This update allows for
+more intuitive and efficient deletions, completing the user workflow by
+enabling them to add, edit, delete, and save data as part of their daily
+tasks.
+
+ 
+
+The two primary methods for deleting Objects or Properties are as
+follows: 
+
+ 
+
+1.  Select a row in the ClassName or Property sheet, right-click
+    anywhere on the row, and choose **Delete**. Click on the **Save
+    Data** button to save the changes to PLEXOS Cloud.   
+      
+    <img
+    src="../../assets/images/RN_2024/July%202024%20Release%20SS/Flamingo/Deletion%20of%20Object.gif"
+    width="577" height="222" />
+      
+2.  Delete a specific cell, such as a Class cell in the ClassName sheet
+    or a Property cell in the ClassName{Property} sheet, and click on
+    the **Save Data** button to save the changes to PLEXOS Cloud.  
+      
+    <img
+    src="../../assets/images/RN_2024/July%202024%20Release%20SS/Flamingo/Deletion%20of%20Specific%20cell.gif"
+    width="585" height="241" />
+
+ 
+
+This enhancement allows you to remove Objects or Properties from the
+database, reflecting changes immediately in any associated data
+representations.  
+
+ 
+
+**NOTE:** This applies to **Analytics** Tier customers only.  
+  
+Learn more about other exciting features of the [Excel
+Add-In.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm&rhsearch=Study%20upload)
+
+------------------------------------------------------------------------
+
+### \[9\] Automated Data Loading Process in One Click
+
+The Excel Add-In is now updated to automatically load the latest data
+when clicking the **SAVE DATA** button. When you make a change to any
+worksheet and click on the **SAVE DATA** button, it will automatically
+initiate the data loading process after a successful save
+operation. Previously, users had to click the **SAVE DATA** button first
+and then the **LOAD DATA** button separately to view the latest data.
+This enhancement will save your time by eliminating the need to load the
+data manually again.   
+
+  
+When selecting a new study, you must click on the **LOAD DATA** button
+initially. Thereafter, edits can be made to the worksheet, and clicking
+the SAVE DATA button will automatically initiate both the data saving
+and loading processes.  
+ 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Flamingo/Automatic%20Data%20Loading.gif"
+width="765" height="292" />
+
+ 
+
+**NOTE:** This applies to **Analytics** Tier customers only.  
+  
+Learn more about other exciting features of the [Excel
+Add-In.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm&rhsearch=Study%20upload)
+
+------------------------------------------------------------------------
+
+### \[10\] Targeted Membership Data Retrieval for Multiple Classes and Objects
+
+The Excel Add-In now supports filtering Membership data for multiple
+Classes and Objects. You can modify the **Membership** column in the
+**Template** or **Schema** sheet to tag one or more Classes and Objects,
+allowing you to fetch Membership data only for those specified. This
+enhancement is useful when working on a specific region and viewing data
+for particular Classes.
+
+ 
+
+Previously, the Membership column defaulted to **All**, fetching data
+for all Memberships. Now, you can target Objects with Memberships
+associated with the specified Classes and their respective Objects,
+providing more focused and relevant data retrieval. This feature
+enhances your data management and analysis capabilities by allowing you
+to target and retrieve Membership data relevant to specific Classes and
+Objects.
+
+ 
+
+In the GIF below, we initially loaded data with the Membership value set
+to **All**, resulting in 43 Generator Objects from all Nodes. Now, If we
+wish to view the Membership data for specific Nodes, we will enter the
+Node information in the Membership column (e.g.,
+Node.S1.S2.S3.S2_30.S4_230) and click the **LOAD DATA** button. As a
+result, we will see only 10 Generator Objects displayed. This functions
+as a filter, eliminating the need to manually filter the loaded data.  
+ 
+
+ 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Flamingo/Membership%20Object%20Filter.gif"
+width="732" height="276" />
+
+ 
+
+**NOTE:** This applies to **Analytics** Tier customers only.  
+  
+Learn more about detailed instructions on applying the Membership filter
+in the [Excel
+Add-In.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm&rhsearch=Study%20upload)
+
+------------------------------------------------------------------------
+
+## BI Analytics
+
+### \[11\] Instant Data Refresh with Refresh button on BI Reports and Executive Views
+
+The **BI Analytics** Reports under the **Solutions** page now include a
+new Refresh button that allows you to refresh the data widgets on the
+dashboard. Similarly, the **Executive View** Reports under the
+**Overview** page also include this new Refresh button. Previously, if
+widgets on these Reports did not load properly, it could cause the
+entire report to crash, requiring a browser tab reload to resolve the
+issue. 
+
+ 
+
+Now, with the new Refresh button, you can refresh the data widgets on
+the page to fix these issues without reloading the entire page. This
+enhancement ensures faster resolution, saving you valuable time. You can
+use the Refresh button once every 15 seconds.  
+
+ 
+
+**Refresh button on the BI Analytics tab:**
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Team%20Bluejay/Refresh%20Button%20-%20%20BI%20Analytics%20New.png"
+width="717" height="357" />
+
+ 
+
+**Refresh button on the Executive View: **
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Team%20Bluejay/Refresh%20Button%20-%20Executive%20View.png"
+width="719" height="359" />
+
+ 
+
+Learn more about how to use the BI Analytics feature and Executive Views
+in the detailed [BI
+Analytics](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Reports%2FHow_BI_Analytics_Dashboard_Enhances_the_Reporting_Experience.htm)
+and [Executive View in PLEXOS
+Cloud](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Reports%2FExecutive_View_in_PLEXOS_Cloud.htm)
+articles. 
+
+ 
+
+**NOTE:** This applies to **Analytics** Tier customers only. 
+
+------------------------------------------------------------------------
+
+## Administration (Simulation Management and Storage Management
+
+### \[12\] Storage Notifications for Admin and Non-Admin Users for Optimal PLEXOS Cloud Usage
+
+When your tenant’s storage capacity reaches or exceeds 100%, a
+notification will appear at the top of the PLEXOS Cloud interface. This
+notification encourages users to take appropriate actions to manage
+their tenant storage effectively. By default, a separate notification
+will appear for Admin and Non-Admin users as soon as their tenant’s
+storage consumption reaches between 95% - 100%. Once storage consumption
+exceeds 100%, the notification will update to reflect this status.
+
+ 
+
+These notifications aim to improve Storage Management and cost
+management for the organization. Refer to the details and screenshots of
+each notification for both Admin and Non-Admin users:
+
+ 
+
+**For Admin Users:**
+
+- Constant information about over consumption of storage until they
+  bring down their tenant’s allocated storage below 95%.
+    
+- Encourages the cleanup of unnecessary Studies and Solutions.
+    
+- Assists in managing organizational costs by suggesting storage cleanup
+  or contacting the Account Manager and Customer Success Manager for
+  additional storage.
+
+ 
+
+Notification when your tenant’s allocated storage reaches between
+95-100%. 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Harrier/storage%20alert_admin%20user%20between%2095-100%20new.png"
+width="627" height="124" />
+
+ 
+
+Notification when your tenant’s allocated storage reaches above 100%.
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Harrier/Storage%20alert%20for%20Admin%20User%20above%20100.png"
+width="629" height="104" />
+
+ 
+
+ 
+
+**For Non-Admin Users:**
+
+ 
+
+- Prompts you to delete old Solutions and Studies that you own or have
+  access to.
+
+ 
+
+Notification when your tenant’s allocated storage reaches between
+95-100% 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Harrier/Storage%20alert%20when%2095-100%20for%20Non-%20Admin.png"
+width="634" height="107" />
+
+ 
+
+Notification when your tenant’s allocated storage reaches above 100%
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Harrier/Storage%20alert_non%20admin_above%20100.png"
+style="cursor: nesw-resize;" width="633" height="104" />
+
+ 
+
+**NOTE:** This applies to both **Simulate** and **Analytics** Tier
+customers.
+
+  
+Learn more about [Storage Management in PLEXOS
+Cloud.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FManaging_Storage.htm&rhsearch=Excel%20Add)
+
+------------------------------------------------------------------------
+
+### \[13\] Addition of Datasets Info in the Subscription Page
+
+The Central License Manager (CLM) now includes a new **DATASET** tab
+under the **Subscription** page. In addition to the existing PLEXOS and
+AURORA tab, the DATASET tab provides tenant Admins with a list of
+datasets they purchased from Energy Exemplar. 
+
+ 
+
+The **DATASET** tab includes vital information such as Product Name,
+Product Description, and the Assigned To column, to provide Admins with
+a comprehensive overview of each dataset under their tenant.
+
+ 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Harrier/Dataset%20Tab.png"
+width="680" height="244" />
+
+ 
+
+The CLM uses this list of licensed datasets to control what datasets the
+users can copy to their tenant in the Marketplace. The **COPY TO MY
+TENANT** button of the purchased datasets is enabled for all users in
+the company.  
+ 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Sarus/Martkplace%20Playbooks.png"
+style="cursor: nwse-resize;" width="676" height="322" />
+
+ 
+
+Learn more about the other exciting features of the [Central License
+Manager.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FCentral_License_Manager_(CLM).htm&rhsearch=Excel%20Add)
+
+------------------------------------------------------------------------
+
+### \[14\] Download Datasets and User Information with a Click
+
+In the latest Central License Manager (CLM) update, we introduced a new
+**Download** button on the **Users** and **Subscription** pages,
+enhancing functionality and convenience for Admins. This feature enables
+Admins to retrieve dataset and user information in CSV or Excel formats,
+directly to their local machines.
+
+ 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Sarus/Download%20button_subscription%20page.png"
+width="617" height="270" />
+
+ 
+
+Learn more about the other exciting features of the [Central License
+Manager.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FCentral_License_Manager_(CLM).htm&rhsearch=Excel%20Add)
+
+------------------------------------------------------------------------
+
+## Integration and Automation - CLI/API
+
+### \[15\] Access the Solution Reports via the Command Line Interface (CLI)
+
+Using the Command Line Interface (CLI) you can now access and view a
+list of Solution Reports associated with a specific View ID that has
+been shared with you. This feature streamlines Report access by
+eliminating the need to navigate through the Executive View interface,
+making the process more efficient and automated. 
+
+ 
+
+It is beneficial for users who prefer command-line operations or require
+quick, scriptable access to report data, thereby enhancing productivity
+and simplifying the process of report management in the PLEXOS Cloud.  
+ 
+
+ 
+
+**       pxc solution view list**
+
+ 
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Harrier/Solution%20Reports%20via%20CLI.png"
+style="cursor: nesw-resize;" width="855" height="71" />
+
+ 
+
+**NOTE:** This applies to both **Simulate** and **Analytics** Tier
+customers.
+
+ 
+
+Learn more about these commands in the Solution Management section of
+the [Command Line
+Interface](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=CLI%2FCLI_Toolkit.htm&rhsearch=Storage%20Management).
+
+------------------------------------------------------------------------
+
+## Additional Improvements and Bug Fixes
+
+### \[16\] Access Additional Playbook Files for Enhanced Usability 
+
+Added a new **Miscellaneous Files** section to the **Playbooks** tab on
+the **Marketplace.** In this section, you can download additional files
+such as .xlsx, .xls, and .csv related to the selected Playbook. This
+allows you to easily access and utilize any additional files to use the
+Playbook effectively. 
+
+ 
+
+**NOTE**: The Miscellaneous Files section will only be available if
+there are additional files attached to the selected Playbook.
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Team%20Kestrals/Miscellaneous%20Files.png"
+width="715" height="358" /> 
+
+ 
+
+------------------------------------------------------------------------
+
+### \[17\] Streamlined Node Load Calculation with Demand Curtailed Property
+
+The Induced Flow Report shows different injections, available capacity,
+load, and PTDF value at identified buses contributing to the flow on the
+inspected transmission element. Previously, the Demand Curtailed
+property was not considered while calculating the Node Load for the
+Induced Flow Report on the Maps tab under the Solutions page. With this
+fix, the Demand Curtailed property will now be considered when
+calculating the Load factor for Nodes in the Induced Flow Report.  
+
+ 
+
+The system will now use the following formula for calculating the load
+factor for a node: 
+
+ 
+
+**Node Load = load + netMarketSales + acBranchLosses –
+demandCurtailed.**
+
+<img
+src="../../assets/images/RN_2024/July%202024%20Release%20SS/Team%20Canary/Load%20for%20Node.png"
+width="717" height="347" />
+
+ 

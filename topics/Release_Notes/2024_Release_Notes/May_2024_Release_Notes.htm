@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <meta name="generator" content="Adobe RoboHelp 2022"/>
+  <title>May 2024 Release Notes</title>
+  <meta name="topic-status" content="Draft"/>
+  <link rel="stylesheet" type="text/css" href="../../assets/css/default.css"/>
+  <meta name="rh-authors" content="Nageshwar"/>
+  <meta name="rh-index-keywords" content="Jan 2024 Release,January 2024 Release Notes"/>
+<meta name="robots" content="noindex, nofollow"/></head>
+<body onload="displayLastModifiedDate()">
+  <p style="color: white; font-size:10px; text-align: right;">Last updated on: <span data-field="date" data-format="MMMM DD, YYYY" style="color: white; font-size: 10px;">May 10, 2024</span></p>
+  <h1>May 2024 Release Notes</h1>
+  <p> </p>
+  <h1>Highlights of the May 2024 Release:</h1>
+  <ul>
+    <li><a href="#1one">Solution Output Analysis (Map, Grid, and Solution Reports)</a>
+      <ul>
+        <li>Analyze Output using Configurable Charts on Solutions Page</li>
+        <li>Enhanced Filtering: Sample Filtering in Solution Reports</li>
+      </ul>
+    </li>
+    <br/>
+    <li><a href="#2two">Model Execution </a>
+      <ul>
+        <li>Monitor Gas Simulations with Key Widgets on the Simulation Dashboard</li>
+        <li>Manage Long Running Simulations with Real-Time CPU, Memory, and Final Gap Widgets </li>
+        <li>Enhancing Workflow: Streamlined Model Reruns from the Simulations Page</li>
+        <li>Tracking Simulation Retries in Command Line Interface (CLI) for Efficient Simulation Management</li>
+        <li>Timely Alerts: Enhanced Long Running Simulation Notifications</li>
+        <li>Manage Email notifications for Version Rollback and Study Creation</li>
+      </ul>
+    </li>
+    <br/>
+    <li><a href="#3three">Model Building and Editing (Desktop Integration and Excel)</a>
+      <ul>
+        <li>Excel Add-In: Extract Solution Output using the Configuration sheet</li>
+        <li>Excel Add-In: Retain Formulas in Cells when Refreshing Solution Output Data</li>
+      </ul>
+    </li>
+    <br/>
+    <li><a href="#4four">Administration (Simulation Management and Storage Management)</a>
+      <ul>
+        <li>Analyze Monthly PLEXOS Cloud Usage</li>
+        <li>Minor Updates to the User Management Page</li>
+      </ul>
+    </li>
+  </ul>
+  <ul><br/>
+    <li><a href="#5five">Integration and Automation - CLI/API</a>
+      <ul>
+        <li>Instant Conflict Alert While Uploading Local Study Changes via Command Line Interface (CLI)</li>
+        <li>Enhancing CLI Usability by Removing “–callingApplication” (Internal) Command </li>
+      </ul>
+    </li>
+    <br/>
+    <li><a href="#6six">Additional Improvements and Bug Fixes</a>
+      <ul>
+        <li>Marketplace Enhancement: Access Water and Universal subcategories in Playbooks</li>
+        <li>Streamlined Auto-Archival: Enhancing Efficiency with a 24-Hour Cool-off Period</li>
+      </ul>
+    </li>
+    <br/>
+    <li><a href="#7seven">User Announcements</a>
+      <ul>
+        <li>Connect Quickly with the PLEXOS Cloud Support team</li>
+        <li>More effective use of Credits: 5-Minute Credit Calculation Interval</li>
+        <li>Enhanced Compatibility and Reduced File Sizes with Version 2 Solution Output Schema</li>
+        <li>Cloud Bridge End of Support</li>
+      </ul>
+    </li>
+  </ul>
+  <p> </p>
+  <h2 id="1one">Solution Output Analysis (Map, Grid and Solution Reports)</h2>
+  <h3>Analyze Output using Configurable Charts on Solutions Page</h3>
+  <p>The new Chart view enhances users&#39; data analysis experience by providing a visual representation of data, allowing exploration of trends and patterns through various forms such as Line, Bar, Area, and Scatter Charts. The Chart view makes it easy and more convenient for users to analyze and understand complex data so that they can make informed decisions in real-time. </p>
+  <p> </p>
+  <p>Users can access the Chart view from the <strong>Grid</strong> tab under the <strong>Solutions</strong> page. With the new Chart view analysis, users can seamlessly switch between Grid view and Chart view representations, facilitating a comprehensive analysis of the available Solutions. </p>
+  <p><img height="318" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/Chart Overview.png" width="633"/></p>
+  <p> </p>
+  <p>To view the output data in Grid and Chart views, users must select the desired Objects and Properties from the Properties panel. These selected Properties will be visible on the Primary and Secondary Y Axis of the Chart. By default, the Secondary Axis toggle will be in a disabled state. Users can enable the toggle to view Chart Type 2 and the Secondary Y Axis. </p>
+  <p> </p>
+  <p>For example, </p>
+  <p><img height="299" src="../../assets/images/RN_2024/Apr 2024 Release SS/Canary/Charting New UI/Release Notes/Selection of Properties.gif" width="638"/></p>
+  <p> </p>
+  <p>Key Benefits of the Chart view: </p>
+  <ul class="Disc">
+    <li><strong>Visual Representation: </strong>Charts provide a visual representation of data, making it easier for users to quickly grasp trends, patterns, and relationships within the data. </li>
+    <li><strong>Effective Data Analysis: </strong>The Chart view allows users to analyze the data in various forms such as Line, Bar, Area, and Scatter Charts. This provides versatility in data visualization for different analytical needs. </li>
+    <li><strong>Chart Customization Capabilities:</strong> The Chart view provides extensive customization options for analyzing the data in an easier way. Users can effortlessly rename the X and Y Axis, enable or disable the Secondary Axis, incorporate shapes onto the chart, implement Zooming and Autoscaling functionalities, Export Charts, reposition the legends and more. </li>
+    <li><strong>Effective Tooltips:</strong> Tooltips provide users with comprehensive information for the X Axis, Y Axis, and Values, offering immediate contextual understanding of data points as they hover over them. </li>
+    <li><strong>Save Layouts:</strong> Users can save the layout of their customized Charts, preserving their preferred configurations for future reference. This functionality ensures that users can easily revisit and maintain specific chart setups, saving valuable time in recreating preferred views. </li>
+    <li><strong>Simultaneous Analysis: </strong>Users can now analyze the Solutions concurrently in both Grid and Chart views, enabling them to make well-informed decisions based on multiple perspectives.</li>
+  </ul>
+  <p><img height="350" src="../../assets/images/RN_2024/Apr 2024 Release SS/Canary/Charting New UI/Release Notes/Overview Features.gif" width="702"/></p>
+  <p> </p>
+  <p>Refer to the screenshot below for Grid View and Chart View representation: </p>
+  <p><img height="394" src="../../assets/images/RN_2024/Apr 2024 Release SS/Canary/Charting New UI/Release Notes/Overview - Latest Chart View and Grid View.png" width="699"/></p>
+  <p> </p>
+  <p>To learn more about the detailed navigation steps and usage of the Grid and Chart view, refer to the complete <a href="../../Solutions/Maps_Tab/Output_Data_Grid_Page.htm">Output Data Grid</a> article.</p>
+  <p> </p>
+  <p><strong>NOTE: </strong>This applies to <strong>Analytics </strong>Tier customers only. </p>
+  <hr/>
+  <h3>Enhanced Filtering: Sample Filtering in Solution Reports</h3>
+  <p>Solution Reports, accessible from the Solutions page, now support <strong>Sample </strong>filtering for Monte Carlo Studies. Users can add sample filter variables to the JSON file, enabling them to filter columns and obtain desired values from different samples.  <br/>
+     <br/>
+    Previously, users could only use Object and Category filter variables to render columns for desired Objects and Categories. With this enhancement, users can now similarly utilize sample filter variables to obtain desired values from different samples. </p>
+  <p> </p>
+  <p>Navigate to the Reports tab under the Solutions page. Under <strong>My Reports,</strong> you can use the <strong>Kebab Menu</strong> (three-dot option) available on each report to edit the report and add sample filters, as shown in the screenshot below: </p>
+  <p><img height="359" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/Sample Filtering.png" width="750"/></p>
+  <p> </p>
+  <p><span><span><span></span></span></span><span data-contrast="none"></span></p>
+  <p><strong>NOTE:</strong> This applies to <strong>Analytics </strong>Tier customers only. </p>
+  <p> </p>
+  <p>Refer to the detailed <a href="../../Reports/Solution_Reports_in_PLEXOS_Cloud.htm">Solution Reports</a> help article for more details. </p>
+  <hr/>
+  <h2 id="2two">Model Execution</h2>
+  <h3>Monitor Gas Simulations with Key Widgets on the Simulation Dashboard</h3>
+  <p>The Simulation Dashboard, accessible from the Simulations page, now supports real-time progress updates and key metrics for Gas Models. Users can now view newly added Gas widgets such as <strong>Gas Demand, Gas Supply/Gas Production, Gas Shortage, </strong>and <strong>Gas Price</strong> related to Gas Simulations. </p>
+  <p> </p>
+  <p>The Simulations page allows users to monitor both in-progress and completed Simulations. Users can utilize the <strong>Kebab Menu </strong>(three-dot option) available on each Simulation to navigate to the Simulation Dashboard.  Previously, users could only view Power Models widgets on the Simulation Dashboard. </p>
+  <p> </p>
+  <p><strong>NOTE:</strong> For PLEXOS Versions 9.2 R07 and above, the <strong>Gas Supply</strong> widget is shown instead of the <strong>Gas Production</strong> widget. </p>
+  <p> </p>
+  <p>Example of Gas widgets on the Simulation Dashboard for Engine Versions <strong>9.2 R07 and above: </strong></p>
+  <p><img height="362" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/GAS Widgets/Overview - with Gas unhighlight.png" style="cursor: nesw-resize;" width="725"/></p>
+  <p> </p>
+  <p>Example of Gas widgets on the Simulation Dashboard for Engine Versions <strong>9.2 R06 and below:</strong> </p>
+  <p><img height="346" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/GAS Widgets/Gas Production.png" width="726"/></p>
+  <p> </p>
+  <p>Refer to the detailed <a href="../../Simulations/Simulation_Monitoring_Dashboard.htm">Simulation Dashboard</a> help article to understand the requirements for Gas Widgets and steps to access the Simulation Dashboard. <br/>
+     <br/>
+    <strong>NOTE: </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers. 
+  </p>
+  <hr/>
+  <h3>Manage Long Running Simulations with Real-Time CPU, Memory, and Final Gap Widgets </h3>
+  <p>The Simulation Dashboard now includes additional widgets for <strong>CPU Usage </strong>and <strong>Memory Usage</strong> to provide clearer insights into Virtual Machine (VM) Performance and the <strong>Final Gap</strong> widget for active Simulations. These widgets display the data exclusively when a Simulation is in the “In progress” state, aiding in managing long-running simulations such as for the LT plan where we have single-step simulations. After the June release, users can view these widgets for “Successful” Simulations as well. </p>
+  <p> </p>
+  <p>These widgets are beneficial for executing long LT models, where these long-running models sometimes hang or crash without indicating the cause of the issue. These widgets allow users to track the status of LT simulations and take corrective actions. </p>
+  <p> </p>
+  <p>On the Simulations page, users can utilize the <strong>Kebab Menu</strong> (three-dot option) available on each Simulation to navigate to the Simulation Dashboard. </p>
+  <p> </p>
+  <p>Example of the Final Gap, CPU Usage and Memory Usage widgets on the Simulation Dashboard: </p>
+  <p><img height="342" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/Memory Widgets/Memory Widgets.png" width="688"/></p>
+  <p> </p>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers. </p>
+  <p> </p>
+  <p>Refer to the detailed <a href="../../Simulations/Simulation_Monitoring_Dashboard.htm">Simulation Dashboard</a> help article for steps to access the Simulation Dashboard. </p>
+  <hr/>
+  <h3>Enhanced Enhancing Workflow: Streamlined Model Reruns from the Simulations Page</h3>
+  <p>Users can now Rerun Models directly from the Simulations page using the newly added <strong>Rerun </strong>button. This button can be accessed from the <strong>Kebab Menu </strong>(three-dot option) of each Simulation listed on the page.  </p>
+  <p> </p>
+  <p>This feature proves beneficial when users observe anything unusual on the Simulation Dashboard or in the log files, or when they wish to Rerun the Simulations that have Failed or Completed with errors directly from the Simulations page. It streamlines the process of rerunning the Model without the need to switch to desktop, the Excel Add-In, or the Models page. </p>
+  <p><img height="343" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/Rerun Option/Rerun.png" width="692"/></p>
+  <p>After clicking on the Rerun button, users will be prompted to fill in the details on the Run Configuration panel to Run the Model. </p>
+  <p> </p>
+  <p>The Rerun button will not be available in two specific instances: </p>
+  <ol class="Decimal">
+    <li>The Rerun button will not be available for the Chronological Split Child Simulation Type.<br/>
+      <img height="273" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/Rerun Option/Split Child.png" width="653"/>
+    </li>
+    <li>The Rerun button will not be available when users select multiple Simulations. Users can only use the Rerun button for one Simulation at a time.<br/>
+      <img height="291" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/Rerun Option/Multiselect.png" width="656"/>
+    </li>
+  </ol>
+  <p> </p>
+  <p><strong>NOTE: </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers. </p>
+  <p> </p>
+  <p>Refer to the detailed <a href="../../Models/Run_Configuration_Panel.htm">Run Configuration Panel</a> help article for more details on how to Run the Model.  </p>
+  <hr/>
+  <h3>Tracking Simulation Retries in Command Line Interface (CLI) for Efficient Simulation Management</h3>
+  <p>This functionality is supported in the latest CLI version 1.5.1199.125. </p>
+  <p> </p>
+  <p>The Simulation field response now includes two new fields: <strong>RetryCount</strong> and <strong>Retries.</strong> When users enter the command<strong> &quot;pxc simulation list --simulationId &lt;xxxxxxxx&gt;,&quot;</strong> they will notice these additional fields in the response. The <strong>RetryCount</strong> field assist users in tracking the number of retries made for any failed Simulation, while the <strong>Retries </strong>field specifies the Status and Simulation ID for which this retry occurred. </p>
+  <p><img height="567" src="../../assets/images/RN_2024/May 2024 Release SS/Flamingo/Track Simulation Retries.png" width="663"/></p>
+  <p> </p>
+  <p>Tracking Simulation Retries allows users to easily determine whether a Failed Simulation has been Retried or not. Additionally, users can quickly identify which specific Simulation prompted the Retry. </p>
+  <p> </p>
+  <p>Please note that if a simulation was retried three times, we only receive RetryCount and Retry details for the initially triggered Simulation ID. The remaining Simulation IDs will have a RetryCount of 0 and no retry details. Refer to the example below, Showing the RetryCount as 3 and Retry details available only for the First Simulation ID, while the other Simulation IDs will have a RetryCount of 0 and no retry details. </p>
+  <p><img height="543" src="../../assets/images/RN_2024/May 2024 Release SS/Simulation retries for 1 ID.png" width="486"/></p>
+  <p> </p>
+  <p><img height="435" src="../../assets/images/RN_2024/May 2024 Release SS/Retry count 0.png" width="489"/></p>
+  <p> </p>
+  <p><strong>NOTE: </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers. </p>
+  <hr/>
+  <h3>Timely Alerts: Enhanced Long Running Simulation Notifications</h3>
+  <p>Users will now receive a single email notification for each Simulation that is in an &quot;in-progress&quot; state for more than 24 hours. Previously, users received one email per day per user, summarizing the total number of Simulations running for more than 24 hours. </p>
+  <p> </p>
+  <p>This enables users to promptly identify stuck or long-running Simulations, allowing them to take appropriate actions, such as continuing or canceling the ongoing Simulation. </p>
+  <p> </p>
+  <p>Additionally, the new email notification includes additional information such as Study Name, Model Name, Triggered On, and Credits Used details. This allows users to easily identify the Simulations directly from the email notification itself. </p>
+  <p> </p>
+  <p>For Core Based Tenant:</p>
+  <p><img height="543" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/Email notification/For Core User.png" width="493"/></p>
+  <p> </p>
+  <p>For Credit Based Tenant: </p>
+  <p><img height="540" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/Email notification/For Credit User.png" width="494"/></p>
+  <p> </p>
+  <p>By default, email notifications for Long Running Simulations are enabled.  Refer to the steps shown in the GIF below to enable or disable these notifications: </p>
+  <p><img height="350" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/Email notification/Enable OR Disable.gif" width="700"/></p>
+  <p> </p>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers. </p>
+  <hr/>
+  <h3>Manage Email notifications for Version Rollback and Study Creation</h3>
+  <p>Configure and manage the email preferences for your Studies using the new <strong>Version Rollback Notification</strong> and <strong>New Study From Version Notification </strong>toggle added in the <strong>Profile Name &gt; Preferences &gt; Email Preferences </strong>section. Refer to the details of each toggle as mentioned below: </p>
+  <ul class="Disc">
+    <li><strong>Version Rollback Notification: </strong>When a user Rollback to a specific version from an existing one, they can now choose to enable or disable email notifications for the <strong>Successful, Failed, </strong>or <strong>Both</strong> Rollback status. </li>
+    <li><strong>New Study From Version Notification: </strong>When a user creates a new Study from a specific version in the <strong>Versions </strong>tab, they can now choose to enable or disable email notifications for the <strong>Successful, Failed, </strong>or <strong>Both</strong> Study creation status. </li>
+  </ul>
+  <p><img height="331" src="../../assets/images/RN_2024/May 2024 Release SS/Falcon/Email notifications for Version Rollback and New Study Creation.gif" width="695"/></p>
+  <p>These toggles provide users greater control over the emails they receive for the Version Rollback and New Study Creation process, allowing them to focus on their work without being distracted by unwanted notifications. <br/>
+     </p>
+  <p>To manage these preferences, navigate to the <strong>Profile Name &gt; Preferences &gt; Email Preferences </strong>section. By default, the toggle is switched on, but users can configure it to receive email notifications for the required status(es). </p>
+  <p> </p>
+  <p><strong>NOTE: </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers. </p>
+  <hr/>
+  <h2 id="3three">Model Building and Editing (Desktop Integration and Excel)</h2>
+  <h3>Excel Add-In: Extract Solution Output using the Configuration sheet</h3>
+  <p>The Excel Add-In now includes a new <strong>Solution Output Query Configuration</strong> table in the <strong>Configs (Configurations)</strong> sheet that you can manage exclusively under the <strong>OUTPUT DATA</strong> tab. This table lets you configure and retrieve Cloud Solution Output Data directly into the Excel by specifying the details such as Study, Model, Solution, Layout, and Sheet Name. This allows you to edit the values in the <strong>Solution Output Query Configuration </strong>table and extract multiple Solutions’ Output Data (Up to five) with a single click.  <br/>
+     </p>
+  <p>This feature simplifies the process of extracting Cloud Solution Output within the Excel Add-In. Previously, Modelers faced the repetitive and time-consuming task of running multiple queries to gather data for their Excel dashboards.  <br/>
+     </p>
+  <p>Now, users can easily set up a Configuration sheet for each Study, enabling them to fetch up to five relevant Solution outputs with just one click. This not only saves users time but also enhances user-friendliness, making the process more efficient and intuitive. Additionally, the Excel Add-In includes a <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm">Formula Persistence</a> feature. This ensures that if your Excel Dashboard is linked to these Simulation Outputs, it will automatically update with each new Simulation you execute, ensuring that your Excel Dashboard always reflects the most current data.<br/>
+    <br/>
+     
+  </p>
+  <p><img height="287" src="../../assets/images/RN_2024/May 2024 Release SS/Flamingo/Solution Output Query homepage gif.gif" width="754"/></p>
+  <p> </p>
+  <p><strong>NOTE:</strong> This applies to <strong>Analytics</strong> Tier customers only. <br/>
+     </p>
+  <p>Learn more about the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm">Microsoft Excel Add-In</a>.</p>
+  <hr/>
+  <h3>Excel Add-In: Retain Formulas in Cells when Refreshing Solution Output Data-In</h3>
+  <p>We have enhanced the data refresh capabilities of the Excel Add-In to ensure the integrity of links to worksheets containing PLEXOS Model data during updates. With the new Formula Persistence for Output Data feature, refreshing all linked worksheets is now seamless.  </p>
+  <p> </p>
+  <p>Users can now easily create Graphs, Charts, or Tables based on Simulation results using formulas, and provide references of the Output Sheet in their sheet to persist the value of that field upon refresh on the Output Sheet. This feature not only maintains custom formulas for Output Data or Datafile values but also streamlines Model update procedures. <br/>
+     </p>
+  <p> </p>
+  <p><strong>NOTE: </strong>This applies to <strong>Analytics</strong> Tier customers only. <br/>
+     </p>
+  <p>Learn more about the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm&amp;rhsearch=Storage">Retaining Formulas for Input and Output Data</a>.</p>
+  <hr/>
+  <h2 id="4four">Administration (Simulation Management and Storage Management</h2>
+  <h3>Analyze Monthly PLEXOS Cloud Usage</h3>
+  <p>Stay ahead of the curve as a PLEXOS Cloud Admin with our latest Cloud Usage Summary feature. Cloud Admins will receive a Monthly PLEXOS Cloud Usage Summary email, which shows an in-depth analysis of the PLEXOS Cloud application&#39;s usage for their Tenant. This email provides Admins with crucial insights into the application&#39;s monthly activities, tailored separately for Credit Based and Core Based customers. Analyzing these details enables Admins to stay fully informed about what&#39;s happening within the platform to make informed decisions and take any necessary actions to optimize performance and efficiency. </p>
+  <p> </p>
+  <p>The Admins will receive this email on the 3rd day of each month covering the PLEXOS Cloud usage summary for the previous month, spanning from the first to the last day. While Admins cannot change this schedule, they have the flexibility to manage this email notification under the <strong>Preferences &gt; Email Preferences &gt; Others</strong> section.  </p>
+  <p> </p>
+  <p>By default, the toggle is enabled to receive monthly PLEXOS Cloud Usage email, but Admins can disable the toggle if needed. </p>
+  <p> </p>
+  <p>Refer to the details of the email as mentioned below:   </p>
+  <p><strong>For Core Based Customers:</strong> </p>
+  <ul class="Disc">
+    <li>Cloud Burst Usage (Consumed vs Remained) </li>
+    <li>Concurrent Cores Usage </li>
+    <li>Triggered Simulations Analysis </li>
+    <li>New Study Created and Deleted  </li>
+    <li>Total Allocated, Consumed, and Available Storage </li>
+    <li>Link to Release Notes, Knowledge Articles and Support Ticket </li>
+  </ul>
+  <p><img src="../../assets/images/RN_2024/May 2024 Release SS/Monthly PLEXOS Cloud Usage Email_Core_Based.png"/></p>
+  <p> </p>
+  <p><strong>For Credit Based Customers: </strong></p>
+  <ul class="Disc">
+    <li>Compute Credits Usage </li>
+    <li>Concurrent Cores Usage </li>
+    <li>Triggered Simulations Analysis </li>
+    <li>New Study Created and Deleted  </li>
+    <li>Total Allocated, Consumed, and Available Storage </li>
+    <li>Link to Release Notes, Knowledge Articles and Support Ticket </li>
+  </ul>
+  <p><img height="1059" src="../../assets/images/RN_2024/May 2024 Release SS/Harrier/Monthly PLEXOS Cloud Usage Email.png" width="459"/></p>
+  <p> </p>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers. </p>
+  <hr/>
+  <h3>Minor Updates to the User Management Page</h3>
+  <p>To better serve its intended purpose, we have renamed the <strong>Users</strong> page to <strong>User Settings,</strong> emphasizing its focus on managing the Credits for each user. Additionally, we have introduced minor additions to improve the overall usability of the User Settings page as mentioned below: </p>
+  <ul class="Disc">
+    <li><strong>User ID Column: </strong>Shows the unique<strong> User ID</strong> for each user. Admins can use this ID to uniquely identify users and share it with the Support team when needed. <br/>
+      <img height="287" src="../../assets/images/RN_2024/May 2024 Release SS/Harrier/User ID column.png" width="604"/>
+    </li>
+    <li><strong>Status Column:</strong> Shows the status of the User as <strong>(Active or Email not Verified). <br/>
+        <img height="143" src="../../assets/images/RN_2024/May 2024 Release SS/Harrier/Status column.png" width="611"/></strong>
+      <ul>
+        <li>&quot;Active&quot; indicates that the user&#39;s email has been verified, and they are actively using PLEXOS Cloud. </li>
+        <li>&quot;Email not Verified&quot; status indicates that the user has not verified their email and has never logged in to PLEXOS Cloud. </li>
+      </ul>
+    </li>
+  </ul>
+  <p> </p>
+  <p><strong>ADD NEW USER button </strong></p>
+  <p>When clicking on the<strong> ADD NEW USERS</strong> button, users leveraging the Central License Manager (CLM) will get redirected to the<strong> CLM &gt; Users </strong>page. </p>
+  <p>  </p>
+  <p><strong>NOTE: </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers. </p>
+  <hr/>
+  <h2 id="5five">Integration and Automation - CLI/API</h2>
+  <h3>Instant Conflict Alert While Uploading Local Study Changes via Command Line Interface (CLI)</h3>
+  <p>Users will now notice the following error message, if a conflict arises while Pulling or Pushing the Local Study changes through the Command Line Interface (CLI) to the PLEXOS Cloud: </p>
+  <p> </p>
+  <p><strong>UNIQUE constraint failed due to conflict when performing study sync operation because at least one field was modified by two users at the same time.</strong></p>
+  <p> </p>
+  <p><img src="../../assets/images/RN_2024/May 2024 Release SS/Flamingo/CLI conflict error message.png" style="cursor: nwse-resize;"/></p>
+  <p> </p>
+  <p>This error typically occurs due to conflicts, where you might already have some changes, you are trying to pull, or you have upgraded your local XML with a newer/older version of PLEXOS before pulling the changes. <br/>
+     </p>
+  <p>Detecting conflicts at this stage helps users understand the reason for the Study Pull or Push failure via CLI and lets them decide whether to escalate this issue for troubleshooting further or not. <br/>
+     </p>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate</strong> and <strong>Analytics</strong> Tier customers.  </p>
+  <p> </p>
+  <p>Learn more about the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=CLI%2FCLI_Toolkit.htm&amp;rhsearch=Storage">Command Line Interface (CLI).</a></p>
+  <hr/>
+  <h3>Enhancing CLI Usability by Removing “–callingApplication” (Internal) Command </h3>
+  <p>We have removed the command option <strong>“—callingApplication&quot;</strong> existed under the <strong>study find --help</strong>. This command option was intended for internal use only and not for external user interaction.  </p>
+  <p> </p>
+  <p>This adjustment helps maintain clarity and focus within the command interface, ensuring that users utilize the available functionalities without unnecessary clutter or confusion. </p>
+  <p> </p>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate</strong> and <strong>Analytics</strong> Tier customers. </p>
+  <p> </p>
+  <p>Learn more about the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=CLI%2FCLI_Toolkit.htm&amp;rhsearch=Storage">Command Line Interface (CLI).</a></p>
+  <hr/>
+  <h2 id="6six">Additional Improvements and Bug Fixes</h2>
+  <h3>Marketplace Enhancement: Access Water and Universal subcategories in Playbooks</h3>
+  <p>The Marketplace now offers <strong>Water </strong>and <strong>Universal</strong> subcategories for Playbooks alongside the existing Gas and Electric Playbooks. Users can access these newly added subcategories from the Playbooks tab available on the PLEXOS Cloud Marketplace. </p>
+  <p><img height="261" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/Marketplace.png" width="695"/></p>
+  <hr/>
+  <h3>Streamlined Auto-Archival: Enhancing Efficiency with a 24-Hour Cool-off Period</h3>
+  <p>We have added a 24 Hours cool-off period to the Solution Auto-Archival process. Any new Solution which is recently created will not be considered for Auto-Archival for the next 24 hours even if it falls under the criteria of Auto-Archival.  </p>
+  <p> </p>
+  <p>For example, if the Auto-Archival process is scheduled to begin at 1 AM today, it will consider the Solutions available for Archival before 1 AM yesterday (following a 24-hour cool-off period). <br/>
+     </p>
+  <p><strong>NOTE: </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers. </p>
+  <hr/>
+  <h2 id="7seven">User Announcements</h2>
+  <h3>Connect Quickly with the PLEXOS Cloud Support team</h3>
+  <p>NOTE: This feature is currently only available to<strong> North America </strong>region customers. </p>
+  <p> </p>
+  <p>The new <strong>Chat with Support</strong> feature is available on the PLEXOS Cloud for users now. This feature enables users with fast and easy access to Energy Exemplar’s live Support Analysts facilitating prompt reporting of any PLEXOS or PLEXOS Cloud issues directly within the PLEXOS Cloud Interface. </p>
+  <p> </p>
+  <p>Users can access the Chat with Support icon located at the bottom-right corner of the PLEXOS Cloud Interface. This icon is visible to users only when Energy Exemplar Support Analysts are online- 24 hours a day from Monday through Friday. If all Support Analysts are offline or busy, users will not see the Chat with Support icon. </p>
+  <p><img height="303" src="../../assets/images/RN_2024/May 2024 Release SS/Harrier/Chart with Support Overview.gif" width="636"/></p>
+  <hr/>
+  <h3>More effective use of Credits: 5-Minute Credit Calculation Interval</h3>
+  <p>We have refined our Credit Calculation method for Simulation Runs, transitioning to a more efficient <strong>5-minute interval </strong>block structure. </p>
+  <p> </p>
+  <p>Previously, when users initiated a Model Run, the system used to deduct the Credit value for the first 15 minutes and subsequently every 5 minutes until the Simulation was completed. With our updated approach, Credits will now be deducted in 5-minute interval blocks throughout the Simulation. This new Credit Calculation method is more beneficial for Models with shorter execution time, as it allows users to Run these Models with 1/3rd of the Credits compared to the old Credit Calculation Method, with no additional cost.<br/>
+    This improvement streamlines credit utilization for users, making it more efficient.</p>
+  <p> </p>
+  <p>Refer to the example and formula below to understand the new Credit Calculation Method: </p>
+  <p> </p>
+  <ul class="Disc">
+    <li>If the Simulation Run time is <strong>less than 5 minutes</strong> on a <strong>2 Core Machine,</strong> the system will deduct <strong>0.17 Credits</strong> for that Simulation. Similarly, if the Simulation Run time is <strong>10 minutes </strong>on a <strong>2 Core Machine,</strong> the system will deduct 0.17 Credits for the first 5 minutes and continue adding for each subsequent 5-minute interval until the Simulation is completed. For instance, for a 10-minute Simulation, the system will deduct approximately <strong>0.34 Credits</strong> (0.17 +0.17).    <br/>
+      <img height="329" src="../../assets/images/RN_2024/May 2024 Release SS/Team Thunderbird/Credit Calculation/Credit Calculation.png" width="660"/> 
+    </li>
+  </ul>
+  <p><strong>NOTE: </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics</strong> Tier customers who are Credit-Based Subscribers. </p>
+  <hr/>
+  <h3>Enhanced Compatibility and Reduced File Sizes with Version 2 Solution Output Schema [Coming in June Release]</h3>
+  <p>The updated format of the Solution Output, known as Parquet Version 2 (v2) schema is a newer version of the Parquet file format designed for efficient data storage and retrieval. The system considers the Parquet (v2) schema as the default choice for all Simulation Runs.  <br/>
+     <br/>
+    Currently, users have the option to select the <strong>Legacy (v1) schema </strong>in the Run Configuration panel. <br/>
+      </p>
+  <p>However, after the June release, the <strong>Legacy (v1)</strong> schema option will be removed from the Run Configuration panel. Until the September release, users can continue to utilize the (v1) schema with the CLI. The Legacy (v1) schema will no longer be supported after the September release. Consequently, all runs initiated through any mechanism, such as CLI, API, or from the Run Configuration, will default to the Parquet v2 format.</p>
+  <p> </p>
+  <p>This transition from the (v1) schema to the (v2) schema aims to reduce file sizes through enhanced compression techniques. </p>
+  <p> </p>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate</strong> and <strong>Analytics</strong> Tier customers. </p>
+  <p> </p>
+  <p>Learn more about Parquet file format, in the <a href="../../CLI/Parquet_V2_Overview.htm">Parquet V2 Overview</a> article.   </p>
+  <hr/>
+  <h3>Cloud Bridge End of Support </h3>
+  <p>Starting June 2024, Energy Exemplar will no longer support Cloud Bridge. This means the end of technical support, security updates, and ensured compatibility of Cloud Bridge with new releases of PLEXOS Cloud and related products. </p>
+  <p> </p>
+  <p>To facilitate a smooth transition, we encourage you to leverage the PLEXOS Cloud Toolkit (CLI) with the Desktop-To-Cloud Integration. This offers a seamless experience for users to build and edit their models on the PLEXOS desktop while running simulations and analyzing output in the PLEXOS Cloud. </p>
+  <p>  </p>
+  <p>Click to learn more about the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/Cloud_Integration_with_PLEXOS_Desktop/PLEXOS_Cloud_Integration_with_PLEXOS_Desktop.htm">PLEXOS Desktop to Cloud Integration. </a></p>
+  <p> </p>
+  <p> </p>
+
+</body></html>

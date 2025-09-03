@@ -1,0 +1,267 @@
+# Parquet V2 Overview
+
+Contents
+
+1.  [Overview](#1)
+2.  [Additional PLEXOS Toolkit Changes for Parquet (v2)](#2)
+3.  [Limitation](#4)
+
+## Overview
+
+Parquet Version 2 (v2) schema is a newer version of the Parquet file
+format, which is an open source, column-oriented data file format
+designed for efficient data storage and retrieval. The system considers
+the Parquet (v2) schema as the default choice for all Simulation Runs
+whenever users run any simulation.
+
+The option to select the Legacy (v1) schema is available in the Run
+Configuration panel. If required, you  can simply enable the toggle for
+Legacy (v1) schema to utilize it for their selected Simulations.
+
+The Parquet (v2) schema has the following benefits over the Legacy (v1)
+schema: 
+
+1.  **Enhanced Compression:** Reduces file size and improves the
+    read/write performance by leveraging delta encoding for sorted
+    timestamp columns.
+      
+2.  **Support for Block Reporting Querying:** Introduces a phase table
+    that links reporting blocks to interval periods, facilitating block
+    reporting querying use-cases. 
+      
+3.  **Compatibility with PLEXOS 10:** Allows users to open the Parquet
+    output just like the native PLEXOS zip Solution in PLEXOS desktop,
+    enhancing interoperability between Desktop and Cloud. 
+      
+4.  **Expanded Information:** Includes additional data from the PLEXOS
+    Solution ZIP file to support more querying use-cases. This
+    encompasses membership information beyond reported properties, extra
+    tables, and columns for master schema data. This reduces the need to
+    join output data with input data to gain a comprehensive system
+    view. 
+
+  
+New options have been added in the Simulation Enqueue request JSON body
+when using the ‘PLEXOS-Cloud Simulation Enqueue’ command to enqueue
+Simulations. This is via a SolutionOptions object within the existing
+SimulationOptions object. This SolutionOptions object has a property
+called "ParquetSchemaVersion" which is an integer denoting the schema
+version of the Parquet Files being requested, either 1 or 2.
+
+  
+This SolutionOptions object is optional and will be default to the
+current value of schema Version 1 if it is not specified otherwise, so
+existing scripts will continue to work as expected with no changes.
+
+  
+**Find below an example of the top-level request JSON body with this
+option being specified to request Version 2 schema files:**
+
+*  
+"SimulationOptions": {*
+
+*"Locale": 1033,*
+
+*"EnableRealTimeLog": true,*
+
+*"SolutionOptions": {*
+
+ 
+
+*"ParquetSchemaVersion":2*
+
+*}*
+
+* },*
+
+*"SimulationData": \[*
+
+*{*
+
+*"Type": "ChangesetDatabase"*
+
+*},*
+
+*{*
+
+*"Type": "TimeseriesZipped"*
+
+*}*
+
+*\],*
+
+*"SimulationEngine": {*
+
+*"EngineId": "c99f5481-61da-4199-8cec-e354ba17b7fe" *
+
+*}*
+
+ 
+
+**NOTE**: This is only a sample of a portion of a full request and does
+not include every option to make a full enqueue request.
+
+------------------------------------------------------------------------
+
+## Additional PLEXOS Cloud Toolkit Changes for Parquet Version 2
+
+Alongside the introduction of the new Object and Property fields in the
+Simulation Enqueue request body, Parquet Version 2 schema files have
+been integrated into several other aspects of the PLEXOS Cloud Toolkit
+as well:
+
+- All the commands under ‘PLEXOS-Cloud Solution Convert’ now have an
+  additional option to specify the schema version of the output database
+  after conversion.
+
+<span style="font-size:11pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif"><img src="../assets/images/image98.png"
+style="width: 422px; height: 158px;" height="308"
+alt="A screen shot of a computer Description automatically generated" /><span lang="EN-US"
+style="color:black"></span></span></span></span>
+
+- The response records of the ‘plexos-cloud solution list’ command now
+  have an additional property for “TypeVersion.” For most types, this
+  will be “NULL,” but for types with Parquet files, this can be either 1
+  or 2, denoting the Parquet schema version that was requested.
+
+<span style="font-size:11pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif"><img src="../assets/images/image99.png"
+style="width: 422px; height: 158px;"
+alt="A computer screen shot of a computer code Description automatically generated" /><span lang="EN-US"
+style="color:black"></span></span></span></span>
+
+ 
+
+**<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" />NOTE:** These
+changes for the Parquet Schema Version on both the ‘solution list’ and
+‘simulation enqueue’ command also apply to direction API (Application
+Programming Interface) integration for both enqueuing Simulations and
+listing Solution types.
+
+ 
+
+**Specific Schema Change Details for Parquet Version 2 Parquet Files**:
+
+\[1\] All partitions under the data Parquet files will utilize ZSTD
+compression encoding and Delta Binary Packed.
+
+- <span style="font-size:11pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif"><a
+  href="https://parquet.apache.org/docs/file-format/data-pages/encodings/#a-namedeltaencadelta-encoding-delta_binary_packed--5"
+  style="color:#0563c1; text-decoration:underline">https://parquet.apache.org/docs/file-format/data-pages/encodings/#a-namedeltaencadelta-encoding-delta_binary_packed--5</a></span></span></span>
+
+\[2\] Additional Columns on full_key_info Table:
+
+1.  **ParentObjectCategoryName -** This column represents the name of
+    the parent object category associated with a collection. It provides
+    a human-readable identifier for the parent category in the hierarchy
+    of objects. For example, in a system-line membership, the parent
+    object category might be **System**, which relates to the parent
+    class defined in the schema.  
+      
+2.  **ChildObjectCategoryName -** Represents the name of the child
+    object category associated with a collection. This column identifies
+    the child category in the hierarchy of objects and is a counterpart
+    to the parent category. For example, the child object category might
+    be a Line in a system-line membership.  
+      
+3.  **ParentClassLangId - **This column stores the Lang ID of the parent
+    class in a collection. The Lang ID is a persistent identifier that
+    remains constant across all PLEXOS versions, uniquely identifying
+    the parent class. For example, the parent class for a system-line
+    membership would have a fixed Lang ID (e.g., "1" for "System").  
+      
+4.  **ChildClassLangId -** This column stores the Lang ID of the child
+    class in a collection. Similar to the ParentClassLangId, this is a
+    persistent identifier that uniquely identifies the child class
+    across all PLEXOS versions. For example, in a system-line
+    membership, the child class **Line** would have a consistent Lang ID
+    (e.g., "11").  
+      
+5.  **CollectionLangId -** This represents the Lang ID of the collection
+    itself, which uniquely identifies the specific relationship between
+    a parent and child class. This Lang ID remains consistent across
+    PLEXOS versions, ensuring the collection's definition is stable. For
+    example, the collection representing the relationship between
+    **System** and **Line** might have a Lang ID of "57."  
+      
+6.  **PropertyLangId -** This column stores the Lang ID of a specific
+    property, ensuring it is uniquely identifiable across all PLEXOS
+    versions, regardless of changes to primary keys or other
+    identifiers. For example, the **Shadow Price** property may have a
+    consistent Lang ID of **742**, enabling version-independent tracking
+    and querying.  
+      
+7.  **SeriesId -** The Series ID serves as a key representing a specific
+    value (originating from PLEXOS) for a particular Period ID. It
+    functions as the primary key for the data table in the output
+    Parquet file.
+      
+
+<span style="font-size:11pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif"></span></span></span>
+
+\[3\] Additional Column on t_class Table:
+
+- Inherits_from
+
+\[4\] New Table for "membership_info":
+
+- Contains a subset of columns from full_key_info directly related to
+  membership information, including parent/child object and class
+  columns, and collection columns.
+- This table can be used in the near future to address network topology
+  membership dependencies in the input database when analyzing
+  congestion
+  insights.<span style="font-size:11pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif"></span></span></span><span style="font-size:11pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif"></span></span></span>
+
+\[5\] New Table for "phase":
+
+- Maps simulation intervals to reporting periods by each phase
+  (Interval_id, Phase_Type_Id, Period_Id).
+- Designed to facilitate use-cases involving block reporting, especially
+  when parquet data is flattened at the interval level. This table
+  allows the construction of one-to-many mappings between interval
+  periods and reporting "block" periods.
+
+\[6\] Inclusion of Multiple Tables from the Original PLEXOS Output
+Database:
+
+- T_class_group
+- T_collection
+- T_property
+- T_unit
+
+ 
+
+These tables follow the same schema design as the PLEXOS database and
+are primarily included to reduce the need to access the input database
+for additional information, such as complement collection names and
+property units.
+
+------------------------------------------------------------------------
+
+## Limitation
+
+The PLEXOS Cloud Schema specifies both Start and End dates. Any
+misalignment in configuration can cause data to shift by one interval,
+leading to inaccurate results in the Parquet files. To prevent this
+critical issue, we recommend using the **Beginning of Period** as the
+Date-Time Convention for the End Date. Follow this guideline to ensure
+accurate data alignment and reliable Simulations:  
+   
+****<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE:****
+The **End of Period** convention is supported, but it's not recommended
+for the PLEXOS Cloud Runs if you use Parquet Solution files.    
+   
+Under the **Date Time Convention** dropdown, Select the **Beginning of
+Period **option. You may continue to use End of Period if you are not
+leveraging the Cloud generated Parquet Solution files. 
+
+<img src="../assets/images/Parquet%20V2/Date%20time%20convention.png"
+width="945" height="556" />
+
+ 
+
+<span style="font-size:11pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif"></span></span></span>

@@ -1,0 +1,445 @@
+# Usage Page
+
+## In this article
+
+- [Overview](#1)
+- [Credit Usage Metrics](#2)
+- [Usage Trend Tab](#3)
+- [Transactions Tab](#4)
+- [Export Data](#5)  
+   
+
+## Overview
+
+<span style="line-height: 107%;">The **Administration \> Usage** page
+provides a structured and insightful view of **Core or Credit usage**,
+helping Admins manage resources proactively and make informed decisions.
+This update offers a clear overview of allocation, consumption, and
+balance, enabling better optimization and planning for future
+needs.</span><span style="line-height: 107%;"></span>
+
+ 
+
+<img
+src="../assets/images/Usage%20Page/Credit%20Tracking/Usage%20Page_Transaction%20tab%20overview.png"
+width="785" height="331" />
+
+## **Credit Usage Metrics**
+
+The top section of the **Usage** page features key metrics that give
+Admins immediate visibility into Credit allocation and consumption
+details, empowering better monitoring and forecasting.
+
+ 
+
+<img
+src="../assets/images/Usage%20Page/Credit%20Tracking/Usage%20Metrics.png"
+width="783" height="113" />
+
+ 
+
+Refer to the following details about each metric:
+
+- **Credit Start Date:** Displays the date of the earliest Credit
+  purchase transaction (active), helping to identify when Credits first
+  became active. If multiple transactions are present, the oldest
+  transaction date is shown.   
+    
+  For example, if you have two Credit Purchase Start dates, 1 Jan and 1
+  Feb, 01 Jan will be considered the Credit Start Date.  
+    
+  **NOTE:** The date format follows user preferences set under the
+  **Profile Name \> Preferences** page.  
+   
+- **Credit Expiry Date:** Displays the date of the most recent Credit
+  purchase, reflecting when Credits will expire if they are unused. If
+  multiple transactions are recorded, the latest transaction date is
+  shown.   
+    
+  For example, if you have 2 Credit Purchase End Date made respectively
+  on 1 Oct and 1 Dec, the n 01 Dec will be considered the Credit End
+  Date.  
+    
+  **NOTE:** The date format follows user preferences set under the
+  **Profile Name \> Preferences** page.
+- **Purchased Credits:** Displays the total Credits purchased by the
+  tenant during the current Credit tenure.  
+   
+- **Consumed Credits:** Displays the total Credits used, including both
+  Purchased and Overage Credits to provide a clear breakdown of
+  consumption and coverage:
+  - **Purchased Credits** (displayed as positive values).
+  - **Overage Credits** (displayed as negative values in red).  
+     
+- **Credit Balance:** Displays the remaining Credits based on the
+  following logic:
+  - If the **Consumed Credits** are lesser than **Purchased Credits**,
+    the Credit Balance shows as positive value.  
+      
+    <img src="../assets/images/Usage%20Page/Positive%20Credit%20Balance.png"
+    width="566" height="65" />
+  - If the **Consumed Credits** are greater than **Purchased Credits**,
+    the **Credit Balance** shows as negative value  in red.  
+      
+    <img src="../assets/images/Usage%20Page/Negative%20Credit%20Balance.png"
+    width="570" height="67" />
+  - If your **Credit Balance** is negative and you buy new Credits, it
+    will be reflected as positive value under **Credit Balance** and the
+    previous negative Credit Balance value will move under **Overage
+    Credits** that you need to settle separately.  
+      
+    <img src="../assets/images/Usage%20Page/Overage%20Credits.png"
+    width="573" height="57" />  
+     
+- **Overage Credits:** Overage Credits represent the Credit deficit
+  incurred when Consumed Credits exceed Purchased Credits. These are
+  recorded separately after the purchase of new Credits and is marked
+  red with a "-" sign for easy identification.  
+   
+
+ 
+
+## Usage Trend Tab
+
+### For **Credit-based** customers:
+
+The **Usage Trend** tab in the **Admin \> Usage** page provides a
+comprehensive view of **Credit Usage** and **Credit Balance** over time,
+offering a clearer picture of your tenant’s credit activity. This tab
+includes interactive tools to enhance data visualization and trend
+analysis.  
+  
+To further enhance your experience, the chart view includes new tools as
+follows:
+
+- **Markers –** Enable or disable data point markers for better trend
+  identification.
+- **Grid Lines –** Toggle grid lines for improved readability of the
+  trend graph.
+- **Legends –** Show or hide the legend to clarify different data
+  series.
+
+ 
+
+<img src="../assets/images/Usage%20Page/Usage%20page%20overview.png"
+width="671" height="288" />  
+ 
+
+Additionally, you can select a **custom date range** (up to one year) to
+analyze your usage trend data, allowing for greater flexibility in
+monitoring Credit consumption over time. 
+
+<img src="../assets/images/Usage%20Page/Custom%20Date%20Range.png"
+width="678" height="291" />
+
+ 
+
+#### Chart Customization Options
+
+These Chart Customization Options allows you to download the chart in
+PNG format, incorporate shapes onto the chart, implement zooming and
+autoscaling functionalities, and more. 
+
+  
+<img
+src="../assets/images/Usage%20Page/Usage%20trend%20chart%20customization%20options.png"
+width="686" height="267" />  
+ 
+
+- **Download plot as a PNG**  
+  This option allows you to download the chart in PNG format. You can
+  utilize this option to easily download and share their customized
+  charts with colleagues and clients, or integrate them into
+  presentations, reports, or documents, facilitating seamless
+  collaboration and communication.    
+    
+  Click on the **Camera** icon to download the **Chart in PNG
+  format**.  
+    
+  <img src="../assets/images/Usage%20Page/Download%20as%20pnd_credit.png"
+  width="277" height="72" />  
+   
+- **Zoom Button **  
+  This option allows you to zoom in to the desired area of the Chart.
+  You can utilize this option to focus on specific data subsets for
+  deeper analysis.     
+    
+  To zoom in on a particular area of the chart: 
+  - Click on the **Zoom** icon and select the area you wish to zoom in
+    on the chart. 
+  - To return to the original view, double-click anywhere on the chart.
+        
+      
+    <img src="../assets/images/Usage%20Page/Zoom%20In%20icon_Credit.gif"
+    width="518" height="202" />  
+     
+- **Pan Button **  
+  This option allows you to move or scroll across the chart horizontally
+  or vertically.    
+    
+  To pan across the chart: 
+  - Click on the **Pan** icon and click and hold your mouse to explore
+    the data on the chart. 
+  - To return to the original view, double-click anywhere on the
+    chart.   
+      
+    <img src="../assets/images/Usage%20Page/Pan%20icon_Credits.gif"
+    width="565" height="219" />  
+     
+- **Box Select **  
+  This option allows you to select a specific range or subset of data
+  points within the chart for further analysis of the data. This is
+  particularly useful when dealing with large datasets or complex
+  visualizations where isolating specific data points or regions is
+  necessary for deeper analysis.   
+    
+  <img src="../assets/images/Usage%20Page/Box%20select_credits.png"
+  width="198" height="80" />  
+   
+- **Lasso Select **  
+  This option is another way like box selection to select a specific
+  range or subset of data points within the chart for further analysis
+  of the data. Instead of drawing a box to select data points, you can
+  use the lasso tool to draw a freehand shape around the desired data
+  points. This is particularly useful for selecting non-linear or
+  irregularly distributed data points.    
+    
+  Lasso select is beneficial when dealing with complex data structures,
+  such as scatter plots with overlapping points or line charts with
+  multiple series, where traditional box selection may not be
+  sufficient.   
+    
+  <img src="../assets/images/Usage%20Page/Lasso%20icon_Credits.png"
+  width="207" height="91" />  
+   
+- **Zoom In/Out **  
+  These options allow you to zoom in or out on specific areas of the
+  chart to focus on details or to get a broader view of the data.   
+    
+  <img
+  src="../assets/images/Usage%20Page/Zoom%20In%20zoom%20out_credits.gif"
+  width="682" height="264" />  
+   
+- **Autoscale **  
+  This option automatically adjusts the axes of the chart to fit the
+  range of the data being displayed. It ensures that all data points are
+  visible within the chart's boundaries, optimizing the visualization
+  for better clarity and readability. You can use this option to quickly
+  adjust the scale of the chart without manually adjusting the axes,
+  especially when dealing with datasets with varying ranges or
+  outliers.   
+    
+  <img src="../assets/images/Usage%20Page/Autoscale.png" width="207"
+  height="84" />  
+   
+- **Reset Axes **  
+  This option resets the axes of the chart to their default scales and
+  positions. It provides you with a convenient way to revert any changes
+  made to the axes, such as manual adjustments or zooming, and return
+  the chart to its original state. You can use this option to reset the
+  chart for a fresh analysis or to restore the initial view after
+  exploring specific regions or subsets of data.  
+    
+  <img src="../assets/images/Usage%20Page/Reset%20Axes.png" width="219"
+  height="81" />
+
+ 
+
+### For Core-based customers:
+
+The **Cloud Burst Usage** chart in the **Admin \> Usage** page provides
+improved visibility into resource consumption for core-based customers.
+The enhanced **Cloud Burst Burndown** chart now displays both
+**Burndown** and **Actual Usage**, enabling a clearer comparison of
+allocated vs. consumed resources over time.  
+  
+<img
+src="../assets/images/Usage%20Page/Cloud%20Burst%20Brundown%20chart.png"
+width="753" height="324" />
+
+ 
+
+Additional tools have been introduced to enhance the data visualization:
+
+- **Markers –** Highlight data points for easier trend analysis.
+- **Grid Lines –** Improve readability by toggling grid lines.
+- **Legends –** Enable or disable the legend for better clarity.  
+   
+
+<img src="../assets/images/Usage%20Page/Burndown%20tools.png"
+width="760" height="294" />
+
+ 
+
+ 
+
+These updates help you to track resource depletion more effectively,
+ensuring better planning and optimization of cloud burst capacity.
+
+ 
+
+#### Chart Customization Options
+
+The Chart customization options allow you to download the chart in PNG
+format, incorporate shapes onto the chart, implement zooming and
+autoscaling functionalities, and more.   
+
+ 
+
+<img
+src="../assets/images/Usage%20Page/Chart%20Customization%20Options.png"
+width="757" height="249" />
+
+ 
+
+- **Download plot as a PNG**  
+  This option allows you to download the chart in PNG format. You can
+  utilize this option to easily download and share their customized
+  charts with colleagues and clients, or integrate them into
+  presentations, reports, or documents, facilitating seamless
+  collaboration and communication.    
+    
+  Click on the Camera Icon to download the Chart in PNG format.  
+    
+  <img src="../assets/images/Usage%20Page/Download%20as%20png.png"
+  width="330" height="73" />
+- **Zoom Button**   
+  This option allows you to zoom in to the desired area of the Chart.
+  You can utilize this option to focus on specific data subsets for
+  deeper analysis.     
+    
+  To zoom in on a particular area of the chart: 
+  - Click on the **Zoom** icon and select the area you wish to zoom in
+    on the chart. 
+  - To return to the original view, double-click anywhere on the
+    chart.   
+      
+    <img src="../assets/images/Usage%20Page/Zoom%20In%20icon.gif"
+    width="521" height="220" />  
+     
+- **Pan Button**   
+  This option allows You to move or scroll across the chart horizontally
+  or vertically.    
+    
+  To pan across the chart: 
+  - Click on the **Pan** icon and click and hold your mouse to explore
+    the data on the chart. 
+  - To return to the original view, double-click anywhere on the
+    chart.   
+      
+    <img src="../assets/images/Usage%20Page/Pan%20icon.gif" width="529"
+    height="224" />  
+     
+- **Box Select**   
+  Box selection allows you to select a specific range or subset of data
+  points within the chart for further analysis of the data. This option
+  is particularly useful when dealing with large datasets or complex
+  visualizations where isolating specific data points or regions is
+  necessary for deeper analysis.   
+    
+  <img src="../assets/images/Usage%20Page/box%20select%20icon.png"
+  width="245" height="86" />  
+   
+- **Lasso Select **  
+  Lasso selection is another way like box selection to select a specific
+  range or subset of data points within the chart for further analysis
+  of the data. Instead of drawing a box to select data points, you can
+  use the lasso tool to draw a freehand shape around the desired data
+  points. This option is particularly useful for selecting non-linear or
+  irregularly distributed data points.    
+    
+  Lasso select is beneficial when dealing with complex data structures,
+  such as scatter plots with overlapping points or line charts with
+  multiple series, where traditional box selection may not be
+  sufficient.   
+    
+  <img src="../assets/images/Usage%20Page/Lasso%20icon.png" width="256"
+  height="88" />
+- **Zoom In/Out **  
+  These options allow You to zoom in or out on specific areas of the
+  chart to focus on particular details or to get a broader view of the
+  data.   
+    
+  <img src="../assets/images/Usage%20Page/zoom%20in%20zoom%20out.gif"
+  width="571" height="267" />  
+   
+- **Autoscale**   
+  The Autoscale option automatically adjusts the axes of the chart to
+  fit the range of the data being displayed. It ensures that all data
+  points are visible within the chart's boundaries, optimizing the
+  visualization for better clarity and readability. You can use this
+  option to quickly adjust the scale of the chart without manually
+  adjusting the axes, especially when dealing with datasets with varying
+  ranges or outliers.  
+    
+  <img src="../assets/images/Usage%20Page/Autoscale.png" width="243"
+  height="98" />
+- **Reset Axes **  
+  This option resets the axes of the chart to their default scales and
+  positions. It provides You with a convenient way to revert any changes
+  made to the axes, such as manual adjustments or zooming, and return
+  the chart to its original state. You can use this option to reset the
+  chart for a fresh analysis or to restore the initial view after
+  exploring specific regions or subsets of data.  
+    
+  <img src="../assets/images/Usage%20Page/Reset%20Axes.png" width="249"
+  height="92" />
+
+ 
+
+## Transactions Tab
+
+The **USAGE** and **TRANSACTION HISTORY** tabs have been merged and
+renamed **TRANSACTIONS**. This new tab provides you with the Credit
+usage and transaction-related details in one place, making it easier to
+track current transaction activity.
+
+  
+<img
+src="../assets/images/Usage%20Page/Credit%20Tracking/Updated%20Transactions%20tab.png"
+width="687" height="269" />
+
+ 
+
+ 
+
+Refer the following description of each column:
+
+|  |  |
+|----|----|
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span style="font-size:13.0pt"><span style="color:white">Column Name</span></span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span style="font-size:13.0pt"><span style="color:white">Description</span></span>**</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**Study Name**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">Displays the name of the study associated with the transaction.</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span style="color:white">Models</span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446"><span style="color:white">Indicates the model type used in the transaction (e.g., High, Low, Base).</span></span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**User**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">Shows the name of the user who executed the transaction.</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span style="color:white">Transaction Date</span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446"><span style="color:white">The date and time when the transaction was recorded.</span></span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**Transaction Type**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">Displays the type of transaction. Only active transaction types are shown: **Purchased, Refunded, Simulation**.</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span style="color:white">Simulation Type</span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446"><span style="color:white">Specifies whether the simulation was **Single** or **another type**.</span></span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**Start Time**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">The timestamp when the simulation or transaction started.</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span style="color:white">End Time</span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446"><span style="color:white">The timestamp when the simulation or transaction ended.</span></span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**Simulation Status**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">Indicates the completion status of the simulation (For example, <span style="font-family:&quot;Segoe UI Emoji&quot;,sans-serif">✅</span> for successful completion).</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span style="color:white">Credits</span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446"><span style="color:white">Shows the number of credits consumed for the transaction.</span></span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**Execution Time (Mins)**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">Displays the actual time (in minutes) taken by the **Virtual Machine (VM)** to complete the simulation.</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span style="color:white">CPU (Core)</span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446"><span style="color:white">Shows the number of cores selected for the simulation, as configured in the **Run Configuration panel**.</span></span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**Memory (GB)**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">Displays the memory allocation chosen in the **Run Configuration panel** for the simulation.</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span style="color:white">Description</span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446"><span style="color:white">Provides details for **Purchased** and **Refunded** transactions. This field remains blank for simulations.</span></span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**Simulation ID**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">Displays the **unique ID** for each simulation executed within the tenant. This remains blank for **Purchased** transactions.</span></span></span> |
+| <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446">**<span style="color:white">Transaction ID</span>**</span></span></span> | <span style="font-size:12pt"><span style="font-family:Calibri,sans-serif"><span style="color:#333446"><span style="color:white">Displays the unique **ID assigned to each transaction**, helping in tracking and referencing.</span></span></span></span> |
+
+ 
+
+### Export Data
+
+You can **export historical credit utilization data** for your tenant
+using the **Export** icon. This feature allows you to select predefined
+date ranges **(3 months, 6 months, 9 months, or the past year)** or
+specify a custom range (up to **one year**) for retrieval. Exporting
+data in **.CSV** format enables easier tracking, analysis, and reporting
+of credit usage, helping you make informed decisions and optimize
+resource allocation.  
+  
+<img src="../assets/images/Usage%20Page/Export%20Data.png" width="556"
+height="183" />
+
+ 
+
+ 

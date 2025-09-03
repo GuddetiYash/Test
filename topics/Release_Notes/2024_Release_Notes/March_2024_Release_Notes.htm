@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="generator" content="Adobe RoboHelp 2022" />
+  <title>March 2024 Release Notes</title>
+  <meta name="topic-status" content="Draft" />
+  <link rel="stylesheet" type="text/css" href="../../assets/css/default.css" />
+  <meta name="rh-authors" content="Nageshwar" />
+  <meta name="rh-index-keywords" content="Jan 2024 Release,January 2024 Release Notes" />
+<meta name="robots" content="noindex, nofollow" /></head>
+<body onload="displayLastModifiedDate()">
+  <p style="color: white; font-size:10px; text-align: right;">Last updated on: <span data-field="date" data-format="MMMM DD, YYYY" style="color: white; font-size: 10px;">March 22, 2024</span></p>
+  <h1>March 2024 Release Notes</h1>
+  <p> </p>
+  <h1>Highlights of the March 2024 Release:</h1>
+  <ul>
+    <li><a href="#1one">Solution Output Analysis (Map, Grid and Solution Reports)</a>
+      <ul>
+        <li>View Induced Flow Data and Node Report for Non-Congested Lines</li>
+      </ul>
+    </li>
+    <br />
+    <li><a href="#3three">Model Execution </a>
+      <ul>
+        <li>Enhanced Compatibility and Reduced File sizes with Version 2 Solution Output Schema </li>
+        <li>Easily Track Study version Rollbacks</li>
+        <li>Get a status update for your Version Rollback process</li>
+      </ul>
+    </li>
+    <br />
+    <li><a href="#4four">Administration (Simulation Management and Storage Management)</a>
+      <ul>
+        <li>Streamline your Simulation Viewing Experience with the new Clear Filters Option</li>
+        <li>Get 1 TB of Additional Storage at No Extra Charge</li>
+        <li>Manage Email notifications for Long Running Simulations</li>
+      </ul>
+    </li>
+    <br />
+    <li><a href="#8eight">Additional Improvements and Bug Fixes</a></li>
+  </ul>
+  <p> </p>
+  <h2 id="1one">Solution Output Analysis (Map, Grid and Solution Reports)</h2>
+  <h3>View Induced Flow Data and Node Report for Non-Congested Lines</h3>
+  <p><strong>NOTE: </strong>This applies to <strong>Analytics</strong> Tier customers only.</p>
+  <p><br />
+    The Map tab on the Solutions page now displays the <strong>Induced Flow data</strong> for Non-Congested Lines and <strong>Node Report</strong> for Nodes. </p>
+  <p><br />
+    Previously, users could only access these reports through the Congestion card limited to Congested Lines. With this enhancement, users can now easily click on the Non-Congested Lines or Nodes within the Map tab to access the Induced Flow data for Lines or Transformers and the Node Report for Nodes. </p>
+  <p><br />
+    This enhancement provides the flexibility to analyze both Congested and Non-Congested Lines with the Induced Flow data and Node Reports.</p>
+  <p><br />
+    <strong>Induced Flow for Non-Congested Lines:</strong>
+  </p>
+  <p><img height="345" src="../../assets/images/RN_2024/Mar 2024 Release SS/Canary/Induced Flow - White.gif" width="692" /></p>
+  <p> </p>
+  <p><strong>Node Report for Nodes:</strong></p>
+  <p><img height="345" src="../../assets/images/RN_2024/Mar 2024 Release SS/Canary/Node Flow - White.gif" width="697" /></p>
+  <p> </p>
+  <p><strong>NOTE:</strong> To view the Induced Flow and Node Flow Report for Non-Congested Lines, enable the <strong>Congestion </strong>property from the Properties panel.</p>
+  <p> </p>
+  <p> </p>
+  <h2 id="3three">Model Execution</h2>
+  <h3>Enhanced Compatibility and Reduced File sizes with Version 2 Solution Output Schema </h3>
+  <p><strong>NOTE: </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers.</p>
+  <p> </p>
+  <p>The updated format of the Solution Output, known as <strong>Parquet</strong> or <strong>Version 2 (v2)</strong> schema  is a newer version of the Parquet file format designed for efficient data storage and retrieval. The system will now consider the  Parquet (v2) schema as the default choice for all Simulation Runs. This transition from the  (v1) schema to the (v2) schema aims to reduce file sizes through enhanced compression techniques.</p>
+  <p> </p>
+  <p>The option to select the Legacy (v1) schema is available in the Run Configuration panel. If required, users can simply enable the toggle for Legacy (v1) schema to utilize it for their selected Simulations.</p>
+  <p> </p>
+  <p>The Parquet (v2) schema has the following benefits over the Legacy (v1) schema:</p>
+  <p> </p>
+  <ul class="Disc">
+    <li><strong>Enhanced Compression:</strong> Reduces file size and improves the read/write performance by leveraging delta encoding for sorted timestamp columns. </li>
+    <br />
+    <li><strong>Support for Block Reporting Querying:</strong> Introduces a phase table that links reporting blocks to interval periods, facilitating block reporting querying use-cases.</li>
+    <br />
+    <li><strong>Compatibility with PLEXOS 10:</strong> Allows users to open the Parquet output just like the native PLEXOS zip Solution in PLEXOS desktop, enhancing interoperability between Desktop and Cloud.</li>
+    <br />
+    <li><strong>Expanded Information:</strong> Includes additional data from the PLEXOS Solution zip file to support more querying use-cases. This encompasses membership information beyond reported properties, extra tables, and columns for master schema data. This reduces the need to join output data with input data to gain a comprehensive system view.</li>
+  </ul>
+  <p> </p>
+  <p><img align="" height="358" src="../../assets/images/RN_2024/Mar 2024 Release SS/Thunderbird/Legacy V1.png" width="725" /></p>
+  <p> </p>
+  <p>Learn more about Parquet file format, in the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=CLI%2FParquet_V2_Overview.htm">Parquet V2 Overview</a> article. <br />
+     </p>
+  <p> </p>
+  <h3>Easily Track Study Version Rollbacks</h3>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers.</p>
+  <p> </p>
+  <p>Use the new <strong>Commit Message</strong> field in the Rollback confirmation dialog to input a commit message explaining the purpose of the Rollback. A well-structured commit message increases transparency and traceability to your Study Rollback history, especially when multiple users participate in a Study.<br />
+     </p>
+  <p>This enables all collaborators in the Study to understand the reason for the Rollback, including the identity of the person who made the changes. By default, the following Commit Message is displayed, <strong>“Changes from version {Next version in the queue on which the Rollback is performed-Latest version available for the Study before the Rollback} undone.”</strong> But users can enter their custom message for Rollback commit. <br />
+    <br />
+    <strong>Example:</strong> If a user performs a Rollback on version 1, the default Commit Message, <strong>“Changes from version 02 - 03 undone”</strong> is displayed. So, the latest version 4 is created that reverts the changes of versions 02 and 03.<br />
+     
+  </p>
+  <p><img height="334" src="../../assets/images/RN_2024/Mar 2024 Release SS/Falcon/Rolback Commit Message_full overview.gif" width="663" /></p>
+  <p> </p>
+  <p>Learn more about <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Getting_Started%2FManaging_Study_Version_in_PLEXOS_Cloud.htm&amp;rhsearch=version%20history">Managing Study Version in PLEXOS Cloud.</a><br />
+     </p>
+  <p> </p>
+  <h3>Get a status update for your Version Rollback process</h3>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers.</p>
+  <p> </p>
+  <p>On initiating a Rollback of a Study version, you will now receive an email updating you on the Rollback status you initiated. While the Rollback is in progress, you can continue with other tasks or log out of PLEXOS Cloud. An email notification is sent to you upon successful completion or failure of the Rollback process.<br />
+    <br />
+    The email includes the following Rollback details:<br />
+     
+  </p>
+  <ul class="Disc">
+    <li><strong>Study Name:</strong> Shows the Study on which the Rollback was performed.</li>
+    <br />
+    <li><strong>Rollback Initiated on:</strong> Shows the date and time the Rollback was started.</li>
+    <br />
+    <li><strong>Completed on: </strong>Shows the date and time the Rollback was completed.</li>
+    <br />
+    <li><strong>Status: </strong>Shows the final state of the Rollback process as Successful or Failed.</li>
+    <br />
+    <li><strong>Reason for Failure:</strong> Displays the cause of Rollback Failure for the Failed Rollback Status.<br />
+      <br />
+      <strong>NOTE:</strong> The above detail displays only if the Rollback status is <strong>Failed</strong>.
+    </li>
+    <br />
+    <li><strong>GO TO STUDY button:</strong> Redirects you to the Study in PLEXOS Cloud on which the Rollback was performed.<br />
+       </li>
+  </ul>
+  <p>This provides a quick view of the Rollback completion status and saves time by eliminating the need to visit the <strong>Data &gt; VERSIONS</strong> tab to view the Rollback completion status.<br />
+     </p>
+  <p><img height="310" src="../../assets/images/RN_2024/Mar 2024 Release SS/Harrier/Successful Version staus email.png" width="641" /></p>
+  <p> </p>
+  <p><img height="321" src="../../assets/images/RN_2024/Mar 2024 Release SS/Harrier/Failed Rollback Version staus email.png" width="645" /></p>
+  <p> </p>
+  <p>Learn more about <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Getting_Started%2FManaging_Study_Version_in_PLEXOS_Cloud.htm&amp;rhsearch=version%20history">Managing Study Versions in PLEXOS Cloud.</a></p>
+  <p> </p>
+  <p> </p>
+  <h2 id="4four">Administration (Simulation Management and Storage Management)</h2>
+  <h3>Streamline your Simulation Viewing Experience with the new Clear Filters Option</h3>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers.<br />
+     </p>
+  <p>The grid view on the Simulation page now includes the <strong>CLEAR FILTERS</strong> button that allows users to easily remove applied filters on the Simulation grid and display all the listed simulations for streamlined viewing.</p>
+  <p> </p>
+  <p><img height="332" src="../../assets/images/RN_2024/Mar 2024 Release SS/Thunderbird/Clear Filter.png" width="717" /></p>
+  <p> </p>
+  <p> </p>
+  <p>For instance, if a user filters one or more columns, the Simulation grid will display only the filtered simulations. This filtered layout will be maintained when the user returns later, displaying only the simulations previously filtered. To view all simulations again, use the CLEAR FILTER button to remove all applied filters.</p>
+  <p> </p>
+  <p><img height="335" src="../../assets/images/RN_2024/Mar 2024 Release SS/Thunderbird/Clear Filters GIF.gif" width="717" /></p>
+  <p> </p>
+  <p> </p>
+  <p>Learn more about the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Simulations%2FSimulation_Management.htm">Simulation Management page.</a></p>
+  <p> </p>
+  <p> </p>
+  <h3>Get 1 TB of Additional Storage at No Extra Charge </h3>
+  <p><strong>NOTE:</strong> This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers.</p>
+  <p> </p>
+  <p>To address the need for more storage and enhance your data management capabilities, we have upgraded your storage by 1TB (Terabytes) at no additional cost. To view the upgraded storage capacity, navigate to the <strong>Admin  &gt; Storage Management </strong>panel.</p>
+  <p>-OR-</p>
+  <p>click on the <strong>License Manager</strong> icon available in the top-right corner of PLEXOS Cloud interface. This will redirect you to the <strong>Central License Manager (CLM)</strong> page. From there, navigate to the <strong>Subscription</strong> page.</p>
+  <p> </p>
+  <p><img height="139" src="../../assets/images/RN_2024/Mar 2024 Release SS/Sarus/CLM icon.png" width="280" /><br />
+     </p>
+  <p><img height="351" src="../../assets/images/RN_2024/Mar 2024 Release SS/Sarus/Increased default storage.png" width="791" /></p>
+  <p> </p>
+  <p> </p>
+  <h3>Manage Email notifications for Long Running Simulations</h3>
+  <p><strong>NOTE: </strong>This applies to both <strong>Simulate </strong>and <strong>Analytics </strong>Tier customers.<br />
+    <br />
+    Identifying and managing long running Simulations is crucial for optimal credit usage and efficient resource utilization. Users now have the option to enable or disable email notifications for Simulations that exceed 24 hours using the new <strong>Long Running Simulations</strong> toggle available in the <strong>Profile Name &gt; Preferences </strong>page.<br />
+    <br />
+    In the event of a Simulation exceeding 24 hours, the system will send an email notification to the user who initiated the Simulation. This email will include a link directing to the Simulation Management page for further action.<br />
+    <br />
+    This feature provides valuable insights into credit usage and helps users make informed decisions about whether to continue or cancel the ongoing Simulation.<br />
+    <br />
+    <img height="382" src="../../assets/images/RN_2024/Mar 2024 Release SS/Thunderbird/Email Notifications 2.png" width="721" />
+  </p>
+  <p> </p>
+  <p>By default, the email notifications for Long Running Simulations are enabled. Please refer below to the screenshots of the email notification:</p>
+  <p><br />
+    <strong>For Core Based Tenant:</strong>
+  </p>
+  <p> </p>
+  <p><img height="426" src="../../assets/images/RN_2024/Mar 2024 Release SS/Thunderbird/Core Base Tenant - Email Screenshot.png" width="700" /></p>
+  <p> </p>
+  <p> </p>
+  <p><strong>For Credit Based Tenant:</strong></p>
+  <p> </p>
+  <p><img height="540" src="../../assets/images/RN_2024/Mar 2024 Release SS/Thunderbird/Credit Based Tenant - Email Screenshot.png" width="700" /></p>
+  <p> </p>
+  <p> </p>
+  <p>To access and enable/disable the Long Running Simulation email notifications, refer the steps shown below in the GIF:</p>
+  <p> </p>
+  <p><img height="361" src="../../assets/images/RN_2024/Mar 2024 Release SS/Thunderbird/Enable OR Disable.gif" width="721" /></p>
+  <p> </p>
+  <p> </p>
+  <p> </p>
+  <h2 id="8eight">Additional Improvements and Bug Fixes</h2>
+  <p> </p>
+  <h3>Provision Cloud Burst to Run Simulations with the Available Base and Burst Cores</h3>
+  <p>Tenant Admins will now receive a note when setting the Default Maximum Cores for their Tenant users to better manage their Tenant users&#39; resources. This note will appear on the Tenant Preference, Subscription, and Users pages:</p>
+  <p><br />
+    <strong>“If a Tenant Admin provisions the Cloud Burst, it will omit the Maximum Core Limits set in the Users or Tenant Preferences page. This allows all their Tenant users to Run Simulations with the available Base + Burst Cores.”</strong>
+  </p>
+  <p><br />
+    Learn more about setting the Default Maximum Cores on the<a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FTenant_Preferences_Page.htm"> Tenant Preferences page.</a></p>
+  <h3><br />
+    Upload Timeseries Changes up to 3GB for your Study</h3>
+  <p>To better support users in uploading larger datasets and conducting comprehensive data analysis, we have enhanced the Study&#39;s Timeseries changes upload size from 2GB to 3GB when pushing changes from local environments to the cloud via the Command Line Interface (CLI). <br />
+    <br />
+    With the increased upload limit, users can now push more data at once, reducing the need for splitting datasets and streamlining the upload process. To leverage this enhanced upload limit, users are required to upgrade to the latest version of the CLI.<br />
+    <br />
+    Learn more about the <a href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=CLI%2FCLI_Toolkit.htm&amp;rhsearch=cli&amp;rhhlterm=cli%20clis">Command Line Interface (CLI).</a>
+  </p>
+  <h3><br />
+    New Profile icon in replacement to your Username</h3>
+  <p>To enhance the user experience and optimize screen space, the textual username for PLEXOS Cloud is now replaced with a profile icon. The icon displays the initials of your username in capital letters. Hovering over the icon will display the full username.<br />
+     </p>
+  <p><img height="146" src="../../assets/images/RN_2024/Mar 2024 Release SS/Harrier/View Profile icon in replacement to Username.png" width="353" /></p>
+  <p> </p>
+  <h3>Resolved the Fix Capacity Credit Expire Issue  </h3>
+  <p>The system encountered an issue where newly Purchased Credits were not populating under the Available Credits section, preventing users from triggering Simulations. This occurred because users had previously spent extra Credits, resulting in negative Credit balances. With this fix, users will now experience accurate Credit adjustments. The fix ensures that extra Credits spent does not lead to negative balances. Additionally, the Energy Exemplar team will manually adjust any extra Credits spent by users, allowing users to always see their available Credit balance upon purchasing a new tenant license.  </p>
+  <p> </p>
+  <p><strong>Example: </strong>If a user has around 10 Credits remaining on their existing tenant license, which expires in one week, and they trigger Simulations consuming a total of 16 Credits, the user will see their Available Credit balance as -6 until the expiry date of the current tenant license.  </p>
+  <p>Upon expiration, if the user purchases a new tenant license with 10,000 Credits, the calculations will reset. The user will then see their Available Credit balance as 10,000, with the Consumed Credits showing as 0. The remaining -6 Credits will be adjusted by the Energy Exemplar team manually through communication with the respective tenant. </p>
+  <p> </p>
+  <p> </p>
+  <p> </p>
+</body>
+</html>

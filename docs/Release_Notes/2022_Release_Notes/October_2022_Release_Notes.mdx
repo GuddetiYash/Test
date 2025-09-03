@@ -1,0 +1,436 @@
+# October 2022 Release Notes
+
+### In this article: 
+
+- [PLEXOS Cloud Desktop Integration](#armoir)
+- [Command Line Interface (CLI)](#bed)
+- [Monte Carlo (Auto-Sample) Improvements](#closet)
+- [PLEXOS Cloud MS Excel Add-In](#desk)
+- [Geocoding Support for Universal and Battery Classes](#earbud)
+- [Solution View Changes](#futon)
+- [Tenant Preference Enhancements](#glue)
+- [Study Management Enhancements](#fridge)
+- [Enhancements to In-App Reports (Solution Reports)](#igloo)
+- [Additional Improvements and Bug Fixes](#holder)
+
+ 
+
+Learn more about the October 2022 release in the video below:
+
+ 
+
+ 
+
+You can also continue reading to learn more detail about the new
+enhancements and features in this release.  
+ 
+
+ 
+
+## **PLEXOS Cloud Desktop Integration**
+
+PLEXOS Desktop introduces a new PLEXOS Cloud Integration in
+version ****9.1 R03****. The Cloud Integration seamlessly integrates
+PLEXOS Desktop and PLEXOS Cloud for key workflows and reduces the
+dependence on the PLEXOS Cloud Bridge application. From inside PLEXOS
+desktop users can now:
+
+ 
+
+- Save a Study to PLEXOS Cloud
+- View a Study in PLEXOS Cloud
+- View the Solution list and Download\view Solutions in PLEXOS Cloud
+- Run and Configure a Model\View Model in PLEXOS Cloud
+- Sync a Study from desktop to PLEXOS Cloud and vice versa
+
+ 
+
+Read more about getting started with
+<a href="/articles/KB_Article/PLEXOS-Cloud-integration-with-Desktop"
+class="rn_button" target="_blank">PLEXOS Desktop Cloud Integrated 9.1
+R03</a>.
+
+ 
+
+## **Command Line Interface (CLI)**
+
+Users can now interact with PLEXOS Cloud and automate processes using
+the CLI (also called the PLEXOS Cloud Toolkit). The CLI is a modern and
+simple way to interact with the application without having to use an
+API. You can trigger commands such as uploading a Study, running a
+simulation, downloading output in a variety of formats, and much more.
+
+ 
+
+Read more about getting started with the PLEXOS Cloud CLI
+<a href="/articles/KB_Article/Introduction-to-PLEXOS-Cloud-CLI"
+class="rn_button" target="_blank">here</a>.
+
+ 
+
+## **Monte Carlo (Auto-Sample) Improvements**
+
+Monte Carlo Simulations have been revamped in PLEXOS Cloud. PLEXOS Cloud
+also now supports user-defined (exogenous) samples in addition to
+endogenously defined samples.
+
+ 
+
+Previously, users had to populate the Stochastic Object with the total
+number of samples divided by the number of virtual machines (VMs). For
+example, if you wanted to run 100 samples over 10 machines (10 samples
+on each machine), the Variable Sample Draws had to be populated with the
+number 10 instead of 100. Now, users need only define the number of
+samples in the Stochastic Object. This means that if you have 100
+samples, you specify 100 Variable Sample Draws. 
+
+ 
+
+You can learn more in this article about
+<a href="/articles/KB_Article/Monte-Carlo-V2" class="rn_button"
+target="_blank">Monte Carlo (Auto-Sample)</a>.
+
+ 
+
+## **PLEXOS Cloud MS Excel Add-In**
+
+The new Microsoft Excel Add-in allows you to review and edit model input
+data and synchronize changes to PLEXOS Cloud directly from Excel. The
+Microsoft Excel Add-In replaces the now deprecated Excel Plugin. The
+Add-in is lightweight and supports both model data and the data files
+associated with the Study. Small, targeted changes or complex bulk
+changes based on formulas can be done easily and saved back to the cloud
+with just a few clicks.
+
+ 
+
+Read more about using the
+<a href="../../Data/Microsoft_Excel_Add-In.htm" class="rn_button"
+target="_blank">Excel Add-In</a> to enhance your modeling experience
+with PLEXOS Cloud.
+
+ 
+
+## **Geocoding Support for Universal and Battery Classes**
+
+Geocoding support for map visualization has been added for the following
+Universal classes and the Battery class. This applies to the map
+visualization in the Setup and Solutions views.  
+The object class, and its corresponding icon and Geometry Type are
+summarized in the table below.
+
+ 
+
+|  |  |  |
+|----|----|----|
+| Class | Icon | Shape |
+| Flow Node | <img src="../../assets/images/RN_2022/October/Flow%20Node.png"
+style="width: 28px; height: 29px; margin-top: 3px; margin-left: 3px;"
+width="43" height="46" /> | Point |
+| Facility | <img src="../../assets/images/RN_2022/October/Facility.png"
+style="width: 32px; height: 32px; margin: 3px 1px 1px;" width="16"
+height="16" /> | Point |
+| Flow Storage | <img src="../../assets/images/RN_2022/October/Storage.png"
+style="width: 36px; height: 32px;" /> | Point |
+| Flow Path | <img src="../../assets/images/RN_2022/October/Flow%20Path.png"
+style="width: 34px; height: 35px;" /> | Line String |
+| Entity | <img src="../../assets/images/RN_2022/October/Entity.png"
+style="width: 24px; height: 24px; margin-top: 2px; margin-left: 3px;" /> | Polygon |
+| Market | <img src="../../assets/images/RN_2022/October/Market.png"
+style="margin-left: 5px;" width="22" height="27" /> | Polygon |
+| Battery | <img src="../../assets/images/RN_2022/October/Battery.png"
+style="width: 22px; height: 25px; margin-left: 6px;" /> | Point |
+
+ 
+
+  
+In the Map view, you can see that polygon objects such as Markets appear
+as shown below.  
+ 
+
+<div style="margin-left: 40px;">
+
+![](../../assets/images/RN_2022/October/Polygon1.png)
+
+</div>
+
+ 
+
+Objects such as Facilities, which are geocoded as points, appear with
+their icons as shown below.
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../../assets/images/RN_2022/October/Polygon%20Details.png"
+width="605" height="430" />
+
+</div>
+
+ 
+
+******<img src="../../assets/images/Blue_Book_Closed.gif"
+style="cursor: nesw-resize;" />  ****NOTE:** As of the October 2022
+Release, the following classes do not have geocoding support:
+
+- Commodities
+- Processes
+- Maintenance
+- Flow Network
+
+ 
+
+ 
+
+### **Solution Output Grid Changes**
+
+The Solutions Output Grid has increased the yearly period type data
+reporting from 5 years to 30 years. You can view this change if you
+navigate to **Solutions** and then select the **Grid** icon.
+
+ 
+
+## **Search Models and Solutions within the Solutions Panel**
+
+In the Solutions pane, a new Filter has been added that allows you to
+easily find the Solution or Model you are looking for. You can filter by
+Model name, triggered by user, status, and date range. You can also sort
+by Date and Model Name (A to Z).  
+ 
+
+Go to **Solutions** \> Click on the **Filter** icon \> Click **More
+Options**.
+
+ 
+
+![](../../assets/images/RN_2022/October/More%20Options.png)  
+ 
+
+## **Search Models**
+
+Click in the Search Bar and enter a few keywords of your Model name. A
+list of models matching your search keywords will display. You can
+select as many models as you want. Only the latest selected Model name
+is displayed inside a chip, previously selected items are present inside
+a popup that is opened by clicking ‘+N More’ button next to the latest
+selected chip. Search text can be cleared by clicking on the ‘x’ icon.
+
+  
+******<img src="../../assets/images/Blue_Book_Closed.gif"
+style="cursor: nesw-resize;" />  ****NOTE**: The Search Model will only
+show a list of Models available for your Study.
+
+ 
+
+<div style="margin-left: 40px;">
+
+![](../../assets/images/RN_2022/October/Solutions.png)
+
+</div>
+
+ 
+
+  
+**Sort By**  
+Sort your simulations by date or model name in alphabetical order. In
+the search results, use an up and down arrow (next to the Solutions
+label) to view results in Ascending or Descending order.
+
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../../assets/images/RN_2022/October/Solutions%20Panel.png"
+style="border-width: 1px;border-style: solid;border-color: #000000;border-left-width: 1px;border-left-style: solid;border-left-color: #000000;border-top-width: 1px;border-top-style: solid;border-top-color: #000000;border-right-width: 1px;border-right-style: solid;border-right-color: #000000;border-bottom-width: 1px;border-bottom-style: solid;border-bottom-color: #000000" />
+
+</div>
+
+ 
+
+  
+**Date Range**  
+Manage your search results by applying a specific date range.
+Simulations which are part your selected date range are displayed.
+
+ 
+
+<div style="margin-left: 40px;">
+
+![](../../assets/images/RN_2022/October/Date%20Range.png)
+
+</div>
+
+ 
+
+  
+**Search Users**  
+This Search Bar allows you to select and view the user-specific
+simulations.  
+  
+**Status**  
+It displays all the statuses applicable for listed simulations under
+models in your study. You can select any status to view the simulations
+under models that matches the selected status.
+
+ 
+
+## **Tenant Preference Enhancements**
+
+<span target="_blank"><span style="color: #0e101a;">The Tenant
+Preferences page allows the admin to change settings/preferences that
+impact what users see in the tenant.
+</span></span><span style="color: #0e101a;">The admin can view all
+engines available for the tenant and decide which to show or hide to
+users. Additionally, the admin can replace the PLEXOS Cloud logo at the
+top left of the interface with a company logo.</span>  
+ 
+
+<div style="margin-left: -0.11in">
+
+<img src="../../assets/images/RN_2022/October/Tenant%20Preferences.jpg"
+style="border-width: 1px; border-style: solid;" />
+
+</div>
+
+ 
+
+<div>
+
+Learn more on the
+<a href="/articles/KB_Article/Tenant-Preferences-page" class="rn_button"
+target="_blank">Tenant Preferences page</a>.
+
+</div>
+
+##  **Study Management Enhancements**
+
+### **Bulk Actions**
+
+Bulk actions are now available to **Archive**, **Delete**, or **Change
+Owners** for studies in the Study Management tab under Administration.  
+ 
+
+<div style="margin-left: 0.02in">
+
+![](../../assets/images/RN_2022/October/Bulk%20Actions.png)
+
+</div>
+
+ 
+
+When you click the **Archive** button
+<img src="../../assets/images/RN_2022/October/Archive.png"
+style="width: 27px; height: 24px;" />, all the selected studies will be
+archived when you click **Confirm**.  
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../../assets/images/RN_2022/October/Archive%20Studies.png"
+width="613" height="351" />
+
+</div>
+
+  
+Studies can only be deleted after being archived. After you have
+archived the selected studies you can **Delete** them by clicking the
+<img src="../../assets/images/RN_2022/October/trashcan.png"
+style="width: 25px; height: 23px;" />icon. You will then be prompted to
+**Confirm** and delete the studies.  
+ 
+
+<div style="margin-left: 40px;">
+
+<img src="../../assets/images/RN_2022/October/Delete%20Studies.png"
+width="616" height="352" />
+
+</div>
+
+ 
+
+Admins can also update the ownership of multiple studies at once. After
+selecting **Change Owner**, you will be shown a dropdown menu from which
+you can set the new owner for the selected studies.
+
+ 
+
+<div style="margin-left: 0.07in">
+
+![](../../assets/images/RN_2022/October/Change.png)  
+ 
+
+</div>
+
+ 
+
+### **Viewing Simulation Run Times**
+
+You can now view the **Engine Run Time** for each Study on the
+Simulation Management page.  
+ 
+
+![](../../assets/images/RN_2022/October/Simulation%20Management.png)
+
+##  **Enhancements to In-App Reports (Solution Reports)**
+
+There are some minor enhancements performed on the IRP Reports section.
+Details are as below:
+
+ 
+
+1.  In the Solutions tab, the header name has changed.  **Analysis for
+    \[Solution \_Name\]** replaces **Insights for \[Solution_Name\].**
+
+ 
+
+<img src="../../assets/images/RN_2022/October/Battery%20Insights.jpg"
+width="413" height="204" />
+
+ 
+
+2.  In the Reports tab under Solutions, the table now shows **Total** at
+    the bottom of the Report which replaces **Totals**.
+
+ 
+
+![](../../assets/images/RN_2022/October/Hydrogen.jpg)
+
+ 
+
+3.  When you right-click on any Report there is a new **View Details**
+    option. This shows the **Period type ID** and **Phase ID** and all
+    properties on the report. This is helpful to understand what data
+    will show in the report and what data you have or don't have in this
+    Solution.  
+
+ 
+
+![](../../assets/images/RN_2022/October/Report%20Details.png)
+
+  
+******<img src="../../assets/images/Blue_Book_Closed.gif"
+style="cursor: nesw-resize;" />  ****NOTE:** The Period Type ID and
+Phase ID values must be added in the JSON configuration file before
+uploading to PLEXOS Cloud. You will receive an error if they are not
+populated.
+
+- **Red Text**- properties that are not part of the Solution output
+  data. The columns or formulas that leverage these properties will be
+  blank or not calculate correctly. To include these on future runs for
+  your Models, add them in PLEXOS desktop in Reports.  
+   
+- **Black Text**- properties that are part of the Solution output for
+  this Model and therefore will populate for this Report.
+
+ 
+
+## **Minor Improvements and Bug Fixes**
+
+There have been improvements to Congestion Analysis that capture battery
+operation and account for contingent congestion in reporting.   
+  
+A 1 Core – 4 GB VM has been added for running simulations.  
+  
+Users can now download and initialize studies created externally stored
+in zipped file sizes larger than 2GB in Cloud Bridge.

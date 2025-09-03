@@ -1,0 +1,103 @@
+# Troubleshooting PLEXOS Cloud Issues
+
+ 
+
+# PLEXOS Cloud
+
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr>
+<td><p><strong>I get an ‘out of memory’ error during a simulation
+run.</strong></p>
+<p>This is likely caused by choosing a virtual machine (VM) that is too
+small for the selected model. Try selecting a larger VM of that suits
+the scale of the model. Try to run the model without diagnostics if
+enabled previously.</p></td>
+</tr>
+<tr>
+<td><p><strong>Simulation status is ‘Queued’ or ‘Assigned to Pool’ for a
+very long time.</strong></p>
+<p>This can happen if the status not refreshed or the selected instance
+is occupied by another simulation. Try refreshing the solutions blade to
+update statuses. If solution blade update didn't work, do hard refresh
+(Ctrl + Shift+ R).</p>
+If this does not fix the issue, please contact <a
+href="https://energyexemplarcommunity.force.com/customers/s/contactsupport"
+target="_blank">Energy Exemplar support</a>.</td>
+</tr>
+<tr>
+<td><p><strong>Heat maps do not appear when viewing solution
+data.</strong></p>
+<p>Large dataset results can take time to process before they’re ready
+for visualization. Heat maps will appear when the data is
+processed.</p></td>
+</tr>
+<tr>
+<td><p><strong>I downloaded the solution from PLEXOS Cloud but I’m
+getting an ‘Invalid File Format’ error when I open it in
+PLEXOS.</strong></p>
+<p>This error happens if you try to open the zip file downloaded from
+the cloud. This zip folder is not the solution folder, but it contains a
+solution.zip folder and the log file. Unzip the folder and try loading
+the solution.zip folder to PLEXOS.</p></td>
+</tr>
+<tr>
+<td><p><strong>BI reports are not showing, or dashboards don’t
+appear</strong></p>
+<p>Make sure you have <a href="" target="_blank">Sent Solution Data for
+Automation</a>. Reports appear when solutions have been published to
+reports using data automation. For large database, it takes time to
+appear on the UI.</p></td>
+</tr>
+<tr>
+<td><p><strong>Simulation ends with a message that data files not found.
+(Looking in C:\_____).</strong></p>
+<p>This happens when there is a backslash before the TimeSeries folder
+name. Remove any leading backslash from data file path.</p></td>
+</tr>
+<tr>
+<td><p><strong>I get the error: Unable to transform output.</strong></p>
+<p>This is caused by a failure when generating the parquet file. Contact
+<a
+href="https://energyexemplarcommunity.force.com/customers/s/contactsupport"
+target="_blank">Energy Exemplar support</a>.</p></td>
+</tr>
+<tr>
+<td><p><strong>I get the warning: File size greater than 500
+MB.</strong></p>
+<p>The solution is greater than 500 MB. You can still download the file.
+However, it will take more time.</p></td>
+</tr>
+<tr>
+<td><p><strong>I get the error 100: Flow Control &lt;name&gt; Units
+property cannot be dynamic in for Transmission OPF Method = "Large
+Scale".</strong></p>
+<p>This error message is not related to an underlying error. The issue
+is under investigation and a fix is being explored. Always refer the log
+file from the simulation run to know the correct error messages reported
+by the engine.<br />
+<br />
+<strong><img
+src="../assets/images/Blue_Book_Closed.gif" /> Note</strong>: After you
+raise a case with support team, please ensure to provide sufficient
+details as below:</p>
+<ol>
+<li>Application Log File for Cloud Bridge</li>
+<li>Simulation Details (Study ID/Simulation ID/Execution ID/Changeset
+ID/Solution ID)</li>
+</ol>
+<p><img
+src="../assets/images/Troubleshooting%20Cloud%20Bridge%20and%20PLEXOS%20Cloud%20Issues/Simulation%20Details.jpg"
+style="width: 514px; height: 163px;" alt="image.png" /></p>
+<p>You can find the simulation details after you enable diagnostics in
+your Preferences in Cloud UI. To Enable the Diagnostics, navigate to
+your Username &gt; Preferences &gt; Diagnostics.</p>
+<p><br />
+<img
+src="../assets/images/Troubleshooting%20Cloud%20Bridge%20and%20PLEXOS%20Cloud%20Issues/Diagnostic.jpg" /></p></td>
+</tr>
+</tbody>
+</table>

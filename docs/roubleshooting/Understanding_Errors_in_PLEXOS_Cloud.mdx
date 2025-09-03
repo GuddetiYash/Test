@@ -1,0 +1,1445 @@
+# Understanding Errors in PLEXOS Cloud
+
+Errors in **PLEXOS Cloud** can occur due to various reasons, including
+incorrect configurations, missing dependencies, or system-related
+issues. To help users troubleshoot and resolve issues efficiently, the
+following table provides a comprehensive list of common errors
+encountered in **PLEXOS Cloud**, along with their details.
+
+  
+The table includes:
+
+- **Error Code –** A unique identifier for the error.
+- **Error Name –** A brief name or title for the error.
+- **Error Description –** A detailed explanation of what the error
+  means.
+- **Error Occurs When –** The specific action or scenario that triggers
+  the error.
+- **Error Resolution –** Recommended steps to resolve the issue.
+
+  
+Use this table as a quick reference to diagnose and fix errors in
+**PLEXOS Cloud**, ensuring smoother workflows and minimizing
+disruptions.
+
+ 
+
+<table style="border-collapse: collapse; width: 1475px;" width="2253">
+<tbody>
+<tr>
+<td class="xl68"
+style="text-align: center; border-bottom: none; height: 25px; white-space: normal; padding: 0px; vertical-align: bottom; background-color: rgb(247, 196, 145); border-top: 1px solid black; border-right: 1px solid black; border-left: 1px solid black;"><span
+style="font-size:19px"><span style="font-weight:700"><span
+style="color:black"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Error
+Code</span></span></span></span></span></span></td>
+<td class="xl68"
+style="text-align: left; border-bottom: none; white-space: normal; padding: 0px; vertical-align: bottom; background-color: rgb(247, 196, 145); border-top: 1px solid black; border-right: 1px solid black; border-left: none;"><span
+style="font-size:19px"><span style="font-weight:700"><span
+style="color:black"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Error
+Name</span></span></span></span></span></span></td>
+<td class="xl68"
+style="text-align: left; border-bottom: none; white-space: normal; padding: 0px; vertical-align: bottom; background-color: rgb(247, 196, 145); border-top: 1px solid black; border-right: 1px solid black; border-left: none;"><span
+style="font-size:19px"><span style="font-weight:700"><span
+style="color:black"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Error
+Description</span></span></span></span></span></span></td>
+<td class="xl68"
+style="text-align: left; border-bottom: none; white-space: normal; padding: 0px; vertical-align: bottom; background-color: rgb(247, 196, 145); border-top: 1px solid black; border-right: 1px solid black; border-left: none;"><span
+style="font-size:19px"><span style="font-weight:700"><span
+style="color:black"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Error Occurs
+When</span></span></span></span></span></span></td>
+<td class="xl68"
+style="text-align: left; border-bottom: none; white-space: normal; padding: 0px; vertical-align: bottom; background-color: rgb(247, 196, 145); border-top: 1px solid black; border-right: 1px solid black; border-left: none;"><span
+style="font-size:19px"><span style="font-weight:700"><span
+style="color:black"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Error
+Resolution</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl69"
+style="text-align: left; border-width: 1px; border-style: solid; border-color: black; height: 197px; vertical-align: top; white-space: normal; padding: 0px; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:19px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-size:13px">CCB00001</span></span></span></span></span></span></td>
+<td class="xl70"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; padding: 0px; border-top: 1px solid black; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); font-size: 13px; text-indent: 0px;">StudyExistsWithSameNameError</td>
+<td class="xl70"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: 1px solid black; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:13px;"><span style="color:#000000;font-size:13px">A
+Study with the same name already exists on the Cloud,<br />
+please create a new one with a different name.</span></span></td>
+<td class="xl70"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: 1px solid black; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); font-size: 12px; text-indent: 0px;"><span
+style="font-size:13px;">You attempt to add a new Study on
+<strong>PLEXOS</strong> <strong>Cloud</strong>, <strong>PLEXOS
+Desktop</strong>, or the <strong>CLI</strong>, but the Study name
+already exists.</span></td>
+<td class="xl71"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: 1px solid black; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); text-indent: 0px;"><p><strong><span
+style="font-size:13px">Clone via CLI: </span></strong><span
+style="font-size:12px;"></span><span style="font-size:12px;"></span></p>
+<ol>
+<li><span style="font-size:13px;">Run the <strong>plexos-cloud study
+clone --studyId &lt;Enter Study Id&gt;</strong> command, specifying a
+new name.</span></li>
+<li><span style="font-size:13px;">Work on the new Study in
+PLEXOS.</span></li>
+</ol>
+<p><span style="font-size:12px;">-OR-<br />
+<strong>Clone via PLEXOS Desktop:</strong></span><span
+style="font-size:12px;"></span></p>
+<ol>
+<li><span style="font-size:13px;">Navigate to <strong>PLEXOS Desktop
+&gt; Welcome Window &gt; Open an Existing Database
+panel</strong>.</span></li>
+<li><span style="font-size:13px;">Switch to the <strong>Cloud</strong>
+tab and click on the kebab menu for the desired <strong>Cloud
+Study</strong> and select <strong>Clone to Desktop</strong>
+option.</span></li>
+<li><span style="font-size:13px;">Ensure the Study is not already on
+your machine. (Applicable for <strong>PLEXOS 9.2 R05 and
+above</strong>)</span></li>
+</ol></td>
+</tr>
+<tr style="font-size: 13px">
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; height: 39px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:13px;"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-size: 13px">CCB00002</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); font-size: 13px; text-indent: 0px;">NoChangeInStudyError</td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); text-indent: 0px;"><span
+style="font-size:13px">Given Study has no changes to push. Cannot create
+a new version without any changes.</span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); text-indent: 0px;"><span
+style="font-size:13px;">When you attempt to push changes to the Study
+using <strong>PLEXOS Desktop</strong> or <strong>CLI</strong>, but there
+are no modifications to the Models or Object Properties to
+push.</span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); text-indent: 0px;"><span
+style="font-size:13px;">Modify any aspect of the Study in <strong>PLEXOS
+Desktop</strong>, save the changes,<br />
+and then retry syncing to the Cloud.</span></td>
+</tr>
+<tr>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; height: 97px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px">CCB00003</span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px">DatabaseParsingError</span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:13px;"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px">Invalid Study xml file. An
+error occured while parsing<br />
+Study database file.</span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><p><span
+style="font-size:13px;"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px">You attempt to sync a Study
+with <strong>PLEXOS Cloud</strong> using the <strong>CLI</strong> or
+<strong>PLEXOS Desktop</strong> but encounters issues during the sync
+process.</span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px"><br />
+Alternatively, you may face a local issue on your PC related to the
+Study file, such as hard drive failures or network interruptions during
+the sync.</span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px"><br />
+This results in a generic error indicating that the Study XML file is
+corrupt.</span></span></span></span></span></p></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><p><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px">The <strong>Study
+XML</strong> file is likely
+corrupted.</span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px"><br />
+To resolve this, delete the Study in <strong>PLEXOS Desktop</strong> and
+re-clone it.</span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px">-OR-<br />
+Run the following command in CLI to delete a Study followed by cloning
+it again:<br />
+<strong>pxc study delete –studyId &lt;enter study id&gt;</strong><br />
+<br />
+Clone Study from database:<br />
+<strong>plexos-cloud.exe study clone --studyId &lt;enter study
+id&gt;</strong></span></span></span></span></span><br />
+ </p></td>
+</tr>
+<tr>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; height: 58px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px">CCB00004</span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px">StudyAlreadyExistsError</span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px">Given Study already
+exists.</span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:13px;"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none">You attempt to create a Study on PLEXOS
+Desktop or CLI in a directory where a Study already exists locally. This
+occurs when a .<strong>plexoscloud</strong> folder is present in the
+directory where you are creating a new
+Study.</span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px">Create a Study in a
+different folder that does not contain an existing
+<strong>.plexoscloud</strong>
+folder.</span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; height: 116px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px">CCB00006</span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none;font-size:13px">StudyFilesInUseError</span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:13px;"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none">Study files are open in a different
+application and in use.<br />
+Please close and retry again.</span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:13px;"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none">You have multiple instances of PLEXOS
+Desktop and/or CLI open simultaneously, attempting to access or modify
+the same Study.</span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><p><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">[1] Close any programs that might
+be accessing the Study
+files.</span></span></span></span></span></span></p>
+<p><span style="font-size:13px;"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none">[2] Check for multiple CLI instances that
+may be using the file.<br />
+[3] If no critical processes (e.g., syncing to Cloud) are running in
+PLEXOS Desktop:<br />
+    a. Open Task Manager.<br />
+    b. Close PLEXOS Desktop and any CLI processes
+(plexos-cloud.exe).<br />
+    c. Reopen PLEXOS Desktop and try
+again.</span></span></span></span></span></p></td>
+</tr>
+<tr>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; height: 232px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">CCB00007</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">StudyDbSqliteError</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">UNIQUE constraint failed due to
+conflict when performing Study sync operation because at least one field
+was modified<br />
+by two users at the same
+time.</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Two users collaborate on a Study
+in the PLEXOS Cloud and make conflicting changes to the same fields,
+resulting in a conflict that must be
+resolved.</span></span></span></span></span></span><br />
+<br />
+<br />
+<br />
+<br />
+<br />
+ </td>
+<td class="xl65"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><p><span
+style="font-size:15px"><span style="color:black"><span
+style="font-family:Calibri"><span style="font-weight:400"><span
+style="font-style:normal"><span style="text-decoration:none"> <span
+style="font-size:11pt"><span style="color:black"><span
+style="font-weight:700"><span style="font-style:normal"><span
+style="text-decoration:none"><span style="font-family:Calibri">Option
+1:</span></span></span></span></span></span> <span
+style="font-size:11pt"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span style="font-family:Calibri"> Revert
+and Reapply Changes<br />
+Undo/revert your local changes.<br />
+Pull the latest changesets for the Study.<br />
+Reapply your modifications after
+syncing.</span></span></span></span></span></span>
+</span></span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-family:Calibri"><span style="font-weight:400"><span
+style="font-style:normal"><span style="text-decoration:none"> <span
+style="font-size:11pt"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri"></span></span></span></span></span></span><br />
+<span style="font-size:11pt"><span style="color:black"><span
+style="font-weight:700"><span style="font-style:normal"><span
+style="text-decoration:none"><span style="font-family:Calibri">Option
+2:</span></span></span></span></span></span> <span
+style="font-size:11pt"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span style="font-family:Calibri"> Delete
+and Re-clone the Study via
+CLI:</span></span></span></span></span></span>
+</span></span></span></span></span></span><span
+style="font-size:15px"><span style="color:black"><span
+style="font-family:Calibri"><span style="font-weight:400"><span
+style="font-style:normal"><span style="text-decoration:none"> <span
+style="font-size:11pt"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri"></span></span></span></span></span></span><br />
+<span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif"><strong>pxc study delete –studyId
+&lt;enter study
+id&gt;</strong></span></span></span></span></span></span><br />
+<span style="font-size:11pt"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span style="font-family:Calibri"><br />
+Clone Study from
+Database:</span></span></span></span></span></span><br />
+<span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif"><strong>plexos-cloud.exe study
+clone --studyId &lt;enter study
+id&gt;</strong></span></span></span></span></span></span> <span
+style="font-size:11pt"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri"></span></span></span></span></span></span>
+</span></span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-family:Calibri"><span style="font-weight:400"><span
+style="font-style:normal"><span style="text-decoration:none"> <span
+style="font-size:11pt"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span style="font-family:Calibri"><br />
+<strong>Via PLEXOS
+Desktop:</strong></span></span></span></span></span></span>
+</span></span></span></span></span></span><span
+style="font-size:15px"><span style="color:black"><span
+style="font-family:Calibri"><span style="font-weight:400"><span
+style="font-style:normal"><span style="text-decoration:none"> <span
+style="font-size:11pt"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span style="font-family:Calibri"><br />
+[1] Go to <strong>PLEXPS Desktop</strong> and navigate to <strong>Open
+an Existing Database</strong> panel.<br />
+[2] Open the menu for the cloned Study and delete it.<br />
+[3] Re-clone the Study to the same or a different
+location.</span></span></span></span></span></span>
+</span></span></span></span></span></span></p></td>
+</tr>
+<tr>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; height: 58px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">CE00000</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">UnexpectedError</span></span></span></span></span></span></td>
+<td class="xl66"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="font-weight:400"><span
+style="font-style:normal"><span style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Ran into an unexpected error.
+Kindly reach out using the
+traceid.</span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">An unexpected error occurs on the
+PLEXOS Cloud platform that is not documented. In most cases, this is not
+caused by the user but rather an issue behind the scenes that requires
+investigation by the engineering
+team.</span></span></span></span></span></span></td>
+<td class="xl65"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><p><span
+style="font-size:15px"><span style="color:black"><span
+style="font-family:Calibri"><span style="font-weight:400"><span
+style="font-style:normal"><span style="text-decoration:none"> <span
+style="font-size:11pt"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span style="font-family:Calibri">This is a
+default error that requires further
+investigation.</span></span></span></span></span></span>
+</span></span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-family:Calibri"><span style="font-weight:400"><span
+style="font-style:normal"><span style="text-decoration:none"> <span
+style="font-size:11pt"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span style="font-family:Calibri"><br />
+Contact support with the </span></span></span></span></span></span>
+<span style="font-size:11pt"><span style="color:black"><span
+style="font-weight:700"><span style="font-style:normal"><span
+style="text-decoration:none"><span style="font-family:Calibri">Trace
+ID</span></span></span></span></span></span> <span
+style="font-size:11pt"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span style="font-family:Calibri"> for
+assessment and
+troubleshooting.</span></span></span></span></span></span>
+</span></span></span></span></span></span></p></td>
+</tr>
+<tr>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; height: 39px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">CE40001</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">PayloadValidationError</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Invalid or missing param in
+payload.</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You failed to provide required
+fields or information, which can occur at any point on the
+platform.</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">There is a list of additional
+error messages that should be populated, stating what exactly is
+missing. Provide the missing
+parameter(s).</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; height: 39px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">CE40002</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">QueryValidationError</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Invalid or missing query
+param.</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You failed to enter the required
+fields or information, which can happen in any part of the
+platform.</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">There is a list of additional
+error messages that should be populated, telling what exactly is
+missing. Provide the missing
+parameter(s).</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; height: 39px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">CE40003</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">GeneralValidationError</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Invalid or missing
+param.</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You failed to enter the required
+fields or information, which can happen in any part of the
+platform.</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">There is a list of additional
+error messages that should be populated, telling what exactly is
+missing. Provide the missing
+parameter(s).</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; height: 232px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">CE40101</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">AuthenticationError</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Failed to authenticate the
+request.</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You are not logged into the
+PLEXOS Cloud platform, whether on the web, PLEXOS Desktop, or the Cloud
+CLI.</span></span></span></span></span></span></td>
+<td class="xl63"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><p><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Log in to the PLEXOS Cloud
+using:<br />
+<strong>PLEXOS Desktop:</strong> Click on the sign-in button at the top
+right corner.</span></span></span></span></span></span><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif"><br />
+<strong>PLEXOS Cloud CLI:</strong> Run the following command in your
+terminal or command prompt:<br />
+ <strong>plexos-cloud auth login</strong><br />
+<br />
+Verify Authentication in the Correct Environment:<br />
+I<strong>n PLEXOS Desktop:</strong> Check your environment
+settings.</span></span></span></span></span></span><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif"><br />
+<strong>In CLI:</strong> Set or confirm the correct environment by
+running the following
+command</span></span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif"> <strong>plexos-cloud environment
+set</strong></span></span></span></span></span></span></p></td>
+</tr>
+<tr>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; height: 174px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">CE40301</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">AuthorizationError</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Failed to authorize the
+request.</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You are logged into PLEXOS Cloud
+but lacks the appropriate permissions, roles, or licenses to access the
+desired content.</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif"><strong>Identify the Affected
+Resource: </strong>Determine which resource (For example, Studies,
+Projects, Datasets) you are trying to access.<br />
+<strong>Confirm Your Access Permissions: </strong>Check if you already
+have the necessary permissions for the resource.<br />
+<strong>Request Access from the Resource Owner: </strong>If access is
+restricted, contact the owner or administrator of the resource to
+request the required
+permissions.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; height: 39px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">CE40401</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">ResourceNotFoundError</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Could not find requested
+resource.</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You attempt to access content on
+the PLEXOS Cloud platform that does not exist, such as a Study that has
+been deleted.</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">N/A</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; height: 39px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">CLI0001</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DuplicateStudyFoundError</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Failed to create new study. Study
+already connected to a<br />
+PLEXOS Cloud study.</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You attempt to create a Study
+using the CLI in a directory that already contains an existing Study,
+identified by the presence of a <strong>.plexoscloud</strong>
+folder.</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Make sure the Study database/XML
+you're referencing doesn't already have a .<strong>plexoscloud</strong>
+folder in the same
+directory.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; height: 155px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">CLI0002</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">NoActiveStudyFoundError</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">No active Study with given
+studyID found in the<br />
+current Cloud
+environment.</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You attempt to perform one of the
+following actions from the Cloud CLI:<br />
+-<strong>Retrieve a study<br />
+-Archive a study<br />
+-Get changesets for a study<br />
+-Clone a study<br />
+-Reset a study</strong><br />
+<br />
+but the Study either does not exist or is not in an Active
+state.</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Ensure that the Study exists and
+is in an active status. If the Study is archived, select an active Study
+before proceeding.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; height: 39px; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">CLI0005</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">InvalidInputError</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Could not generate csv, incorrect
+input from user.</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You try to access Solution data
+from a Simulation that has no generated
+results.</span></span></span></span></span></span></td>
+<td class="xl64"
+style="text-align: left; border-bottom: 1px solid black; vertical-align: top; white-space: normal; padding: 0px; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Ensure that the Simulation you
+are referencing for this command has Solution data available before
+attempting to retrieve the list of events from Insights as a
+CSV.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 77px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DH40301</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">AclDenied</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Cannot access this resource due to insufficient permissions. <br />
+Please request permission to access this resource.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You attempt to access a Datahub
+resource, but lacks permissions to access it via the CLI or the Datahub
+UI. These permissions are Datahub specific, so permissions need to be
+granted to you through the CLI's "datahub permission"
+commands.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">As explained in the
+description.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 97px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DH40302</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">ShareAccessDenied</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Cannot access this share due to insufficient permissions. <br />
+Please request permission to access this share.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You attempt to access a Datahub
+resource <span style="font-size:11pt"><span style="color:black"><span
+style="font-weight:700"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">exposed by a cross-tenant
+share</span></span></span></span></span></span> <span
+style="font-size:11pt"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">, but lacks permissions to access
+it via the CLI or the Datahub UI. These permissions are Datahub
+specific, so permissions need to be granted to the user through the
+CLI's "datahub." share" commands, as permissions are treated differently
+for cross-tenant shares.</span></span></span></span></span></span>
+</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">As explained in the
+description.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 58px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DH40401</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">FileNotFound</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">The resource that you requested
+does not<br />
+exist at this address.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You try to execute an operation
+against a Datahub resource (downloading, reverting, etc.) or a set of
+resources via the Cloud CLI OR the Datahub UI, and it doesn't exist on
+the Datahub storage.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Datahub's generic 404, same as
+CE40401. Make sure to have a path that points to a valid Datahub
+resource.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 39px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DH40402</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">SymlinkReadOnlyFile</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">The resource that you are trying to modify is a <br />
+symlink read-only file</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You move a symlink directly via
+the CLI via the "datahub move"
+command.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">This currently would only happen
+if you're only trying to move a symlink that represents a directory. You
+would need to execute a move against the parent
+directory.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 39px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DH40901</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">ResourceAlreadyExistsError</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Cannot create a new resource, it already exists.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You add a new Study on PLEXOS
+Cloud, PLEXOS Desktop, or the CLI, and it happens to have the same name
+as a different Study.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Upload the resource to a
+different folder or change the name of the resource
+file.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 58px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DH40902</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">ResourceAlreadyBeingVersionedError</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Cannot push a new version for resource, another push is <br />
+already in progress.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You attempt to upload a new
+version of a Datahub resource which already has an ongoing upload
+session in the background. Versioning uploads are done through the
+CLI.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">There is already an ongoing
+upload session or lock against the resource at that path, usually done
+during an update against the resource or a move. It is recommended to
+wait 5-10 minutes, and then try
+again.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 77px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DH40903</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">SessionAlreadyMarkedCompleted</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">The resources associated with this session has <br />
+already been uploaded.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You attempt to upload a new
+version of a Datahub resource OR re-uploads a new resource, and a
+previous session ID is used that hasn't been cleaned up somehow. This
+will likely be encountered in the CLI, but sessions are designed to be
+short lived and cleaned up after the operation is done, so this error is
+rare to find.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">The upload session has been
+marked completed. This error in unlikely to be seen as sessions are
+managed and cleaned up after completion, but if not, there is a process
+in place to clean up inactive sessions. Either try uploading again or
+wait for the session to be cleaned up, and send information to support
+to investigate.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 97px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DH50001</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">SessionFileInformationNotPresent</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><p><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">This session's contents does not have any file information,<br />
+so this session is likely corrupt. </span></span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif"><br />
+Please allow this session to expire and get a new session.</span></span></span></span></span></span></p></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You upload resources to Datahub
+via the CLI and an error occurs in the background that kept the session
+alive. You doesn't re-upload and temp files associated with the session
+are cleaned up, and the session is still active. Again, sessions are
+designed to be short lived, but they can stay alive on error for
+redundancy reasons.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">As explained in the
+description.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 116px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DH50002</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DeltaFileCorrupted</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">While constructing the resource version snapshot, <br />
+there was an error encountered while reading one of <br />
+the delta version files,likely due to corruption of metadata<br />
+or command data.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You upload a new version against
+a resource on Datahub, and something went wrong during the diffing
+process to create a version delta. Given Datahub's versioning
+capabilities, this would be quite severe and result in a resource being
+deadlocked from further updates. This error is very rare and would mean
+our diffing library has bugs. (this may need rephrasing to be more
+positive, but it is a severe error :)
+)</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">N/A</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 97px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DH50003</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">SnapshotConstructionError</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><p><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif;vertical-align:top;margin-right:auto;margin-left:0">While constructing the resource version snapshot, <br />
+an unknown error occured.</span></span></span></span></span></span></p>
+<p> </p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">
+Please reach out with the trace ID.</span></span></span></span></span></span></p></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You download a versioned resource
+from Datahub via the Cloud CLI or the Datahub UI. Datahub has to create
+the versioned file off of a base file (version 0) and a set of delta
+version files to recreate the content of the file. This error fires when
+there was an unexpected issue that occurred during this construction
+process.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif;white-space:normal;vertical-align:top;margin-right:auto;margin-left:0">An
+unknown error happened while re-creating a resource as of a desired
+version or date. Would need further triage/investigation. Forward the
+trace ID to support.</span></span></span></span></span></span></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 39px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DH50004</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">ShareCreationError</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Failed to create a
+share.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You attempt to create a
+cross-tenant share via the CLI, and an unexpected issue happens, usually
+related to writing the share out to the backing
+storage.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><p><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">This would be an error where
+share data couldn't be written to the Datahub file
+system.</span></span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif"> Forward the trace ID to support
+for triaging, and attempt to try again later. Could be a network
+issue.</span></span></span></span></span></span></p></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 58px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DH50005</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">SharePermissionCreationError</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Failed to create a
+permission on the share.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You attempt to create a
+permission for a current cross-tenant share via the CLI, and an
+unexpected issue happens, usually related to writing the permission
+update out to the backing
+storage.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><p><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">This would be an error where a
+share permission couldn't be written to the desired tenant share
+file.</span></span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif"> Forward the trace ID to support
+for triaging, and attempt to try again later. Could be a network
+issue.</span></span></span></span></span></span></p></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 116px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DHC00001</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">HashVerificationError</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Verification of the patched file failed. The hash of the patched<br />
+result file,  and the file that was used as input for the delta, <br />
+do not match.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You  upload a new version against
+a resource on Datahub, and something went wrong during the diffing
+process to create a version delta. Given Datahub's versioning
+capabilities, this would be quite severe and result in a resource being
+deadlocked from further updates. This error is very rare and would mean
+our diffing library has bugs. (this may need rephrasing to be more
+positive, but it is a severe error :)
+)</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><p><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">This would be an error occuring
+during a sync operation when updating a local file with downloaded
+changes, or when creating a resource snapshot.
+</span></span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">When using the CLI during a sync
+operation, this can be resolved by deleting the offending file locally,
+as well as the current signature of that file based on the mapping
+between the file systems.</span></span></span></span></span></span></p>
+<p><span style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif"> If this is happening during
+snapshot construction on the server, however, the versioning for the
+file is likely corrupt and may warrant deletion and re-uploading, as
+well as investigation by the
+engineers.</span></span></span></span></span></span></p></td>
+</tr>
+<tr>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; height: 58px; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: 1px solid black; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">DHC40901</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">SessionAlreadyExists</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">Upload
+session already exists in file or memory.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">You attempt to upload a new
+version of a Datahub resource which already has an ongoing upload
+session in the background. Versioning uploads are done through the Cloud
+CLI.</span></span></span></span></span></span></td>
+<td class="xl67"
+style="text-align: left; border-bottom: 1px solid black; white-space: normal; padding: 0px; vertical-align: bottom; border-top: none; border-right: 1px solid black; border-left: none; background-color: rgb(255, 255, 255); text-indent: 0px;"><span
+style="font-size:15px"><span style="color:black"><span
+style="font-weight:400"><span style="font-style:normal"><span
+style="text-decoration:none"><span
+style="font-family:Calibri,sans-serif">This happens if the CLI tries to
+add an upload session that already exists in the cached .session file in
+AppData during a sync or upload. If this persists, the
+<strong>.session</strong> file in
+<strong>%appdata%/local/EnergyExemplar/.datahub</strong> can be deleted
+as a workaround, and would need
+investigation.</span></span></span></span></span></span></td>
+</tr>
+</tbody>
+</table>

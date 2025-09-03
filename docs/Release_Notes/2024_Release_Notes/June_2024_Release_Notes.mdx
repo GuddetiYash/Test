@@ -1,0 +1,721 @@
+Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">June 06, 2024</span>
+
+# June 2024 Release Notes
+
+ 
+
+# Highlights of the June 2024 Release:
+
+- [Solution Output Analysis (Map, Grid, and Solution Reports)](#1one)
+  - Easily Interpret and Analyze Data on the Maps Tab with Heat Map
+    Legend
+  - Eliminate Repetitive Work: Easily Save and Reapply Pivot View
+    Layouts
+  - Get Instant Warnings for Empty Data Selections
+
+    
+- [Model Execution](#2two)
+  - Solution Log File Availability for Error and Failed Simulations
+  - Instant Access: Download Split Child Solutions for Completed Runs
+  - Manage Long Running Simulations with Real-Time CPU, Memory, and
+    Final Gap Widgets
+  - Key Scenarios Where Rollback Option Appears Disabled
+  - Better visibility of Model and Category name in Model Management
+    Grid 
+
+    
+- [Model Building and Editing (Desktop Integration and Excel)](#3three)
+  - What's New in PLEXOS Desktop Version 10.0 R04: Exciting Features and
+    Enhancements
+  - Excel Add-In: Warning Message to prevent Data Loading Error
+
+    
+- [BI Analytics](#4four)
+  - Improve Data Presentation with Multi-Page Support in BI Analytics
+
+    
+- [Administration (Simulation Management and Storage
+  Management)](#5five)
+  - Automated Alerts for Tenant Storage and Credit Usage (For Admins
+    Only)
+
+    
+- [Integration and Automation - CLI/API](#6six)
+  - Storage Management: Archive, Unarchive, and Delete Studies directly
+    from the Command Line Interface (CLI) 
+  - Upload Solution Reports directly via the Command Line Interface
+    (CLI)
+
+    
+- [Additional Improvements and Bug Fixes](#7seven)
+  - Simplified Data Interpretation: Grid View for Topology Metrics 
+
+    
+- [User Announcement](#8eight)
+  - Mandatory Transition to Central License Manager (CLM) for PLEXOS
+    Cloud Customers
+
+ 
+
+ 
+
+## Solution Output Analysis (Map, Grid and Solution Reports)
+
+### Easily Interpret and Analyze Data on the Maps Tab with Heat Map Legend
+
+The Maps tab on the Solutions page now includes **Heat Map Legend,**
+displaying the color-value mapping for the Heat Map. 
+
+ 
+
+These Heat Map Legend indicate what each color represents in terms of
+values, providing users with a clear understanding of the displayed Heat
+Map data and enabling them to better interpret and analyze the
+information presented. Additionally, the Heat Map Legend updates
+accurately to reflect any changes made to the Heat Map data, allowing
+users to interact with the Heat Map while simultaneously viewing the
+Legend. 
+
+ 
+
+Users can leverage these Heat Map Legend to grasp the significance of
+different data points represented on the Heat Map.   
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Team%20Canary/Legends.png"
+width="716" height="353" /><span contrast="none"></span>
+
+ 
+
+Refer to the GIF below to view the Heat Map Legends:  
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Team%20Canary/Heat%20Map%20Legends.gif"
+width="717" height="357" />
+
+ 
+
+Refer to the detailed [Maps in PLEXOS
+Cloud](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Solutions%2FUsing_Maps.htm)
+article for more information.
+
+ 
+
+**NOTE:** This applies to **Analytics** Tier customers only.  
+ 
+
+------------------------------------------------------------------------
+
+### Eliminate Repetitive Work: Easily Save and Reapply Pivot View Layouts 
+
+Users can now save and reapply their custom **Pivot View** Layouts on
+the **Grid** tab within the **Solutions** page. This feature allows
+users to save the current state of a Pivot View layout, including column
+arrangements, sorting, filtering, and formatting. Once saved, users can
+easily apply these Layouts to new or existing Pivot tables, eliminating
+the repetitive task of manually setting up views for each analysis. 
+
+ 
+
+This functionality benefits users who rely on specific data
+presentations for analysis, reporting, or decision-making and wish to
+maintain consistency across their work. 
+
+ 
+
+Users can use the **Layout** option located at the top right side of the
+Grid tab to save new Layouts, update existing ones, or upload new
+Layouts. 
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Team%20Kingfisher/Save%20Layout%20-%20Image.png"
+width="712" height="356" />
+
+ 
+
+Refer to the detailed [Output Data
+Grid](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FOutput_Data_Grid_Page.htm)
+article for more information.   
+ 
+
+**NOTE:** This applies to **Analytics** Tier customers only. 
+
+------------------------------------------------------------------------
+
+### Get Instant Warnings for Empty Data Selections
+
+The system will now show a **Warning Notification** on the
+**Comparison** page and on the **Solutions** page if the selected
+Objects and Properties for the Solution has 0 records to display. 
+
+ 
+
+This helps users to quickly adjust their Objects and Properties
+selections for accurate and relevant data analysis. 
+
+**Solutions page \[For Grid Tab only\] **
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Team%20Kingfisher/Error%20Icon%20-%20Solutions%20Page.png"
+width="710" height="353" />  
+  
+**Comparison page **
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Team%20Kingfisher/Error%20Msg%20-%20Compare%20Page.png"
+width="712" height="354" />
+
+ 
+
+**NOTE:** This applies to **Analytics** Tier customers only. 
+
+------------------------------------------------------------------------
+
+## Model Execution
+
+### Solution Log File Availability for Error and Failed Simulations
+
+Users can now access **Solution Log** files for Simulations that have
+Failed or Completed with Errors. Previously, there were instances where
+the PLEXOS Engine generated a Solution Log file for Failed or Completed
+with Error Simulations, but these files were not populating for some
+Simulations. 
+
+ 
+
+With this enhancement, users can now access Solution Log files for all
+Simulation statuses for which the PLEXOS Engine has generated a Solution
+Log file. These log files contain details of warnings, error messages,
+and Simulation summaries. This enhancement helps users understand the
+reasons behind Simulation failures and take corrective actions to
+resolve any problems with the Model.  
+
+ 
+
+To view or download the Solution Log file, users can navigate to the
+**Simulations** page and use the **Kebab Menu** (three-dot option) next
+to each Simulation in the Simulation History table and use the
+**Download Artifacts** option. 
+
+ 
+
+Refer to the GIF below for example: 
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Team%20Thunderbird/Log%20File%20Access.gif"
+width="712" height="355" />
+
+Refer to the detailed [Simulation
+Management](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Simulations%2FSimulation_Management.htm)
+article for more information.   
+   
+**NOTE:** This applies to both **Simulate** and **Analytics** Tier
+customers. 
+
+------------------------------------------------------------------------
+
+### Instant Access: Download Split Child Solutions for Completed Runs
+
+Users can now download the generated **Solution** data and **Solution
+Log** files for each completed child Simulation without waiting for the
+other child Simulations or the parent Simulation to finish. Previously,
+when running any Model with Chronological Split Execution, users could
+only download the Solution data and Solution Log files from the parent
+Simulation after all the child and parent Runs were completed. 
+
+ 
+
+Chronological Split Execution allows you to divide the Chronological
+Horizon to Run the ST phase divisions on individual Virtual Machines
+(VMs). This Distribution Method Runs individual splits on separate VMs,
+and the final Solution files are stitched together in the parent
+Simulation.
+
+ 
+
+With this enhancement, users can download the Solution data and Solution
+Log files for each split child Simulation separately. This is beneficial
+for users to validate the output of a completed child Simulation for its
+intended results and take corrective actions, such as canceling the
+remaining Runs or allowing them to continue. This functionality empowers
+users to save time and improve workflow. 
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Team%20Thunderbird/Download%20for%20Child%20Split%20Image.png"
+width="719" height="357" />
+
+ 
+
+Refer to the detailed [Distributed
+Runs](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Models%2FDistributed_(Monte_Carlo_Chronological_Split_Execution)_Runs.htm)
+article for more information.   
+   
+**NOTE:** This applies to both **Simulate** and **Analytics** Tier
+customers.
+
+------------------------------------------------------------------------
+
+### Manage Long Running Simulations with Real-Time CPU, Memory, and Final Gap Widgets
+
+In the previous release, we introduced new widgets for **CPU Usage** and
+**Memory Usage** to provide clear insights into Virtual Machine (VM)
+Performance and the **Final Gap** widget for active Simulations. These
+widgets showed data only when a Simulation was in the “In progress”
+state.  
+
+ 
+
+Now, with this enhancement, users can view these widgets’ available data
+for **Successful, Completed with Errors,** and **Failed** Simulations as
+well. These widgets are beneficial for executing long LT Models, where
+these long-running Models sometimes hang or crash without indicating the
+cause of the issue. These widgets allow users to track the status of LT
+Simulations and take corrective actions.
+
+ 
+
+On the **Simulations** page, users can utilize the **Kebab Menu**
+(three-dot option) available on each Simulation to navigate to the
+**Simulation Dashboard.  **
+
+ 
+
+Refer to the GIF below for example: 
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Team%20Thunderbird/Click%20Download%20Articfacts.gif"
+width="710" height="352" />  
+ 
+
+Example of the CPU Usage, Memory Usage, and Final Gap widgets on the
+Simulation Dashboard:   
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Team%20Thunderbird/Memory%20Widgets.png"
+width="709" height="353" />
+
+ 
+
+Refer to the detailed [Simulation
+Dashboard](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Simulations%2FSimulation_Monitoring_Dashboard.htm)
+article for more information.   
+ 
+
+**NOTE:** This applies to both **Simulate** and **Analytics** Tier
+customers. 
+
+------------------------------------------------------------------------
+
+### Key Scenarios Where Rollback Option Appears Disabled
+
+Under specific circumstances, the **Rollback** option is disabled for
+users to maintain Data Integrity. Refer to the scenarios' details
+mentioned below and how they optimize your experience with version
+control in PLEXOS. The Rollback option will be disabled in the following
+scenarios:
+
+ 
+
+- **Version Rollback in Progress:** When a user initiates the Rollback
+  on any Study Version from the **VERSIONS** tab of the **Data** page,
+  the Rollback option remains disabled with a tooltip message stating,
+  **“Version rollback is in progress.”** This remains disabled until the
+  ongoing Rollback process is complete, ensuring no conflicts and
+  seamless collaboration. After the process is complete, the Rollback
+  option will be enabled for the user again.  
+    
+  <img
+  src="../../assets/images/RN_2024/June%2024%20Release%20SS/Falcon/Version%20rollback%20is%20in%20progress.gif"
+  width="598" height="328" />  
+   
+- **New Version Creation:** When a user makes any changes to the Study
+  and saves it, a new version is created in the **VERSIONS** tab. In
+  this case, the Rollback option remains disabled with a tooltip message
+  stating, **“A new version is being created for the study.”** The
+  Rollback option becomes available once the creation process is
+  finished.    
+    
+  <img
+  src="../../assets/images/RN_2024/June%2024%20Release%20SS/Falcon/A%20new%20version%20is%20being%20created.gif"
+  width="606" height="288" />  
+    
+   
+
+**NOTE:** This applies to both **Simulate** and **Analytics** tier
+customers.
+
+  
+Learn more about the [Version Rollback for your
+Study.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Getting_Started%2FManaging_Study_Version_in_PLEXOS_Cloud.htm&rhsearch=Rollback&rhhlterm=rollback%20%E2%80%9Crollback)
+
+------------------------------------------------------------------------
+
+### Better visibility of Model and Category name in Model Management Grid 
+
+Users can now resize the Model and Category columns on the Models page.
+Previously, long Model names were often truncated without adjusting the
+column width to see the full name. Now, you can drag the column header
+to change its width to view the complete names of Models and Categories.
+This enhancement allows for better visibility and readability of Model
+names and Categories, ensuring you can view the full text without
+truncation.  
+  
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Falcon/Resizable%20Model%20and%20Category%20columns.gif"
+width="584" height="357" />  
+  
+**NOTE:** This applies to both **Simulate** and **Analytics** tier
+customers.
+
+------------------------------------------------------------------------
+
+## Model Building and Editing (Desktop Integration and Excel)
+
+### What's New in PLEXOS Desktop Version 10.0 R04: Exciting Features and Enhancements
+
+In the latest PLEXOS Desktop version 10.0 R04 release, we introduce new
+functionalities and several updates to enhance the user experience. The
+details are as follows:
+
+1.    
+
+2.  **Get Notified for a Successful Sync to Cloud Study Operation**
+
+    When a user initiates the **Save Study to PLEXOS Cloud** process
+    from the Save dropdown, they will notice a Windows notification at
+    the bottom right of their screen upon completion. This notification
+    will be visible regardless of whether the user is in the same tab, a
+    different tab, or another application. For larger Study uploads or
+    when multitasking after initiating the Save Study process, this
+    notification will proactively inform you when the upload is
+    completed.  
+      
+    <img
+    src="../../assets/images/RN_2024/June%2024%20Release%20SS/Flamingo/Save%20Study%20to%20PLEXOS%20Cloud%20button.png"
+    width="445" height="161" />  
+      
+    ![](../../assets/images/RN_2024/June%2024%20Release%20SS/Flamingo/Study%20added%20to%20cloud%20pop%20up.png)
+
+      
+    If the upload fails, an error message will appear at the bottom left
+    of the desktop interface, with an option to open the CLI Logs.  
+      
+    <img
+    src="../../assets/images/RN_2024/June%2024%20Release%20SS/Flamingo/Failed%20Study%20save%20operation_error%20message.png"
+    width="886" height="113" />  
+     
+
+      
+
+3.  **Tenant Details on PLEXOS Desktop**
+
+    After successfully logging in to the PLEXOS Desktop, users will
+    notice their Tenant details such as Environment and Tenant Name at
+    the top-right of the interface on the **Welcome Window** page. This
+    will help users easily identify the region and Tenant they are
+    logged into. Also, if a user is part of Multiple Tenants in a
+    particular environment, they can click on the Tenant name to switch
+    to a different tenant in the same environment.  
+      
+    <img
+    src="../../assets/images/RN_2024/June%2024%20Release%20SS/Flamingo/Tenant%20Details.png"
+    width="585" height="364" />  
+     
+
+4.  **Get Notified for a Successful Solution download **  
+      
+    When users initiate the **Download Solution File** from the
+    **Actions** column under the **Simulations** tab, they will notice a
+    Windows pop-up at the bottom right of the screen upon completion,
+    regardless of whether they are in the same tab, a different tab, or
+    another application. This is helpful when a user initiates the
+    **Download Solution** process for a large Solution that takes time
+    to download, allowing them to continue with other tasks until the
+    download is complete. This notification will proactively inform you
+    of the successful completion of the solution download process.  
+      
+    <img
+    src="../../assets/images/RN_2024/June%2024%20Release%20SS/Flamingo/Solution%20File%20Download%20pop%20up.png"
+    width="632" height="378" />  
+      
+    **NOTE:** This applies to both **Simulate** and **Analytics** tier
+    customers.
+
+      
+      Learn more about the [PLEXOS Cloud Integration with PLEXOS
+    Desktop.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Cloud_Integration_with_PLEXOS_Desktop%2FPLEXOS_Cloud_Integration_with_PLEXOS_Desktop.htm)
+
+------------------------------------------------------------------------
+
+### Excel Add-In: Warning Message to prevent Data Loading Error
+
+To prevent the **Data load failed** error when clicking the **LOAD
+DATA** button, we added a message at the top center of the PLEXOS Cloud
+panel in the Excel Add-In: **"Avoid editing the spreadsheet while data
+is loading."** This message advises users not to click any spreadsheet
+cells until the data loading is complete and remains visible during the
+process.
+
+ 
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Flamingo/Avoid%20editng%20the%20cell%20while%20data%20is%20loading.png"
+width="445" height="400" />
+
+ 
+
+Previously, if a user clicked the LOAD DATA button and tried to edit the
+spreadsheet parallelly by clicking into the cell, it interrupted the
+data loading process, resulting in a "Data load failed" error. 
+
+ 
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Flamingo/Data%20Load%20Failure%20error.png"
+width="449" height="408" />  
+  
+Refer to the GIF below showing the warning message and data load failure
+error when editing the spreadsheet during the data loading process:  
+   
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Flamingo/Data%20Loading%20warning.gif"
+width="975" height="405" />
+
+  
+**NOTE:** This applies to **Analytics** tier customers only.  
+  
+Learn more about the [Excel
+Add-In.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm)
+
+------------------------------------------------------------------------
+
+## BI Analytics
+
+### Improve Data Presentation with Multi-Page Support in BI Analytics
+
+Users can now add up to **six new pages** in a single **BI Report**
+under **BI Analytics** on the **Solutions** page. This helps users
+perform data analysis in an organized manner on separate pages within
+the same report. It reduces clutter and enhances the readability of the
+reports, making it easier for stakeholders to find the specific
+information they need.  
+
+ 
+
+BI Analytics in PLEXOS Cloud enables easy publication of Solution data
+to a robust BI reporting and dashboarding tool that empowers managers
+and stakeholders to analyze outputs through customizable dashboards.
+
+ 
+
+Users can create these multiple pages only in the **Edit** mode of BI
+Analytics. First, users needed to add their Solution to BI Analytics.
+Once the Solution is successfully added, users can create a new report
+in BI Analytics and save it. Later, they can open that report in Edit
+mode and click on the **+** icon to add multiple pages. 
+
+ 
+
+Refer to the GIF below to understand creation of multiple pages in BI
+Analytics. 
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Team%20Bluejay/Multipage%20Creation.gif"
+width="719" height="360" />  
+  
+Users can Duplicate, Rename, Delete, Hide or Move these newly created
+pages as per their need. 
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Team%20Bluejay/New%20Page%20Action%20Items.png"
+width="718" height="331" />
+
+ 
+
+Refer to the detailed [BI Analytics help article for more
+information. ](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Reports%2FHow_BI_Analytics_Dashboard_Enhances_the_Reporting_Experience.htm)
+
+ 
+
+**NOTE:** This applies to **Analytics** Tier customers. 
+
+------------------------------------------------------------------------
+
+## Administration (Simulation Management and Storage Management
+
+### Automated Alerts for Tenant Storage and Credit Usage (For Admins Only)
+
+To provide information about the consumption of Storage and Credits,
+automated email notifications will be sent to all Tenant Administrators
+at 70%, 80%, 90%, and 100% intervals of your tenant's allocated Storage
+and Credits. This ensures that Tenant Admins receive timely and accurate
+updates. To align with contractual obligations to notify Admins, we have
+removed the toggles for Credits and Storage email alerts from the
+**ProfileName \> Preferences** page. Previously, users could configure
+to receive email alerts about Credit and Storage consumption on the
+Preferences page.   
+  
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Harrier/Credit%20Usage%20email.png"
+width="452" height="458" />  
+  
+Furthermore, the **Unsubscribe** link has been removed from these emails
+to ensure you never miss an important update. This guarantees continuous
+visibility into your consumption patterns, helping you to optimize your
+tenant’s Storage and Credit usage effectively. When your tenant's
+allocated Storage capacity exhausts 100%, you will receive an email
+alert for every subsequent 10% increase in consumption. To stop
+receiving the emails, it is advised to reduce the Storage consumption to
+95%   of the total Purchased Storage.  
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Harrier/Storage%20consumption%20over.png"
+width="450" height="515" />  
+ 
+
+**NOTE:** This applies to both **Simulate** and **Analytics** tier
+customers.
+
+------------------------------------------------------------------------
+
+## Integration and Automation - CLI/API
+
+### Storage Management: Archive, Unarchive, and Delete Studies directly from the Command Line Interface (CLI) 
+
+We have  an important addition to our users' ability to manage Studies
+directly from the CLI. Users can now Archive, Unarchive, or Delete
+Studies using the CLI commands as mentioned below:
+
+- **pxc study archive –studyId**
+- **pxc study unarchive –studyId**
+- **pxc study delete –studyId**
+
+ 
+
+By integrating these capabilities into your automation processes, you
+can eliminate the need for manual or batch Study deletions from the
+Admin \> Storage Management \> STUDIES tab in the PLEXOS Cloud. These
+new commands not only streamline your Study management workflow but also
+save valuable time and minimize the potential for human error, enhancing
+overall productivity and operational efficiency.
+
+ 
+
+**NOTE:** This applies to both **Simulate** and **Analytics** tier
+customers.
+
+ 
+
+Learn more about these commands in the Study Management section of the
+[Command Line
+Interface](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=CLI%2FCLI_Toolkit.htm&rhsearch=Storage%20Management)
+and [Managing Storage in the PLEXOS
+Cloud](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FManaging_Storage.htm&rhsearch=Storage%20Management&rhhlterm=storage%20managing%20manage%20management)
+article.
+
+------------------------------------------------------------------------
+
+### Upload Solution Reports directly via the Command Line Interface (CLI)
+
+Upload   your Solution Reports directly from the CLI using the new
+command as mentioned below:
+
+- **pxc solution solution-report-upload --file \<pathtojsonfile\>
+  --reportName \<reportName\>**
+
+ 
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Flamingo/Solution%20Reports%20upload%20via%20cli.png"
+width="876" height="147" /> 
+
+ 
+
+  
+Adding this command completes the user workflow for Solutions in the
+CLI. Meaning, users can now perform all the Solution-related activities
+via the CLI. Previously, users had to navigate to PLEXOS Cloud to upload
+a Solution Report.
+
+ 
+
+With this enhancement, users can create and upload Solution Reports by
+specifying the JSON file path and Report Name. Once uploaded, these
+reports will be readily accessible in the CLI using the command below:
+
+- **pxc solution list-reports**
+
+ 
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Flamingo/Solution%20list%20via%20CLI.png"
+width="433" height="153" />
+
+ 
+
+You can also view these Reports at this path in the PLEXOS Cloud:
+**Solutions \> Reports \> My Reports** dropdown.
+
+ 
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Flamingo/My%20Reports%20in%20PLEXOS%20Cloud.png"
+width="922" height="438" />
+
+**  
+NOTE:** This applies to **Analytics** tier customers only.  
+  
+Learn more about the [Command Line
+Interface.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=CLI%2FCLI_Toolkit.htm&rhsearch=Resizable)
+
+------------------------------------------------------------------------
+
+## Additional Improvements and Bug Fixes
+
+### Simplified Data Interpretation: Grid View for Topology Metrics 
+
+The **Topology Metrics** window on the Maps tab within the Solutions
+page is now improved to show a grid view representation. With this
+enhancement, the view is updated to a grid format, providing users with
+a more user-friendly and readable display of Topology Metrics.
+Additionally, users can now apply various filters to sort the data
+according to their specific requirements. 
+
+ 
+
+The Topology Metrics window displays all Classes, Objects, and
+Properties available in the Study. Each Class indicates the number of
+Geo Coded, Non-Geo Coded, and total Objects. 
+
+<img
+src="../../assets/images/RN_2024/June%2024%20Release%20SS/Team%20Canary/Topology%20Metrics.png"
+width="713" height="361" />
+
+ 
+
+**NOTE:** This applies to **Analytics** Tier customers. 
+
+------------------------------------------------------------------------
+
+## User Announcement
+
+### Mandatory Transition to Central License Manager (CLM) for PLEXOS Cloud Customers
+
+We want to inform all our PLEXOS Cloud customers of a significant
+upcoming change. As part of our ongoing efforts to enhance security and
+streamline our services, we require all Cloud customers to transition to
+the Central License Manager (CLM). In the coming months, all customers
+using the Command Line Interface (CLI) and the PLEXOS Cloud Integration
+with Desktop must migrate to CLM to continue using these features. This
+change is essential for ensuring secure access and will significantly
+impact your current workflows.
+
+ 
+
+For customers who have not yet migrated or need assistance with the
+migration, we strongly encourage you to contact our Support Team or your
+Customer Success Manager.
+
+ 
+
+ 
+
+Learn more about the [Central License
+Manager.](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Admin%2FCentral_License_Manager_(CLM).htm)

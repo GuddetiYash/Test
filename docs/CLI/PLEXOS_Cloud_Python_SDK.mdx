@@ -1,0 +1,1805 @@
+Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">June 13, 2025</span>
+
+# PLEXOS Cloud Python SDK
+
+## In this article
+
+- [Installation ](#1)
+- [Instantiation ](#2)
+- [Authentication Commands ](#3)
+- [Context Commands ](#4)
+- [Environmental Commands ](#5)
+- [Insights Commands](#6)
+- [Log Commands](#7)
+- [Simulation Commands ](#8)
+- [Solution Commands ](#9)
+- [Study Commands ](#10)
+- [Upgrade Commands ](#11)
+
+ 
+
+The Energy Exemplar's PLEXOS Cloud Python SDK is a convenient wrapper
+for the .NET PLEXOS Cloud CLI tool, directly mapping its features. Its
+primary purpose is to streamline the automation of tasks in Python by
+harnessing the capabilities of the PLEXOS Cloud CLI. This design aims to
+expedite development processes by providing an efficient interface for
+Python developers to leverage the functionality of PLEXOS Cloud CLI.
+
+ 
+
+## Installation
+
+### Windows Platform
+
+To install the **Python SDK Cloud Toolkit** for Windows:
+
+ 
+
+1.  Open PLEXOS Cloud and click on the **Marketplace** icon in the
+top-right corner of the screen. It will redirect you to the Marketplace
+page, where you can switch to the **Tools** tab to view and download the
+**Python SDK Cloud Toolkit**.
+
+ 
+
+<img
+src="../assets/images/Python%20SDK/Download%20Python%20SDK%20Cloud%20Toolkit_Tools%20page.png"
+width="443" height="207" />
+
+ 
+
+2.  After the installer downloads, navigate to your Downloads \> unzip
+the **PythonCloudSDK.zip** folder \> extract the **.wh**l file.
+
+ 
+
+<img
+src="../assets/images/Python%20SDK/Unzip%20and%20extract%20Python%20SDK%20folder.png"
+width="638" height="137" />
+
+ 
+
+3.  Open the Command Prompt (cmd) on your system, and execute the
+command shown below to install the .whl file:
+
+     **pip install \<name of the unziped file\>.whl  
+  
+<img
+src="../assets/images/Python%20SDK/Command%20to%20Install%20whl%20using%20cmd.png"
+width="638" height="137" />**  
+ 
+
+4.  The Pyhton SDK Cloud Toolkit will get installed on your system and
+you can start using it.
+
+ 
+
+**NOTE:** Please ensure that the version number of the Command Line
+Interface (CLI) matches the version of the corresponding SDK .whl file.
+Whenever a new version of the CLI is installed, it is advised to install
+the corresponding SDK whl file to maintain compatibility.
+
+ 
+
+### Linux Platform
+
+**NOTE:** PLEXOS DESKTOP and PLEXOS API are not supported on the Linux
+platform.
+
+  
+Download the **PLEXOS Cloud Toolkit (Linux)** from the **Marketplace \>
+Tools** page in PLEXOS Cloud. It comes as an MSI installer and can be
+easily installed with a button click. After installation, find the
+default location of the installed file at
+**%APPDATA%/local/programs/PLEXOS Cloud/**.  
+ 
+
+<img src="../assets/images/Python%20SDK/Download%20CLI%20Linux.png"
+width="353" height="160" />
+
+ 
+
+#### Linux Platform Library Install
+
+The Linux Platform Library Install will download as a zip folder. You
+can unzip it into your preferred location. This chosen folder serves as
+the installation directory on the Linux platform. Before using the
+PLEXOS Cloud executable, make sure to Run the specified commands.
+
+ 
+
+\| Libraries Install \| apt-get update -y -q \| \| \| apt-get install -y
+-q libc6-dev \| \| \| apt-get install -y -q libsqlite3-dev \| \| \|
+apt-get install -y -q libsqlite3-mod-spatialite \|  
+ 
+
+### Cloud Toolkit Logs
+
+ 
+
+### PLEXOS Cloud SDK
+
+ 
+
+### Instantiation
+
+**Default Windows CLI**
+
+ 
+
+ 
+
+**from eecloud.cloudsdk import CloudSDK  
+from eecloud.models import \*  
+dotnet_exe_cli_path =
+"C:\\Users\\john.doe\\AppData\\Local\\Programs\\PLEXOS.Cloud\\plexos-cloud.exe"  
+pxc = CloudSDK()**
+
+ 
+
+ 
+
+**Specific CLI or Linux**
+
+ 
+
+**from eecloud.cloudsdk import CloudSDK  
+from eecloud.models import \*  
+dotnet_exe_cli_path =
+"/dbfs/mnt/preprod_adhoc/john/CloudCLI-Linux-x64/plexos-cloud"  
+pxc = CloudSDK("\<OS specific path to the CLI executable\>")**
+
+------------------------------------------------------------------------
+
+## Authentication Commands
+
+### Authentication Login (Windows)
+
+Use the command below to log in to PLEXOS Cloud using SSO (Windows
+only).
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+login(print_message: bool=False) -> list[CommandResponse[Contracts_LoginResponse]]
+pxc.auth.login(print_message=True)
+  
+```
+
+</div>
+
+### Authentication Login (Service Principal)
+
+Use the command below to log in to PLEXOS Cloud using Service Principal.
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+login_client_credentials(use_client_credentials: bool, client_id: str = None, client_secret: str = None, 
+: str = None, print_message: bool=False) -> list[CommandResponse[Contracts_LoginResponse]]
+
+command_responses = pxc.auth.login_client_credentials(use_client_credentials=True, client_id="xzy", 
+client_secret="xyz", 
+tenant_id="xzy", print_message=True)
+last_command_response: CommandResponse[Contracts_LoginResponse] = pxc.auth.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_LoginResponse = last_command_response.EventData
+    print(data.IsLoggedIn)
+  
+```
+
+</div>
+
+### Authentication Logout
+
+Use the command below to log out the current user and clear cached
+credentials.
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+logout(print_message: bool=False) -> list[CommandResponse[Contracts_LoggedOutResponse]]
+
+command_responses = pxc.auth.logout(print_message=True)
+last_command_response: CommandResponse[Contracts_LoggedOutResponse] = 
+pxc.auth.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_LoggedOutResponse = last_command_response.EventData
+    print(data.IsLoggedOut)
+  
+```
+
+</div>
+
+ 
+
+### Authentication Status
+
+Use the command below to print the authorization environment summary.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+check_authentication_status(print_message: bool=False) -> 
+list[CommandResponse[Contracts_CheckAuthenticationStatusResponse]]
+
+command_responses = pxc.auth.check_authentication_status(print_message=True)
+last_command_response: CommandResponse[Contracts_CheckAuthenticationStatusResponse] = 
+pxc.auth.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_CheckAuthenticationStatusResponse = last_command_response.EventData
+    print(data.IsAuthenticated)
+  
+```
+
+</div>
+
+------------------------------------------------------------------------
+
+## Context Commands
+
+### Context Clear
+
+Use the command below to clear out the current user’s context.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+clear_user_context(simulation_id: str = None, execution_id: str = None, study_id: str = None, solution_id: str = 
+None, print_message: bool = False) -> list[CommandResponse[Contracts_UserContextResponse]]
+
+command_responses = pxc.context.clear_user_context(print_message=True)
+last_command_success_response: bool = pxc.context.parse_command_success(command_responses)
+print(last_command_success_response)
+  
+```
+
+</div>
+
+ 
+
+###  Context Get
+
+Use the command below to view the current user’s context.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+get_user_context(print_message: bool=False) -> list[CommandResponse[Contracts_UserContextResponse]]
+
+command_responses = pxc.context.get_user_context(print_message=True)
+last_command_response: CommandResponse[Contracts_UserContextResponse] = 
+pxc.context.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_UserContextResponse = last_command_response.EventData
+    print(data.Context)
+  
+```
+
+</div>
+
+ 
+
+### Context Set
+
+Use the command below to set the current user’s context.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+set_user_context(simulation_id: str = None, execution_id: str = None, study_id: str = None, solution_id: str = 
+None, print_message: bool = False) -> list[CommandResponse[Contracts_UserContextResponse]]
+simulation_id = "c5239ab2-d1f2-4e6b-b97e-7972f36bd44e"
+execution_id = "33463777-93c9-47cb-95b9-01728848f784"
+study_id = "b1669658-44d9-44c9-8b1f-73774f6d39bc"
+solution_id = "a00f1d74-41dd-413d-ae8e-96ff8d17cdb7"
+
+command_responses = pxc.context.set_user_context(simulation_id, execution_id, study_id, solution_id, 
+print_message=True)
+last_command_response: CommandResponse[Contracts_UserContextResponse] = 
+pxc.context.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_UserContextResponse = last_command_response.EventData
+    print(data.Context)
+  
+```
+
+</div>
+
+ 
+
+### Context Release-locks
+
+Use the command below to release any resource locks that a previous
+instance may have left due to an error.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+context_release_locks(print_message: bool=False) -> list[CommandResponse[Contracts_ContextReleaseLocksResponse]]
+
+command_responses = pxc.context.context_release_locks(print_message=True)
+last_command_response: CommandResponse[Contracts_ContextReleaseLocksResponse] = 
+pxc.context.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ContextReleaseLocksResponse = last_command_response.EventData
+    print(data)
+  
+```
+
+</div>
+
+------------------------------------------------------------------------
+
+## Environmental Commands
+
+### Environment generate-web-link
+
+Use the command below to generate a PLEXOS Cloud Web URL to view in a
+browser.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+ 
+
+```
+generate_web_link(study_id: str, model_name: str = None, simulation_id: str = None, parameters: 
+str = None, 
+print_message: bool=False) -> list[CommandResponse[Contracts_GenerateWebLinkUrlResponse]]
+study_id = "b1669658-44d9-44c9-8b1f-73774f6d39bc"
+model_name = "test model",
+simulation_id = "c5239ab2-d1f2-4e6b-b97e-7972f36bd44e"
+parameters = "param1"
+
+command_responses = pxc.environment.generate_web_link(study_id=study_id, model_name=model_name, 
+simulation_id=simulation_id, parameters=parameters, print_message=True)
+last_command_response: CommandResponse[Contracts_GenerateWebLinkUrlResponse] = 
+pxc.environment.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_GenerateWebLinkUrlResponse = last_command_response.EventData
+    print(data.CloudWebUrl)
+  
+```
+
+</div>
+
+ 
+
+### Environment Get
+
+Use the command below to view the user's currently configured Cloud
+environment.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+get_user_environment(print_message: bool=False) -> 
+list[CommandResponse[Contracts_EnvironmentResponse]]
+
+command_responses = pxc.environment.get_user_environment(print_message=True)
+last_command_response: CommandResponse[Contracts_EnvironmentResponse] = 
+pxc.environment.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_EnvironmentResponse = last_command_response.EventData
+    print(data.Environment)
+  
+```
+
+</div>
+
+ 
+
+### Environment List Users
+
+Use the command below to get user details for the tenant.
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+list_environment_users(print_message: bool=False) -> 
+list[CommandResponse[Contracts_ListEnvironmentUsersResponse]]
+
+command_responses = pxc.environment.list_environment_users(print_message=True)
+last_command_response: CommandResponse[Contracts_ListEnvironmentUsersResponse] = 
+pxc.environment.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListEnvironmentUsersResponse = last_command_response.EventData
+    print(data.Users)
+  
+```
+
+</div>
+
+ 
+
+### Environment Logging Path
+
+Use the command below to view the folder path, where Log Files are
+saved.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+show_log_file_path(todays_file: bool = None, print_message: bool=False) -> 
+list[CommandResponse[Contracts_ShowLogFileResponse]]
+
+command_responses = pxc.environment.show_log_file_path(print_message=True)
+last_command_response: CommandResponse[Contracts_ShowLogFileResponse] = 
+pxc.environment.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ShowLogFileResponse = last_command_response.EventData
+    print(data.LoggingPath)
+  
+```
+
+</div>
+
+ 
+
+### Environment Set
+
+Use the command below to set the current configured Cloud environment.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+set_user_environment(environment: str, print_message: bool=False) -> 
+list[CommandResponse[Contracts_EnvironmentResponse]]
+
+command_responses = pxc.environment.set_user_environment('EMEA', print_message=True)
+last_command_response_success: bool = 
+pxc.environment.parse_command_success(command_responses)
+print(last_command_response_success)
+  
+```
+
+</div>
+
+------------------------------------------------------------------------
+
+## Insights Commands
+
+### Insights get-machine-recommendation
+
+Use the command below to get machine recommendations for a group of
+Models.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+get_recommendation_for_model(changeset_id: str, study_id: str, model_names: list[str], 
+print_message: bool=False) -> list[CommandResponse[Contracts_MachineRecommendationResponse]]
+changeset_id = "05b85972-4287-4aca-8949-5c3d78a17d32"
+study_id = "1908bcdb-1c68-4333-b836-1260b2e754cf"
+model_names = ["model1", "model2"]
+
+command_responses = pxc.insights.get_recommendation_for_model(changeset_id=changeset_id, 
+study_id=study_id, model_names=model_names, print_message=True)
+last_command_response: CommandResponse[Contracts_MachineRecommendationResponse] = 
+pxc.environment.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_MachineRecommendationResponse = last_command_response.EventData
+    print(data.MachineRecommendationRecords)
+  
+```
+
+</div>
+
+------------------------------------------------------------------------
+
+## Log Commands
+
+### Log Parse
+
+Use the command below to Parse the Simulation Logs.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+parse_log(log_file_path: str, system_object_name: str, user_locale: str, print_message: bool=False) -> 
+list[CommandResponse[Contracts_ParseLogResponse]]
+log_file_path = "C:\\Temp\\log.txt"
+system_object_name = "System"
+user_locale = "en-US"
+
+command_responses = pxc.log.parse_log(log_file_path=log_file_path, 
+system_object_name=system_object_name, user_locale=user_locale, print_message=True)
+last_command_response: CommandResponse[Contracts_ParseLogResponse] = 
+pxc.environment.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ParseLogResponse = last_command_response.EventData
+    print(data.logStepDataList)
+  
+```
+
+</div>
+
+------------------------------------------------------------------------
+
+## Simulation Commands
+
+### Simulation Build Request from Previous
+
+Use the command below to build a request based on the Simulation, Run
+previously.
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+build_simulation_request_from_id(simulation_id: str, output_directory: str, file_name: 
+str, overwrite: bool, study_id: str = None, changeset_id: str = None, model_name: str = 
+None, requested_cpu_cores: int = None, requested_memory: float = None, print_message: bool=False) -> 
+list[CommandResponse[Contracts_BuildSimulationRequestFromIdResponse]]
+simulation_id = "318f850a-627f-4d12-a38a-a36d86766f98"
+output_directory = "C:\\Temp"
+file_name = "xyz.txt"
+study_id = "4df93461-ec70-48e8-bfea-31d24fb4fb93"
+changeset_id = "723c97d8-5ad3-4557-9d08-6ca9f15f5748"
+model_name = "model1"
+
+command_responses = pxc.simulation.build_simulation_request_from_id(
+    simulation_id=simulation_id,
+    output_directory=output_directory,
+    file_name=file_name,
+    overwrite=True,
+    study_id=study_id,
+    changeset_id=changeset_id,
+    model_name=model_name,
+    requested_cpu_cores=4,
+    requested_memory=2.5,
+    print_message=True
+last_command_response: CommandResponse[Contracts_BuildSimulationRequestFromIdResponse] = 
+pxc.environment.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_BuildSimulationRequestFromIdResponse = last_command_response.EventData
+    print(data)
+  
+```
+
+</div>
+
+### Simulation Cancel
+
+Use the command below to cancel the Simulation request.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+cancel_simulation(simulation_id: str, print_message: bool=False) -> 
+list[CommandResponse[Contracts_CancelSimulationResponse]]
+
+command_responses = pxc.simulation.cancel_simulation(simulation_id="3fc7a58f-14c6-45dc-a6fd-df8f744e5726",
+print_message=True)
+last_command_response: CommandResponse[Contracts_CancelSimulationResponse] = 
+pxc.simulation.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_CancelSimulationResponse = last_command_response.EventData
+    print(data.SimulationCancellationStatus.value)
+  
+```
+
+</div>
+
+### Simulation Capability List
+
+Use the command below to view the list of capabilities associated with
+the Simulation.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+list_simulation_pool_capability(print_message: bool=False) -> 
+list[CommandResponse[Contracts_ListSimulationPoolCapabilityResponse]]
+
+command_responses = pxc.simulation.list_simulation_pool_capability(print_message=True)
+last_command_response: CommandResponse[Contracts_ListSimulationPoolCapabilityResponse] = 
+pxc.simulation.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListSimulationPoolCapabilityResponse = last_command_response.EventData
+    print(data.SimulationPoolCapabilities)
+  
+```
+
+</div>
+
+ 
+
+### Simulation Engine List
+
+Use the command below to view the list of engines.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+list_simulation_engines(optimization_engine_type: str = None, print_message: bool = False) -> 
+list[CommandResponse[Contracts_ListSimulationEngineResponse]]
+
+command_responses = pxc.simulation.list_simulation_engines(optimization_engine_type="EngineType1", 
+print_message=True)
+last_command_response: CommandResponse[Contracts_ListSimulationEngineResponse] = 
+pxc.simulation.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListSimulationEngineResponse = last_command_response.EventData
+    print(data.SimulationEngines)
+  
+```
+
+</div>
+
+ 
+
+### Simulation Enqueue
+
+Use the command below to enqueue a new Simulation request.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+enqueue_simulation(file_name: str, print_message: bool=False) -> 
+list[CommandResponse[Contracts_EnqueueSimulationResponse]]
+
+command_responses = pxc.simulation.enqueue_simulation(file_name="C:\\Temp\\test.json", print_message=True)
+last_command_response: CommandResponse[Contracts_EnqueueSimulationResponse] = 
+pxc.simulation.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_EnqueueSimulationResponse = last_command_response.EventData
+    print(data)
+  
+```
+
+</div>
+
+ 
+
+### Simulation List
+
+Use the command below to view the list of Simulations.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+list_simulations(
+    simulation_id: str = None,
+    study_id: str = None,
+    execution_id: str = None,
+    changeset_id: str = None,
+    order_by: str = None,
+    descending: bool = None,
+    top: int = None,
+    skip: int = None,
+    raw: str = None,
+    print_message: bool = False) -> list[CommandResponse[Contracts_ListSimulationResponse]]
+
+command_responses = pxc.simulation.list_simulations(print_message=True)
+last_command_response: CommandResponse[Contracts_ListSimulationResponse] = 
+pxc.simulation.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListSimulationResponse = last_command_response.EventData
+    print(data.SimulationRecords)
+  
+```
+
+</div>
+
+ 
+
+### Simulation Progress
+
+Use the command below to check the progress of the Simulation.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+check_simulation_progress(simulation_id: str = None, print_message: bool = False) -> l
+ist[CommandResponse[Contracts_CheckSimulationProgressResponse]]
+
+command_responses = pxc.simulation.check_simulation_progress(simulation_id="4146b499-1425-4aef-b336-9bda14596ff3", 
+print_message=True)
+last_command_response: CommandResponse[Contracts_CheckSimulationProgressResponse] = 
+pxc.simulation.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_CheckSimulationProgressResponse = last_command_response.EventData
+    print(data)
+  
+```
+
+</div>
+
+ 
+
+### Simulation Run-Group
+
+Use the command below to Run the Group of Simulation at once.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+run_simulation_group(study_id: str, simulation_group_id: str, print_message: bool = False) -> 
+list[CommandResponse[Contracts_RunSimulationGroupResponse]]
+
+command_responses = pxc.simulation.run_simulation_group(
+    study_id="04d24765-c257-44ae-bcc9-fbdba2cb895b",
+    simulation_group_id="4d4100c2-54a4-44e2-a22d-b3ea2d7742fd",
+    print_message=True)
+last_command_response: CommandResponse[Contracts_RunSimulationGroupResponse] = 
+pxc.simulation.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_RunSimulationGroupResponse = last_command_response.EventData
+    print(data.data)
+  
+```
+
+</div>
+
+------------------------------------------------------------------------
+
+## Solution Commands
+
+### Solution convert hybrid-to-parquet
+
+Use the command below to convert the PLEXOS Cloud Hybrid (sqlite +
+parquet) database format to the full parquet database structure.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+\><span style="color: rgb(86, 182, 194);">convert_hybrid_to_parquet</span>(
+
+```
+    sql_lite_path: str,
+    parquet_directory: str,
+    output_directory: str,
+    print_message: bool=False) -> list[CommandResponse[Contracts_ConvertHybridToParquetResponse]]
+sql_lite_path = "/Temp/db1.db"
+parquet_directory = "/Temp/parquet files"
+output_directory = "/Temp/output"
+
+command_responses = pxc.solution.convert_hybrid_to_parquet(
+    sql_lite_path=sql_lite_path,
+    parquet_directory=parquet_directory,
+    output_directory=output_directory,
+    print_message=True)
+last_command_response: CommandResponse[Contracts_ConvertHybridToParquetResponse] = 
+pxc.simulation.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ConvertHybridToParquetResponse = last_command_response.EventData
+    print(data.response)
+  
+```
+
+</div>
+
+ 
+
+### Solution convert zip-to-hybrid
+
+Use the command below to convert the PLEXOS zip output database to a
+hybrid format of sqlite with parquet data.
+
+ 
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+\>
+
+```
+convert_raw_zip_to_hybrid(
+    zip_path: str,
+    output_directory: str,
+    schema_version: int = None,
+    print_message: bool = False) -> list[CommandResponse[Contracts_ConvertRawZipToHybridResponse]]
+zip_path = "/temp/zipfile.zip"
+output_directory = "/temp/output"
+schema_version = 1
+
+command_responses = pxc.solution.convert_raw_zip_to_hybrid(
+    zip_path=zip_path,
+    output_directory=output_directory,
+    schema_version=schema_version,
+    print_message=True)
+last_command_response: CommandResponse[Contracts_ConvertRawZipToHybridResponse] = 
+pxc.simulation.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ConvertRawZipToHybridResponse = last_command_response.EventData
+    print(data.response)
+  
+```
+
+</div>
+
+ 
+
+### Solution convert zip-to-parquet
+
+Use the command below to convert PLEXOS zip output database to a parquet
+format.
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+convert_raw_zip_to_parquet(zip_path: str, output_directory: str, parquet_schema_version: int = 
+None, print_message: bool = False) -> list[CommandResponse[Contracts_ConvertRawZipToParquetResponse]]
+
+command_responses = pxc.solution.convert_raw_zip_to_parquet(
+    zip_path="",
+    output_directory="",
+    parquet_schema_version=1,
+    print_message=True)
+last_command_response: CommandResponse[Contracts_ConvertRawZipToParquetResponse] = 
+pxc.simulation.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ConvertRawZipToParquetResponse = last_command_response.EventData
+    print(data.response)
+  
+```
+
+</div>
+
+ 
+
+### Solution files download
+
+Use the command below to download data related to a Solution.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+download_solution(self, solution_id: str, output_directory: str, solution_type: str = None, 
+overwrite: bool = None, file_name: str = None, generate_metadata: bool = None, metadata_file_name: str = 
+None, calling_application: str = None, print_message: bool = False) -> 
+list[CommandResponse[Contracts_DownloadSolution]]
+solution_id = "be81a667-9d68-427f-8645-2dedcda7f244"
+solution_type = "Hybrid"
+output_directory = "/temp/output"
+
+command_responses = pxc.solution.download_solution(
+    solution_id=solution_id,
+    output_directory=output_directory,
+    solution_type=solution_type,
+    overwrite=True,
+    create_directory=True,
+    print_message=True)
+last_command_response: CommandResponse[Contracts_DownloadSolution] = 
+pxc.simulation.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_DownloadSolution = last_command_response.EventData
+    print(data)
+  
+```
+
+</div>
+
+ 
+
+### Solution files list
+
+Use the command below to list files for a Solution.
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+list_solution_files(
+    include_archive_entries: bool = None,
+    solution_type: str = None,
+    print_message: bool = False) -> list[CommandResponse[Contracts_ListSolutionFile]]
+
+command_responses = pxc.solution.list_solution_files(
+    include_archive_entries=True,
+    solution_type="Hybrid",
+    print_message=True)
+last_command_response: CommandResponse[Contracts_ListSolutionFile] = 
+pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListSolutionFile = last_command_response.EventData
+    print(data.ConsoleSolutionTypeFileLists)
+  
+```
+
+</div>
+
+ 
+
+### Solution latest-id
+
+Use the command below to get or view the most recent solution ID created
+for a Study and Model.
+
+ 
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+get_solution_id(
+    study_id: GuidValue,
+    model_name: str,
+    print_message: bool = False) -> list[CommandResponse[Contracts_GetSolutionIdResponse]]
+
+command_responses = pxc.solution.get_solution_id(
+    study_id="",
+    model_name="",
+    print_message=True)
+last_command_response: CommandResponse[Contracts_GetSolutionIdResponse] = 
+pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_GetSolutionIdResponse = last_command_response.EventData
+    print(data)
+  
+```
+
+</div>
+
+ 
+
+### Solution list
+
+Use the command below to view the list of all Solutions.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+list_solutions(
+    solution_id: str = None,
+    study_id: str = None,
+    simulation_id: str = None,
+    execution_id: str = None,
+    type: str = None,
+    status: str = None,
+    order_by: str = None,
+    descending: bool = None,
+    top: int = None,
+    skip: int = None,
+    raw: str = None,
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_ListSolutionsResponse]]
+
+command_responses = pxc.solution.list_solutions(
+    order_by="SolutionId",
+    descending=True,
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_ListSolutionsResponse] = 
+pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListSolutionsResponse = last_command_response.EventData
+    print(data.Solutions)
+  
+```
+
+</div>
+
+ 
+
+### Solution list-reports
+
+Use the command below to view the list of Solution Reports.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+list_solution_reports(print_message: bool = False) -> list[CommandResponse[Contracts_ListSolutionReportResponse]]
+
+command_responses = pxc.solution.list_solution_reports(print_message=True)
+last_command_response: CommandResponse[Contracts_ListSolutionReportResponse] = 
+pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListSolutionReportResponse = last_command_response.EventData
+    print(data.SolutionReports)
+  
+```
+
+</div>
+
+ 
+
+### Solution solution-reports
+
+Use the command below to get a Solution Report Data.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1em; color: #ccc;">
+
+```
+solution_reports(
+    solution_id: str,
+    report_id: str,
+    output_directory: str,
+    file: str = None,
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_SolutionReportsEmptyResponse]]
+
+command_responses = pxc.solution.solution_reports(
+    solution_id="b98aeabd-5948-4fed-b00a-8156fa2a0f8c",
+    report_id="4ce6a3a2-c4fa-4cda-8f02-947802002f52",
+    output_directory="/temp",
+    file="report1.csv",
+    print_message=True
+)
+success: bool = pxc.solution.parse_command_success(command_responses)
+print(success)
+  
+```
+
+</div>
+
+------------------------------------------------------------------------
+
+## Study Commands
+
+### Study change set get-latest
+
+Use the command below to get the latest change set ID for the Study.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+\>
+
+```
+get_last_changeset_id(study_id: str, print_message: bool = False) -> 
+    list[CommandResponse[Contracts_GetLastChangesetIdResponse]]
+command_responses = pxc.study.get_last_changeset_id(
+    study_id="408031d4-7b6a-4609-a84b-0c6958587133",
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_GetLastChangesetIdResponse] = 
+pxc.solution.get_final_response(command_responses)
+if last_command_response is not None 
+    and last_command_response.Status == "Success":
+    data: Contracts_GetLastChangesetIdResponse = last_command_response.EventData
+    print(data.ChangesetId)
+  
+```
+
+</div>
+
+ 
+
+### Study changeset get-latest-local
+
+Use the command below to get the latest changeset ID for Study.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+get_last_local_changeset_id(study_id: str, print_message: bool = False) -> 
+    list[CommandResponse[Contracts_GetLastChangesetIdResponse]]
+
+command_responses = pxc.study.get_last_local_changeset_id(
+    study_id="408031d4-7b6a-4609-a84b-0c6958587133",
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_GetLastChangesetIdResponse] = 
+pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_GetLastChangesetIdResponse = last_command_response.EventData
+    print(data.ChangesetId)
+  
+```
+
+</div>
+
+ 
+
+### Study changeset get-status
+
+Use the command below to fetch the changeset status of the current
+Study, if there are incoming or outgoing changesets or the Study is in
+sync.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+get_changeset_sync_status(
+    self, 
+    study_id: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_GetChangesetSyncStatusResponse]]
+
+command_responses = pxc.study.get_changeset_sync_status(
+    study_id="5e707c04-6f39-406f-92cf-0164aca94397", 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_GetChangesetSyncStatusResponse] = 
+pxc.solution.get_final_response(command_responses)
+if last_command_response is not None 
+    and last_command_response.Status == "Success":
+    data: Contracts_GetChangesetSyncStatusResponse = last_command_response.EventData
+    print(data.Status)
+  
+```
+
+</div>
+
+ 
+
+### Study changeset get-urls
+
+Use the command below to list the download URLs for this changeset. Only
+used for building a Simulation Enqueue Request for this changeset, using
+the URLs still requires API authentication.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+get_studies_download_urls(
+    study_id: str, 
+    changeset_id: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_GetStudiesDownloadUrlsResponse]]
+
+command_responses = pxc.study.get_studies_download_urls(
+    study_id="cf20db8c-2df9-488e-b5cb-01a95e845360", 
+    changeset_id="59756abc-c8e3-40a7-b531-6696b80fda17", 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_GetStudiesDownloadUrlsResponse] = 
+pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_GetStudiesDownloadUrlsResponse = last_command_response.EventData
+    print(data.SimulationDataUrls)
+  
+```
+
+</div>
+
+ 
+
+### Study changeset list
+
+Use the command below to view the list of changesets for a Study.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+list_changesets(
+    study_id: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_ListChangesetsResponse]]
+
+command_responses = pxc.study.list_changesets(
+    study_id="d8caddde-c983-44ec-8440-27fb837fe60b", 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_ListChangesetsResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListChangesetsResponse = last_command_response.EventData
+    print(data.Changesets)
+  
+```
+
+</div>
+
+ 
+
+### Study changeset pull
+
+Use the command below to pull the latest changes for a Study.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+pull_latest(
+    study_id: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_PullLatestResponse]]
+
+command_responses = pxc.study.pull_latest(
+    study_id="7fee5f61-0e6f-4d4f-b281-e33bcfa07e4c", 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_PullLatestResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_PullLatestResponse = last_command_response.EventData
+    print(data)
+  
+```
+
+</div>
+
+ 
+
+### Study changeset push
+
+Use the command below to push the latest changes for a Study.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+push_changeset(
+    study_id: str, 
+    commit_message: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_PushChangesetResponse]]
+
+command_responses = pxc.study.push_changeset(
+    study_id="40378f39-a52b-4883-b67b-dc407b0b6041", 
+    commit_message="modified gen1 max capacity", 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_PushChangesetResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_PushChangesetResponse = last_command_response.EventData
+    print(data)
+  
+```
+
+</div>
+
+ 
+
+### Study clone
+
+Use the command below to download and initialize a tracked Study from
+the Cloud.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+clone_study(
+    study_id: str, 
+    output_directory_path: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_CloneStudyResponse]]
+
+command_responses = pxc.study.clone_study(
+    study_id="9534eb97-ce48-4eed-9313-fd7f209a5430", 
+    output_directory_path="/temp", 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_CloneStudyResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_CloneStudyResponse = last_command_response.EventData
+    print(data)
+  
+```
+
+</div>
+
+ 
+
+### Study create
+
+Use the command below to create a Study from Input Project file.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+<span style="color: rgb(86, 182, 194);">create_study</span>(
+
+```
+    study_name: str, 
+    study_description: str, 
+    study_db_path: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_StudyCommandResponse]]
+
+command_responses = pxc.study.create_study(
+    study_name="study1", 
+    study_description="description of study1", 
+    study_db_path="/temp/study1.xml", 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_StudyCommandResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_StudyCommandResponse = last_command_response.EventData
+    print(data.StudyId)
+  
+```
+
+</div>
+
+ 
+
+###  Study delete-local
+
+Use the command below to Delete the local Study files.
+
+ 
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+delete_local_study(
+    study_id: str, 
+    full_delete: any = None, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_StudyCommandResponse]]
+
+command_responses = pxc.study.delete_local_study(
+    study_id="7fa1d88e-10b0-4fa7-9520-981c771a4404", 
+    full_delete=True, 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_StudyCommandResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_StudyCommandResponse = last_command_response.EventData
+    print(data.StudyId)
+  
+```
+
+</div>
+
+ 
+
+### Study find
+
+Use the command below to find the Study by name.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+find_study(
+    study_name: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_ListStudiesResponse]]
+
+command_responses = pxc.study.find_study(
+    study_name="study1", 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_ListStudiesResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListStudiesResponse = last_command_response.EventData
+    print(data.Studies)
+  
+```
+
+</div>
+
+ 
+
+### Study grant-user-access
+
+Use the command below to grant an access to a Study.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+grant_user_access(
+    study_id: str, 
+    user_emails: list[str], 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_GrantUserAccessResponse]]
+
+command_responses = pxc.study.grant_user_access(
+    study_id="d893dc37-a305-4418-8a72-130a65dd4067", 
+    user_emails=["user1@email.com", "user2@email.com"], 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_GrantUserAccessResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_GrantUserAccessResponse = last_command_response.EventData
+    print(data.Users)
+  
+```
+
+</div>
+
+ 
+
+### Study list
+
+Use the command below to view list of Studies.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+list_studies(
+    order_by: str = None, 
+    descending: bool = None, 
+    top: int = None, 
+    skip: int = None, 
+    study_type: str = None, 
+    raw: str = None, 
+    filter_by_user_id: bool = None, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_ListStudiesResponse]]
+
+command_responses = pxc.study.list_studies(print_message=True)
+last_command_response: CommandResponse[Contracts_ListStudiesResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListStudiesResponse = last_command_response.EventData
+    print(data.Studies)
+  
+```
+
+</div>
+
+ 
+
+### Study list-local
+
+Use the command below to access the list of all local Studies that are
+tracked on the Cloud.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+list_local_studies(
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_ListLocalStudiesResponse]]
+
+command_responses = pxc.study.list_local_studies(print_message=True)
+last_command_response: CommandResponse[Contracts_ListLocalStudiesResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListLocalStudiesResponse = last_command_response.EventData
+    print(data.StudyRecords)
+  
+```
+
+</div>
+
+ 
+
+### Study list-local-studyIDs
+
+Use the command below to list the PLEXOS Cloud Study IDs currently
+attached to a local Study directory.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+list_study_ids_for_folder(
+    study_directory_path: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_ListStudyIdsForFolderResponse]]
+
+command_responses = pxc.study.list_study_ids_for_folder(
+    study_directory_path="/Temp", 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_ListStudyIdsForFolderResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListStudyIdsForFolderResponse = last_command_response.EventData
+    print(data.StudyIds)
+  
+```
+
+</div>
+
+ 
+
+### Study repair-local
+
+Use the command to perform an attempt to repair the cloud sync of a
+local Study when data has been corrupted or Study gets moved.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+study_repair(
+    study_id: str, 
+    database_file_path: str = None, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_RepairStudyResponse]]
+
+command_responses = pxc.study.study_repair(
+    study_id="4bce1f34-dcd4-485a-bb0b-70c9dcbceafb", 
+    database_file_path="db1.xml", 
+    print_message=True
+)
+success: bool = pxc.study.parse_command_success(command_responses)
+print(success)
+  
+```
+
+</div>
+
+ 
+
+### Study settings add-configurations
+
+Use the command below to add configurations to the existing Study
+settings.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+add_configurations(
+    study_id: str, 
+    study_setting_id: str, 
+    study_setting_type: str, 
+    settings_file_path: str, 
+    show_settings_example: any = None, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_SettingsChangedResponse]]
+
+command_responses = pxc.study.add_configurations(
+    study_id="", 
+    study_setting_id="", 
+    study_setting_type="", 
+    settings_file_path="", 
+    show_settings_example=True, 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_ListStudyIdsForFolderResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListStudyIdsForFolderResponse = last_command_response.EventData
+    print(data.StudyIds)
+  
+```
+
+</div>
+
+ 
+
+### Study settings create
+
+Use the command below to create Study settings based on settings type.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+create_settings(
+    study_id: str, 
+    study_setting_type: str, 
+    settings_file_path: str, 
+    show_settings_example: any = None, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_SettingsChangedResponse]]
+
+command_responses = pxc.study.create_settings(
+    study_id="", 
+    study_setting_type="", 
+    settings_file_path="", 
+    show_settings_example=True, 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_SettingsChangedResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_SettingsChangedResponse = last_command_response.EventData
+    print(data.StudyIds)
+  
+```
+
+</div>
+
+ 
+
+### Study settings delete
+
+Use the command below to delete the Study settings.
+
+ 
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+delete_settings(
+    study_id: str, 
+    study_setting_id: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_SettingsChangedResponse]]
+
+command_responses = pxc.study.delete_settings(
+    study_id="72795144-f655-4b30-8361-4b82cd8c7a90", 
+    study_setting_id="0773e823-bdc0-4b39-b3bf-261ebbc6a6a8", 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_SettingsChangedResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_SettingsChangedResponse = last_command_response.EventData
+    print(data.StudyIds)
+  
+```
+
+</div>
+
+ 
+
+### Study settings list
+
+Use the command below to list the Study settings available for the given
+Study.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+list_settings(
+    study_id: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_ListStudySettingsResponse]]
+
+command_responses = pxc.study.list_settings(
+    study_id="", 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_ListStudySettingsResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_ListStudySettingsResponse = last_command_response.EventData
+    print(data.StudySettings)
+  
+```
+
+</div>
+
+ 
+
+### Study stats geocoded objects
+
+Use the command below to view the number of geocoded objects.
+
+ 
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+get_geocoded_objects(
+    study_id: str, 
+    changeset_id: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_GeocodedObjectsResponse]]
+
+command_responses = pxc.study.get_geocoded_objects(
+    study_id="264a9f2b-e4af-491c-8074-917d0ebc8de1", 
+    changeset_id="fd256325-2181-4f76-b119-794c1affca62", 
+    print_message=True
+)
+last_command_response: CommandResponse[Contracts_GeocodedObjectsResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None and last_command_response.Status == "Success":
+    data: Contracts_GeocodedObjectsResponse = last_command_response.EventData
+    print(data.Metric)
+  
+```
+
+</div>
+
+ 
+
+### Study validate
+
+Use the command below to validate data for Study Creation.
+
+ 
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+validate_study_data(
+    database_file_path: str, 
+    print_message: bool = False
+) -> list[CommandResponse[Contracts_ValidateStudyResponse]]
+
+command_responses = pxc.study.validate_study_data(
+    database_file_path="/Temp/db.xml", 
+    print_message=True
+)
+success: bool = pxc.study.parse_command_success(command_responses)
+print(success)
+  
+```
+
+</div>
+
+------------------------------------------------------------------------
+
+## Upgrade Commands
+
+### Upgrade check
+
+Use the command below to check for a newer version.
+
+     
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+check_upgrade(print_message: bool = False) -> 
+    list[CommandResponse[Contracts_CheckUpgradeCommandResponse]]
+
+command_responses = pxc.upgrade.check_upgrade(print_message=True)
+last_command_response: CommandResponse[Contracts_CheckUpgradeCommandResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None 
+    and last_command_response.Status == "Success":
+    data: Contracts_CheckUpgradeCommandResponse = last_command_response.EventData
+    print(data)
+  
+```
+
+</div>
+
+ 
+
+### Upgrade install
+
+Use the command below to install the upgrade if a newer one exists.
+
+   
+
+<div style="position: relative; background-color: #1e1e1e; border: 1px solid #444; border-radius: 6px; padding: 1em; font-family: Consolas, monospace; margin-bottom: 1.5em; color: #ccc;">
+
+```
+install_upgrade(print_message: bool = False) -> 
+    list[CommandResponse[Contracts_InstallUpgradeResponse]]
+
+command_responses = pxc.upgrade.install_upgrade(print_message=True)
+last_command_response: CommandResponse[Contracts_InstallUpgradeResponse] = pxc.solution.get_final_response(command_responses)
+if last_command_response is not None 
+    and last_command_response.Status == "Success":
+    data: Contracts_InstallUpgradeResponse = last_command_response.EventData
+    print(data)
+  
+```
+
+</div>
+
+ 

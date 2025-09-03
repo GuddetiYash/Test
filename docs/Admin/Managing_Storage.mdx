@@ -1,0 +1,1071 @@
+# Managing Storage in PLEXOS Cloud
+
+## In this article
+
+- [Overview](#1)
+- [Storage Details Panel](#2)
+- [Studies Tab](#3)
+- [Solutions Tab](#4)
+
+ 
+
+## Overview
+
+The **Storage Management** page under **Admin** focuses on managing
+storage across all Studies and Solutions to assist admins in managing
+storage in their tenants. This page is configured to display a list of
+all Studies and Solutions, including Archived and Unarchived. It allows
+you to Archive, Restore, and Delete single or multiple Studies and
+Solutions (up to 10 at a time).
+
+ 
+
+## Storage Details panel
+
+The Storage Details panel, which is available on the right side of the
+Storage Management page, replaces the previous storage metrics shown at
+the top of the page. This panel provides a comprehensive overview of
+your tenant’s storage usage, featuring a Summary bar and detailed
+information on Active, Archived, and Available Storage. These details
+assist tenant Admins in understanding their storage usage, getting tips
+to manage storage effectively, and planning for future needs.
+
+ 
+
+Below is the summary of the Storage Details panel:
+
+- **Storage Summary Bar** - The summary bar visually represents the
+  tenant's total storage usage, displaying the proportions of Active,
+  Archived, and Available storage. This allows you to understand your
+  tenant’s storage at a glance and save time by accessing the most
+  relevant information.   
+    
+  <img
+  src="../assets/images/Managing%20Storage/Storage%20Details%20panel.png"
+  style="cursor: nesw-resize;" width="944" height="411" />
+
+   
+
+- **Active Storage** - Displays the amount of storage currently in use
+  for your tenant’s active data in terabytes (TB) and as a percentage
+  (%).
+    
+
+- **Archived Storage** - Displays the Storage consumed by Studies and
+  Solutions once they are Archived. Studies and Solutions archived do
+  not appear in PLEXOS Cloud but will still consume Storage unless
+  deleted.
+    
+
+- **Available Storage -** Displays the remaining storage capacity in
+  terabytes (TB) and as a percentage (%) after accounting for active and
+  archived data consumption.
+
+ 
+
+### Storage Alerts
+
+An Alert Message will appear in the Storage Details panel when your
+tenant’s storage capacity reaches or exceeds 95%.  This Alert Message
+encourages you to take appropriate actions to manage your tenant storage
+effectively. 
+
+Storage Alert Message when your tenant’s allocated storage capacity
+exceeds 95%:
+
+<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/95.png"
+width="268" height="413" />
+
+ 
+
+Once the storage consumption exceeds 100%, an Alert Message appears that
+the storage is almost full, and you need to clean up or contact the
+Account Manager for more storage.    
+ 
+
+Storage Alert Message when your tenant’s allocated storage capacity
+exceeds 100%:
+
+<img
+src="../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/image%20(3).png"
+width="271" height="397" />  
+ 
+
+These notifications aim to improve storage and cost management for your
+organization by providing tenant Admins with constant information about
+consumption of storage until they bring down their tenant’s allocated
+storage below 95%. It assists in managing organizational costs by
+suggesting Studies or Solutions cleanup or contacting the Account
+Manager and Customer Success Manager for additional Storage.
+
+ 
+
+### Tips to Reduce Storage
+
+This section provides a few practical tips to tenant Admins to help
+avoid overconsuming storage. These tips include deleting unnecessary
+Studies and Solutions, setting a scheduler for automatic Archival and
+Deletion of Studies and Solutions after a set number of days, cleaning
+Archived Storage data, etc. It also includes a link to the STORAGE tab
+under the Admin \> Tenant Preferences page, where you can manage your
+tenant storage.
+
+ 
+
+<img
+src="../assets/images/Managing%20Storage/Tips%20to%20reduce%20storage.png"
+width="215" height="468" />
+
+  
+<span style="line-height: 107%;">The Storage Management page allows
+managing your tenant's storage using two tabs, as shown below:</span>  
+ 
+
+<div style="margin-left: 40px;">
+
+<span style="line-height: 107%;">1.  Studies</span>
+
+</div>
+
+<div style="margin-left: 80px;">
+
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<span style="line-height: 107%;">2.  Solutions</span>
+
+</div>
+
+ 
+
+## **Studies Tab**
+
+See the list of columns below to learn more about the actions you can
+perform within this tab:  
+  
+<span style="line-height: 107%;">**![](../assets/images/Blue_Book_Closed.gif) NOTE**:
+Only the Admin user has access to the Storage Management tab and can
+update the Study details for their organization.</span>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<span style="line-height: 107%;">****1.** Study Name**: Lists the name
+of the Study.</span>  
+  
+<span style="line-height: 107%;">**2. Size (GB)**: Shows the actual size
+of the Study in gigabytes (GB).</span>  
+  
+<span style="line-height: 107%;">**3. Created By**: Shows the name of
+the user who created the Study.</span>  
+  
+<span style="line-height: 107%;">**4. Owner**: By default, a user who
+created the Study will be the owner of that Study. An admin can change
+the owner using the Change Owner button in the upper-right corner of the
+screen.</span>  
+  
+<span style="line-height: 107%;">**5. Created On**: Shows the date and
+time the Study was created.</span>  
+  
+<span style="line-height: 107%;">**6. Last Updated Date**: Shows the
+date and time the last update was made to the Study.</span>  
+  
+<span style="line-height: 107%;">**7. Members**: Shows the number of
+users who have access to the Study. Public Studies will show the number
+of total licensed users in the system.</span>  
+  
+<span style="line-height: 107%;">**8. Action**: Allows you to Restore or
+Delete single or multiple Studies at once.</span>
+
+</div>
+
+  
+<span style="line-height: 107%;">There are three bulk action buttons
+above the grid on the top right. They allow the administrator to Change
+the owner, Archive or Delete one or multiple Studies (up to 10 at a
+time).</span>
+
+ 
+
+### How to Delete a Study from PLEXOS Cloud?
+
+<span style="line-height: 107%;">To delete a Study from PLEXOS Cloud you
+must first Archive the Study using the steps provided below:</span>  
+ 
+
+#### Archive a Study
+
+<span style="line-height: 107%;">Archiving a Study removes it from the
+Study dropdown at the top of the screen. This reduces clutter, follows
+company auditing practices, and prevents users from accessing Studies
+that are no longer applicable. Once archived the Study can be Restored
+from within Administration or deleted.</span>  
+  
+<span style="line-height: 107%;">**NOTE:** The owner of a Study can
+archive that Study, but only administrators can delete Studies.</span>
+
+ 
+
+<div style="margin-left: 40px;">
+
+<span style="line-height: 107%;">1.  From the PLEXOS Cloud homepage,
+click on the Study dropdown and navigate to a Study you want to
+delete.</span>  
+  
+<span style="line-height: 107%;">2.  Click on the kebab icon (three
+vertical dots) and select Archive. An Archived Study is removed from the
+main interface and navigation.</span>  
+  
+<img src="../assets/images/image3.png" style="cursor: nwse-resize;"
+width="616" height="270" />
+
+</div>
+
+ 
+
+<div style="margin-left: 40px;">
+
+  
+<span style="line-height: 107%;">3.  A confirmation pop-up displays,
+click **YES** to continue. This will Archive the Study and removes it
+from the Study dropdown list.  
+  
+**<span style="line-height: 107%;">**![](../assets/images/Blue_Book_Closed.gif) **</span>NOTE:**
+Select **Delete all Solutions in this Study **checkbox to delete all the
+solutions permanently. This action cannot be undone so be sure to
+download all required Artifacts before selecting this option.</span>
+
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img
+src="../assets/images/Studies%20tab/Storage%20Management_Archive%20Study%20dialog.png"
+style="border-width: 1px; border-style: solid;" width="221"
+height="182" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+  
+<span style="line-height: 107%;">  -OR-</span>  
+  
+<span style="line-height: 107%;">Go to **ADMIN \> Storage Management
+tab**, select one or more Unarchived Studies  (Use Action column filter
+to view Unarchived Studies), and click on the **Archive Study** icon in
+the upper-right corner of the window.</span>  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img
+src="../assets/images/Studies%20tab/Storage%20Management_Bulk%20Archive.png"
+style="border-style: solid;" width="684" height="335" />
+
+</div>
+
+<div>
+
+<span style="line-height: 107%;"></span>
+
+ 
+
+#### <span style="line-height: 107%;">**Delete a Study**</span>
+
+<span style="line-height: 107%;">Deleting a Study removes it from PLEXOS
+Cloud freeing up storage space in your tenant. Once deleted there is no
+ability to recover the study.</span>  
+  
+<span style="line-height: 107%;">**<span style="line-height: 107%;">**![](../assets/images/Blue_Book_Closed.gif) **</span>NOTE:** Deleting
+Studies can only be done by users who have Administration access.</span>
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<span style="line-height: 107%;"></span>
+
+ 
+
+<span style="line-height: 107%;">1.  Click on the **ADMIN** page.</span>
+
+  
+<span style="line-height: 107%;">2.  Select the **Storage Management**
+tab to view the list of all Studies including Archived and Unarchived
+Studies.</span>  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/Storage%20Management%20page.png" width="708"
+height="345" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+  
+<span style="line-height: 107%;">3.  To find an Archived Study, hover
+over the Actions column header name and click on the hamburger menu
+ (three horizontal lines) icon to pop-up the filter options.</span>  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+![](../assets/images/Studies%20tab/Actions%20cloumn%20Filter.png)
+
+</div>
+
+<div style="margin-left: 40px;">
+
+  
+<span style="line-height: 107%;">4.  By default, Unarchived and Archived
+checkboxes are selected, deselect the Unarchived checkbox to view a list
+of only Archived Studies.</span>  
+  
+<span style="line-height: 107%;">5.  Select the desired Study from the
+list.</span>  
+  
+<span style="line-height: 107%;">**NOTE**: You can select a maximum of
+10 Studies for deletion at once.</span>  
+  
+<span style="line-height: 107%;">6.  Click on the **Delete** icon in the
+Actions column.  
+  
+<img src="../assets/images/image2.png" width="687" height="198" /></span>
+
+</div>
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+  
+<span style="line-height: 107%;">7.  A confirmation dialog displays,
+click **YES** to delete the Study.</span>  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img
+src="../assets/images/Studies%20tab/Storage%20Management_Delete%20single%20Study.png"
+width="266" height="141" />  
+  
+**<span style="line-height: 107%;"></span>**
+
+</div>
+
+<div style="margin-left: 40px;">
+
+**NOTE**: If you have bulk studies selected, click the **Delete** icon
+in the upper-right corner of the screen to delete all the selected
+Studies.
+
+</div>
+
+<div style="margin-left: 80px;">
+
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/Studies%20tab/Delete%20Bulk.jpg"
+style="border-style: solid; border-width: 1px;" width="716"
+height="386" /><span style="line-height: 107%;">**<span style="line-height: 107%;"></span>**</span>
+
+</div>
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<span style="line-height: 107%;">**NOTE:** If you have selected Archived
+and Unarchived Studies together, a confirmation pop-up displays stating,
+**“Please **</span>**note that some of the studies are not archived and
+will not be deleted. Please confirm you want to proceed with deletion of
+the selected Archived studies?”**
+
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/Studies%20tab/Delete%20Studies.jpg"
+width="209" height="147" /><span style="line-height: 107%;">**<span style="line-height: 107%;"></span>**</span>
+
+</div>
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<span style="line-height: 107%;">**<span style="line-height: 107%;">**![](../assets/images/Blue_Book_Closed.gif) **</span>NOTE**:
+If you have selected Unarchived Study for deletion, you will see an
+error, **“None of the selected Studies are archived. Hence cannot be
+deleted.”**</span>
+
+</div>
+
+ 
+
+#### Unarchive a Study
+
+<span style="line-height: 107%;">Unarchiving a Study moves the Study
+back into the main navigation. The Study can be viewed by all users that
+have access to it.</span>
+
+<div style="margin-left: 40px;">
+
+<span style="line-height: 107%;">1.  To Unarchive an Archived Study,
+navigate or select the desired Study from the list.</span>  
+  
+<span style="line-height: 107%;">2.  Click on the **Unarchive Study**
+<img src="../assets/images/Studies%20tab/Restore%20Icon.jpg"
+style="width: 20px; height: 20px;" /> icon.</span>  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/Studies%20tab/Restore%20Single%20Study.png"
+style="border-style: solid; border-width: 1px;" width="513"
+height="176" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+  
+3.  A confirmation pop-up displays, click **Yes** to restore the
+Archived Study. Once unarchived the Study will show up again in the
+Study dropdown on the main page and be accessible by all users who
+previously had access to that Study.
+
+</div>
+
+<div style="margin-left: 80px;">
+
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/Studies%20tab/Restore%20Study%20dialog.png"
+style="border-style: solid; border-width: 1px;" width="272"
+height="120" />  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<span style="line-height: 107%;">**NOTE:** You can only Unarchive one
+study at once.</span>
+
+</div>
+
+<div>
+
+  
+  
+<span style="line-height: 107%;">**<span style="font-size: 13.0pt;"><span style="line-height: 107%;"></span></span>**</span>
+
+### <span style="line-height: 107%;">**<span style="font-size: 13.0pt;"><span style="line-height: 107%;">Change a Study Owner</span></span>**</span>
+
+<span style="line-height: 107%;">The Change Owner option enables the
+admin user to change and assign the owner rights of a single or multiple
+Studies to any user in their organization. The Study Owner controls who
+has access to the Study. Changing the owner is useful if someone is on
+leave or has left the team and a different user should not control
+adding/removing members for the Study.</span>  
+  
+<span style="line-height: 107%;">**NOTE**: As an admin, you cannot
+change & assign yourself as an Owner of a Study. Another Admin can
+assign you as the Owner. This is a security limitation to prevent admins
+from being able to access Studies that have not been granted access by
+the Owner.</span>  
+  
+<span style="line-height: 107%;">To change the Owner of a Study,</span>
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<span style="line-height: 107%;"></span>
+
+ 
+
+<span style="line-height: 107%;">1.  Select the Study or Studies that
+you want to adjust by clicking the checkbox at the far left of the
+grid.</span>
+
+  
+<span style="line-height: 107%;">2.  Click on the **CHANGE
+OWNER** option located at upper-right corner of the window.</span>  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/Studies%20tab/Change%20Owner%20option.png"
+style="border-style: solid; border-width: 1px;" width="607"
+height="173" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+  
+<span style="line-height: 107%;">3.  In the Change Owner search box,
+type the name of user or click the dropdown to view the list of
+users.</span>  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/Studies%20tab/Change%20Owner%20dialog.png"
+width="243" height="201" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+  
+<span style="line-height: 107%;">4.  After selecting the desired user,
+click on the **CHANGE **button.</span>  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/Studies%20tab/Change%20Owner%20name.png"
+width="254" height="102" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+  
+<span style="line-height: 107%;"></span>
+
+<span style="line-height: 107%;">5.  Next, a pop-up displays with a
+confirmation message, click the **CONFIRM** button and wait for the
+changes to execute.</span>
+
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img
+src="../assets/images/Studies%20tab/Change%20Owner%20confirmation%20dialog.png"
+style="margin-top: 9px; margin-bottom: 1px;" width="262" height="132" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+  
+<span style="line-height: 107%;">6.  After the changes are successful, a
+message will show as seen below:</span>  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img
+src="../assets/images/Studies%20tab/Change%20Owner%20successful.png"
+width="448" height="61" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+## Solutions Tab
+
+The Solutions tab is configured to display the list of all Solutions
+including archived and unarchived with its associated information such
+as Triggered By, Triggered At, Storage, and Execution Id. It allows you
+to Archive, Unarchive, and Delete single or multiple Solutions (up to 5
+at a time).  
+  
+See the list of columns below to learn more about the actions you can
+perform within this tab:
+
+ 
+
+<div style="left: 100px;top: 5516.56px;margin-left: 40px;">
+
+**1. Study Name**: Lists the name of the Study.  
+  
+**2. Models**: Lists the name of Models associated with Solutions. If
+there are multiple Models for one Solution, it will be shown in a comma
+separated format.  
+ 
+
+</div>
+
+<div style="left: 100px;top: 5516.56px;margin-left: 40px;">
+
+<img
+src="../assets/images/Studies%20tab/Solutions%20tab_multiple%20models%20separation.png"
+width="462" height="157" />
+
+</div>
+
+<div style="left: 100px;top: 5516.56px;margin-left: 40px;">
+
+  
+**3. Triggered At**: Shows the date and time the Solution was
+triggered.  
+  
+**4. Triggered By**: Shows the name of the person who triggered the
+Solution.  
+  
+**5. Storage**: Shows the actual size of the Solution in gigabytes (GB).
+By default, the Storage column displays the Solutions size in descending
+order. You can hover over the column name and use the arrow 
+![image.png](../assets/images/Managing%20Storage/Storage.png) icon to
+switch between ascending and descending order.  
+  
+**6. Execution Id**: Shows a unique execution Id for different
+Solutions.  
+  
+**7. Action**: Allows you to Archive single or multiple Solutions at
+once. Hover over column name and click three horizontal lines to pop up
+the filter. Using Filter, you can configure (add or remove) the columns
+to the table.
+
+</div>
+
+<div style="left: 100px;top: 5516.56px;">
+
+  
+There are three bulk action buttons above the grid on the top right.
+They allow the administrator to Unarchive, Archive or Delete one or
+multiple Solutions (up to 5 at a time).
+
+</div>
+
+ 
+
+<div style="left: 100px;top: 5779.56px;">
+
+### **How to Delete a Solution(s) in PLEXOS Cloud?**
+
+To delete a Solution(s) from PLEXOS Cloud you must first Archive the
+Solution using the steps provided.  
+ 
+
+#### Archive a Solution(s)
+
+**NOTE**: The Owner of a Study can Archive the Study, but only
+Administrators can delete Solution(s).
+
+ 
+
+<div style="margin-left: 40px;">
+
+1.  Navigate to **ADMIN \> Storage Management tab \> Solutions**.  
+ 
+
+</div>
+
+<img src="../assets/images/Studies%20tab/Solutions.jpg"
+style="border-color: rgb(0, 0, 0); border-width: 1px; border-style: solid;"
+width="738" height="343" />
+
+  
+2.  To find an Archived Solution from the list, hover over the Actions
+Column header name and click on the three horizontal lines
+![](../assets/images/Studies%20tab/Actions%20icon.jpg)  icon to pop-up
+the filter options.  
+ 
+
+<img src="../assets/images/Studies%20tab/Actions%20cloumn%20Filter.png"
+width="188" height="124" />
+
+  
+3.  By default, Unarchived and Archived checkboxes are selected,
+deselect the Unarchived checkbox to view a list of only Archived
+Solutions.  
+  
+  
+**<span style="line-height: 107%;">**![](../assets/images/Blue_Book_Closed.gif) **</span>NOTE:**
+You can select a maximum of 10 Solutions for deletion at once.  
+  
+4.  Select the desired active Solution (not archived) from the list
+and click on the **Archive**
+![](../assets/images/Studies%20tab/Archive%20icon.jpg)  icon in the
+Action column.
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/Managing%20Storage/Step%204%20Archive.jpg"
+style="border-style: solid; border-width: 1px;" width="666"
+height="201" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+   
+-OR-  
+  
+5.  If you are selecting multiple active Solutions, click on the
+**Archive** ![](../assets/images/Studies%20tab/Archive%20icon.jpg) icon
+in the upper right corner of the window to Archive all in one click.  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/Managing%20Storage/Step%205%20Archive.jpg"
+style="border-width: 1px; border-style: solid;" width="679"
+height="356" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+6.  A confirmation pop-up displays, click **YES** to continue.  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/Studies%20tab/Archive%20Solutions.jpg"
+style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);"
+width="238" height="122" />
+
+</div>
+
+#### Delete a Solution(s)
+
+Deleting a Solution(s) removes it from PLEXOS Cloud freeing up storage
+space in your tenant. Once deleted there is no ability to recover the
+Solution.  
+  
+**NOTE**
+
+: Deleting Solution(s) can only be done by users who have Administration
+access.
+
+<div style="margin-left: 40px;">
+
+ 
+
+1.  In the Solutions tab, find and select the Archived Solution(s) from
+the list. Use the **Actions** column filter to sort **Archived
+Solutions.**
+
+  
+**NOTE**: You can select a maximum of 10 Solutions for deletion at
+once.  
+   
+<img src="../assets/images/image4.png" width="586" height="198" />  
+  
+2.  Click on the **Delete** icon in the **Actions** column.  
+  
+<img src="../assets/images/image5.png" width="590" height="164" />  
+  
+3.  A confirmation dialog displays, click **YES** to delete the
+Solution.  
+  
+<img src="../assets/images/Studies%20tab/Delete%20Solution%20Dialog.jpg"
+style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);"
+width="275" height="141" />  
+  
+**NOTE**: If you have bulk Solutions selected, click the **Delete** icon
+in the upper-right corner of the screen to delete all the selected
+Solutions.  
+  
+ <img src="../assets/images/image6.png" width="745" height="370" />
+
+</div>
+
+  
+**NOTE**: If you have selected Archived and Unarchived Solutions
+together, a confirmation pop-up displays stating, **“Please confirm you
+want to proceed with deletion of the selected Solutions?"**
+
+ 
+
+**<img src="../assets/images/image7.png" width="285" height="142" />**
+
+#### Manually Archive/Delete Solutions from the Solutions Card
+
+<span style="line-height: 107%;">Users can now manually Delete and
+Archive Solutions from Solutions card. This will help users manage
+storage and eliminate unnecessary Solutions so they can focus on the
+Solutions that matter. </span>  
+  
+<span style="line-height: 107%;">**NOTE:** The manual Archive and Delete
+options are only available for **users with a Modeler License**. This is
+not available for Read Only users.</span>  
+ 
+
+1.  <span style="line-height: 107%;">Navigate to **Solutions**
+    tab.</span>  
+     
+2.  <span style="line-height: 107%;">Find and open any required Solution
+    to Archive or Delete.</span>  
+     
+3.  <span style="line-height: 107%;">Hover in the Solutions card and
+    click on the kebab menu (three vertical dots).</span>  
+     
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/image8.png" width="327" height="243" />
+
+</div>
+
+ 
+
+4.  <span style="line-height: 107%;">Select Archive or Delete option for
+    your Solution.</span>
+
+  
+<span style="line-height: 107%;">**NOTE:** If you click on Archive, it
+will Archive the Solution without showing any confirmation dialog. Once
+archived, Administrators can view and unarchive these Solutions under
+**ADMIN \> Storage Management tab**.</span>  
+  
+<span style="line-height: 107%;">-OR-</span>  
+  
+<span style="line-height: 107%;"></span>
+
+<span style="line-height: 107%;">If you click on **Delete**, you will
+see a confirmation dialog before Deleting a Solution. The action is
+permanent, and the deleted solution cannot be retrieved again.</span>
+
+ 
+
+<div>
+
+<span style="line-height: 107%;"><img src="../assets/images/image9.png" width="299" height="149" /></span>
+
+</div>
+
+ 
+
+#### Manually Archive a Study from the Study Dropdown
+
+An Admin user or the Study Owner can use the Study dropdown to manually
+Archive a Study and delete its associated Solutions. This option is
+designed to make it faster for users to free up storage space.  
+  
+<img src="../assets/images/image10.png" width="329" height="171" />  
+  
+Follow the steps below to manually Archive a Study from Study
+dropdown:  
+ 
+
+1.  Click on the **Study** dropdown and scroll to find the desired
+    Study.  
+     
+2.  Click on the kebab menu (three vertical dots) available next to the
+    Study name.
+
+<div style="margin-left: 40px;">
+
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+  
+<img src="../assets/images/image11.png" width="390" height="202" />
+
+</div>
+
+ 
+
+3.  Select **Archive** option.
+
+ 
+
+4.  A confirmation dialog displays as shown below:  
+     
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/image12.png" width="271" height="227" />
+
+</div>
+
+ 
+
+5.  Selecting the highlighted checkbox above will delete all Solutions
+    associated with this Study. Once deleted, the Solutions cannot be
+    retrieved again.  
+     
+6.  Click **Yes** to continue.  
+     
+7.  After a Study is successfully Archived, you will see a notification
+    at the top.  
+     
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/Studies%20tab/Success.jpg"
+style="width: 319px; height: 46px;" />
+
+</div>
+
+8.  The Study will remain in an archived state until an Administrator
+    deletes it manually or the automated storage tools delete it.  
+     
+
+Admin users can perform the similar action for any Study in their tenant
+under **Admin \> Storage Management tab.**   
+  
+<img src="../assets/images/Studies%20tab/Archive%20Study.jpg"
+style="width: 566px; height: 264px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);" />  
+  
+  
+ 
+
+#### Restore or Unarchive a Solution(s)
+
+<div style="margin-left: 40px;">
+
+1.  If you need to use a Solution in the interface that you previously
+archived, you can restore it. To Restore an Archived Solution, navigate
+and select the desired Solutions(s) from the list. Use the Actions
+column filter to sort Archived solutions.  
+ 
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/image13.png" width="688" height="208" />
+
+</div>
+
+<div style="margin-left: 40px;">
+
+  
+2.  Click on the
+**Unarchive **![](../assets/images/Studies%20tab/Restore%20Icon.jpg) icon.  
+  
+3.  A confirmation pop-up displays, click **YES** to restore the
+Archived Solution. Once restored the Solution will be accessible by all
+users who previously had access to that Solution.
+
+</div>
+
+<img src="../assets/images/image14.png" width="240" height="119" />
+
+<div style="margin-left: 40px;">
+
+  
+4.  For bulk deletion of Solutions, select the required Archived
+solutions and click on the Unarchive icon available in the right-hand
+side of the screen.  
+  
+**NOTE: **You can Unarchive only 10 Solutions at a time.
+
+</div>
+
+<div style="margin-left: 40px;">
+
+<img src="../assets/images/image15.png" width="684" height="342" />
+
+</div>
+
+</div>
+
+<div style="left: 100px;top: 10770.8px;">
+
+ 
+
+</div>
+
+<div style="left: 100px;top: 10673px;">
+
+ 
+
+### Export all your Studies and Solutions
+
+<span style="line-height: 107%;">An **Export** icon is available for
+Admin users in the Admin \> Storage Management tab (above the Action
+column). It allows Admins to export the data from the grid in either
+.csv or .xlsx format. It is helpful to get this data to sort filters,
+groups, etc. Also, you can use these data as a backup for future
+reference or can share it within your internal teams for analytics
+purposes.</span>
+
+ 
+
+<span style="line-height: 107%;">**NOTE:** You must switch between the
+Studies and Solutions tab to download individual data.</span>
+
+</div>
+
+ 
+
+<div style="left: 100px;top: 10673px;">
+
+<img src="../assets/images/Studies%20tab/Download.jpg"
+style="border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0);"
+width="742" height="275" />
+
+</div>
+
+<div style="left: 100px;top: 10673px;">
+
+ 
+
+</div>
+
+  
+ 

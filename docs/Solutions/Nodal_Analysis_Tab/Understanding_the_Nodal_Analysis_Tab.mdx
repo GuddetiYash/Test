@@ -1,0 +1,889 @@
+# Understanding the Nodal Analysis Tab \[Beta\]
+
+**Table of Contents:**
+
+ 
+
+1.  [Overview](#1)
+2.  [Understanding Congestion and Analysis Concepts](#2New)
+    - [\[A\] What Is Congestion in PLEXOS and the Energy Industry?](#2A)
+    - [\[B\] What Is Congestion Analysis?](#2B)
+    - [\[C\] What Is Node-Level Congestion?](#2C)
+    - [\[D\] What Is Hub-Level Congestion?](#2D)
+3.  [Key Features of the Nodal Analysis Tab](#2)
+4.  [Understanding the Nodal Analysis Tab](#3)
+    - [\[A\] Selecting Nodes or Hubs for Analysis](#A)
+    - [\[B\] Output Settings](#B)
+    - [\[C\] Understanding the Columns available in the Nodal Analysis
+      Tab](#C)
+    - [\[D\] Three Analysis Views to Analyze the Congestion](#D)
+    - [\[E\] Viewing and Analyzing the Induced Flow Reports](#E)
+    - [\[F\] Exporting Data and Saving Layout Functionality](#F)
+5.  [Use Cases](#4)
+6.  [Best Practices for Using the Nodal Analysis Tab](#5)
+
+ 
+
+## 1. Overview
+
+The **Nodal Analysis (Beta) tab,** accessible from the **Solutions**
+page, offers a powerful, structured, and intuitive way to examine
+congestion across your Model. It allows you to view and analyze
+congestion at both the Node and Hub levels, helping you gain a
+comprehensive understanding of how transmission constraints impact
+different parts of the network.
+
+ 
+
+By offering multiple levels of granularity, down to individual Nodes and
+aggregated Hubs, Nodal Analysis supports more precise decision-making
+and system tuning.  
+ 
+
+<img src="../../assets/images/Nodal%20Analysis/Overview.gif"
+width="1031" height="495" />
+
+------------------------------------------------------------------------
+
+## 2. Understanding Congestion and Analysis Concepts
+
+To effectively use the **Nodal Analysis tab,** it is essential to
+understand the **foundational concepts of congestion,** how it is
+modeled in PLEXOS, and the different levels at which congestion can be
+analyzed. 
+
+ 
+
+This section introduces key terminology and explains why analyzing
+congestion at both the **Node** and **Hub** levels provides valuable
+insight into system behavior, pricing dynamics, and operational
+bottlenecks.
+
+ 
+
+The following topics will help you build the necessary context for
+working with congestion analysis in PLEXOS Cloud:
+
+ 
+
+1.  What Is Congestion in PLEXOS and the Energy Industry?
+2.  What Is Congestion Analysis?
+3.  What Is Node-Level Congestion?
+4.  What Is Hub-Level Congestion?
+
+### \[A\] What Is Congestion in PLEXOS and the Energy Industry?
+
+In the energy industry, **congestion** refers to a condition where there
+is insufficient transmission capacity to meet the demand for electricity
+flow between different parts of the network. This occurs when generation
+and load cannot be balanced efficiently due to transmission limits,
+leading to redispatching or curtailment of resources, often resulting in
+increased operational costs.
+
+ 
+
+In **PLEXOS,** congestion is simulated based on physical and economic
+constraints in the modeled power system. It affects dispatch decisions,
+prices (including locational marginal prices), and overall system
+efficiency. 
+
+  
+Congestion metrics are essential to evaluate the economic impact of
+transmission limitations and to inform system planning or policy
+decisions.
+
+------------------------------------------------------------------------
+
+### \[B\] What Is Congestion Analysis?
+
+**Congestion analysis** is the process of identifying when, where, and
+why transmission constraints occur within a power system. It helps
+uncover limitations that prevent optimal power flow, often caused by
+network bottlenecks, demand surges, or insufficient transmission
+infrastructure. By analyzing congestion patterns across time and
+geography, planners and operators can assess the economic and
+operational impact, prioritize upgrades, and improve overall system
+reliability.
+
+ 
+
+In **PLEXOS,** congestion analysis enables deeper insights into how
+modeled constraints affect dispatch, prices, curtailments, and system
+losses, offering a data-backed foundation for informed planning and
+operational strategies.
+
+------------------------------------------------------------------------
+
+### \[C\] What Is Node-Level Congestion?
+
+A Node represents a specific point in the transmission network,
+typically associated with a generator, load, or interconnection.
+Node-level congestion analysis involves evaluating whether a particular
+Node experiences restrictions in delivering or receiving energy due to
+transmission limits.
+
+#### ➤ Why Analyze Node-Level Congestion?
+
+1.  Helps pinpoint exact constraints in the network.
+2.  Enhances operational strategies for generator siting or dispatch.
+3.  Improves understanding of Locational Marginal Prices (LMPs) and
+    congestion components.
+
+------------------------------------------------------------------------
+
+### \[D\] What Is Hub-Level Congestion?
+
+A Hub is an aggregation of multiple Nodes, typically representing a
+regional or market-based zone. Hub-level congestion analysis gives a
+higher-level view of transmission constraints across a region or group
+of assets.
+
+#### ➤ Why Analyze Hub-Level Congestion?
+
+1.  Simplifies congestion analysis for broader regions or zones.
+2.  Offers strategic insights into regional grid performance.
+3.  Useful when Node-level granularity is not required for the analysis.
+
+------------------------------------------------------------------------
+
+## 3. Key Features of the Nodal Analysis Tab
+
+The Nodal Analysis (Beta) tab is equipped with advanced features that
+enable deeper, more actionable congestion insights. These tools are
+designed to support high-resolution analysis, streamline workflows, and
+assist with effective reporting and strategy development.
+
+ 
+
+Refer to the following infographic to understand the key features of the
+Nodal Analysis Tab:
+
+<img
+src="../../assets/images/Nodal%20Analysis/Key%20Features%20-%20Final.png"
+style="cursor: nwse-resize;" width="1015" height="564" />
+
+------------------------------------------------------------------------
+
+## 4. Understanding the Nodal Analysis Tab
+
+The Nodal Analysis tab offers an intuitive interface that enables you to
+explore congestion behavior across your model with precision. Whether
+you’re assessing congestion over time, across different Nodes or Hubs,
+or at varying levels of detail, the tab’s layout is designed to help you
+extract meaningful insights quickly and efficiently.
+
+ 
+
+This section explains how to use and navigate the key components of the
+tab, including:
+
+ 
+
+1.  **Selecting Nodes or Hubs for Analysis:** Explains how to select
+    Nodes and Hubs on the Property panel.
+      
+2.  **Output Settings**: Learn how to select scenarios, period, and
+    views to tailor your congestion analysis.
+      
+3.  **Understanding the Columns Available in the Nodal Analysis Tab:**
+    Get familiar with the key congestion metrics and column definitions
+    used across different views.
+      
+4.  **Three Analysis Views to Analyze the Congestion:** Explore how the
+    List, Summary, and Pivot views each provide a unique perspective on
+    congestion trends.
+      
+5.  **Viewing and Analyzing the Induced Flow Reports:** Access and
+    interpret the **“Helpers and Harmers”** report to trace how network
+    components contribute to congestion.
+      
+6.  **Exporting Data and Saving Layout Functionality:** Discover how to
+    download your analysis and save custom view settings for reuse.
+
+ 
+
+<img src="../../assets/images/Nodal%20Analysis/Overview.gif"
+width="1031" height="495" />
+
+ 
+
+These subsections collectively help you make the most of the Nodal
+Analysis tab’s capabilities for diagnosing congestion and making
+informed system decisions.
+
+###  \[A\] Selecting Nodes or Hubs for Analysis
+
+The **Properties panel** on the left side of the **Nodal Analysis tab**
+allows you to choose the Nodes or Hubs you want to analyze. You can
+select up to 10 objects at a time, which can be a combination of Nodes,
+Hubs, or a mix of both.
+
+ 
+
+Steps to Select and Apply:
+
+ 
+
+1.  Use the checkboxes in the **Properties panel** to select your
+    desired Nodes or Hubs.
+      
+2.  Click the Apply button to load the selected objects.  
+      
+    The right-side panel will update with congestion data based on your
+    selection, ready for analysis.
+
+ 
+
+  ✅ TIP: Selecting the right combination of Nodes and Hubs allows you
+to focus your analysis on specific areas of interest within the network.
+
+ 
+
+Refer to the following GIF for an example:
+
+<img
+src="../../assets/images/Nodal%20Analysis/Property%20Selections.gif"
+width="1015" height="564" />
+
+ 
+
+<span style="text-align:center;">- - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - -</span>
+
+### \[B\] Output Settings
+
+The Output Settings drop-down allows you to control how data is
+displayed within the Nodal Analysis tab. 
+
+ 
+
+These settings help refine your view by determining the simulation
+phase, time granularity, duration, and preferred view format.
+
+ 
+
+Refer to the following GIF for an example:  
+ 
+
+<img src="../../assets/images/Nodal%20Analysis/Output%20Settings.gif"
+width="1015" height="564" />
+
+ 
+
+The following components are available in the Output Settings panel:
+
+ 
+
+1.  **Phase:** Defines the simulation phase (e.g., ST, MT). For
+    congestion analysis in the Nodal Analysis tab, this is automatically
+    set to the ST (Short-Term) phase.
+      
+
+2.  **Period:** Specifies the time aggregation level, such as Year,
+    Month, or Interval. The Nodal Analysis tab uses the Interval period
+    by default to allow detailed, time-step-based congestion
+    examination.
+      
+
+3.  **From – To:** Enables you to define the time range for your
+    analysis. Select the specific start and end intervals to narrow your
+    focus on the desired portion of the simulation timeline.
+      
+
+4.  **Compare Solutions:** The  **Compare Solutions** dropdown allows
+    you to compare up to **four Solutions** side-by-side without
+    navigating to the dedicated Comparison page.  
+      
+    To compare Solutions, select your desired Solutions (up to four) and
+    click **APPLY.**  
+      
+    The tab updates with additional columns, displaying side-by-side
+    comparisons for the selected Solutions.  
+      
+    <img
+    src="../../assets/images/RN_2025/August%202025/Canary/Compare%20Solutions%20-%20Nodal%20Analysis%20Tab.gif"
+    width="982" height="473" />
+
+      
+
+5.  **Views:** Offers three visualization modes, such as List View,
+    Summary View, and Pivot View. Each view presents congestion data in
+    a unique structure, allowing you to interpret trends and patterns
+    based on your analysis needs.
+
+ 
+
+These settings are essential for customizing your congestion insights
+and tailoring the tab’s display to match your study objectives.
+
+ 
+
+<span style="text-align:center;">- - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - -</span>
+
+### \[C\] Understanding the Columns available in the Nodal Analysis Tab
+
+The Nodal Analysis tab includes several key columns that provide deep
+insights into congestion patterns at both the Node and Hub levels. Each
+column plays a vital role in helping you interpret the causes,
+frequency, and impact of transmission constraints across your network.
+
+ 
+
+<img src="../../assets/images/Nodal%20Analysis/Column%20Details.png"
+width="1015" height="564" />
+
+ 
+
+Below is a detailed explanation of each column:
+
+ 
+
+1.  **Object:** Displays the name of the selected Node or Hub under
+    analysis. This is the primary reference point for interpreting the
+    congestion data and acts as the anchor for all other values in the
+    row.  
+      
+    <img src="../../assets/images/Nodal%20Analysis/Object.png" width="677"
+    height="286" />
+      
+2.  **Date:** Available specifically in List View, this column shows the
+    timestamp (date and interval) for each data entry. It enables
+    time-series-based analysis of congestion, helping you understand
+    when specific constraints occurred.  
+      
+    **❇️ Example:** Node N10 shows congestion on 01-Jan-2025 02:00.  
+      
+    <img src="../../assets/images/Nodal%20Analysis/Date.png" width="686"
+    height="235" />
+      
+3.  **Branch:** Refers to the transmission element (such as a line,
+    transformer, or interface) associated with the congestion. It
+    represents the path that connects Nodes and carries energy flow.  
+      
+    **❇️ Example:** Branch L12 represents a transmission line associated
+    with Node N10. Congestion on L12 indicates flow limitations
+    affecting N10.  
+      
+    <img src="../../assets/images/Nodal%20Analysis/Branch.png" width="686"
+    height="235" />
+      
+4.  **Type:** Indicates the type of constraint or network element (e.g.,
+    Line, Transformer, Interface) associated with the branch. This
+    categorization helps identify the nature of the congestion source
+    and prioritize mitigation strategies accordingly.  
+      
+    <img src="../../assets/images/Nodal%20Analysis/Type.png" width="686"
+    height="235" />
+      
+5.  **Shadow Price (\$/MW):** Represents the marginal cost of relaxing
+    the congestion constraint by one megawatt. It reflects the economic
+    impact of the congestion on system dispatch.  
+      
+    **❇️ Example:** A shadow price of -2 at Node N10 for Branch L12
+    indicates a negative price signal—relieving congestion would reduce
+    costs. A value of 1 suggests increasing flow through L12 would
+    increase overall system cost.  
+      
+    <img src="../../assets/images/Nodal%20Analysis/Shadow%20Price.png"
+    width="686" height="235" />
+      
+6.  **PTDF (Power Transfer Distribution Factor):** Indicates the
+    sensitivity of power flow on a given branch with respect to
+    injections or withdrawals at a particular Node. A PTDF value shows
+    how much flow (MW) will change on a branch for a 1 MW injection at
+    the Node.  
+      
+    **❇️ Example:** A PTDF of 1 at Node N10 for Branch L12 means a 1 MW
+    injection at N10 will fully reflect as 1 MW on L12. A PTDF of -1
+    indicates it would reduce flow by 1 MW, providing insight into how
+    N10 influences congestion on L12.  
+      
+    <img src="../../assets/images/Nodal%20Analysis/PTDF%20Value.png"
+    width="686" height="235" />
+      
+7.  **Loss Adjustment Factor:** Adjusts the congestion cost based on
+    system losses attributable to injections or withdrawals at a Node.
+    This factor quantifies how much the losses impact the cost
+    calculation.  
+      
+    **❇️ Example:** A Loss Adjustment Factor of 1 for Node N10 on Branch
+    L12 implies that no additional cost adjustment is required due to
+    losses. A higher value may indicate greater loss-related impacts.  
+      
+    <img
+    src="../../assets/images/Nodal%20Analysis/Loss%20Adjustment%20Factor.png"
+    width="686" height="235" />
+      
+8.  **Congestion Contribution (\$/MW):** Shows the dollar value
+    contribution of the Node or Hub to the congestion cost on a specific
+    branch. It is calculated based on the Shadow Price, PTDF, and Loss
+    Adjustment Factor.  
+      
+    **❇️ Example:** A Congestion Contribution of \$2 for Node N10 on
+    Branch L12 indicates that N10 contributes \$10/MW to the overall
+    congestion cost on that branch.  
+      
+    <img
+    src="../../assets/images/Nodal%20Analysis/Congestion%20Conribution.png"
+    width="686" height="235" />
+      
+9.  **Hours Congested:** Available in Summary View, this column displays
+    the total number of hours a Node or Hub experienced congestion
+    during the selected period. It provides a high-level indicator of
+    congestion frequency and severity.  
+      
+    **❇️ Example:** If Node N10 shows 40 Hours Congested on Branch L12,
+    it means N10 was impacted by transmission constraints for 40 hours
+    over the defined timeline, signaling a persistent issue that may
+    require investigation.  
+      
+    <img src="../../assets/images/Nodal%20Analysis/Hours%20Congested.png"
+    width="686" height="235" />
+
+ 
+
+<span style="text-align:center;">- - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - -</span>
+
+### \[D\] Three Analysis Views to Analyze the Congestion
+
+The **Nodal Analysis** tab allows you to select **Node & Hub Objects**
+from the **Properties panel** and analyze congestion using three
+different views:
+
+ 
+
+1.  **List View \[Detailed Node-Level Analysis\]:** The **List View**
+    provides a **time-series breakdown of congestion data** with key
+    metrics, such as:  
+     
+    - Object
+    - Date and Time
+    - Branch and Type
+    - Shadow Price (\$/MW)
+    - PTDF Value
+    - Loss Adjustment Factor
+    - Congestion Contribution (\$/MW). 
+
+ 
+
+This view is ideal for detailed Congestion Analysis. It helps you
+pinpoint **when** and **where congestion occurs,** enabling trend
+analysis and root-cause identification.  
+  
+<img src="../../assets/images/Nodal%20Analysis/List%20View.gif"
+width="981" height="474" />
+
+ 
+
+2.  **Summary View \[High-Level Congestion Insights\]:** The **Summary
+    View** provides an **aggregated view** of congestion corresponding
+    to the selected timeframe at the **Node / Hub level,** displaying:  
+     
+    - Object
+    - Branch and Type
+    - PTDF Value
+    - Shadow Price (\$/MW) 
+    - Loss Adjustment Factor
+    - Congestion Contribution (\$/MW) 
+    - Hours Congested
+
+  
+This view focuses on average values, allowing for a high-level
+assessment of congestion behavior and making it useful for
+decision-making.  
+  
+<img src="../../assets/images/Nodal%20Analysis/Summary%20View.gif"
+width="981" height="474" />
+
+ 
+
+3.  **Pivot view \[Customizable Congestion Analysis\]:** The **Pivot
+    View** offers **flexibility** by allowing you to **customize the
+    data layout,** group parameters, and aggregate values such as SUM,
+    AVG, COUNT, MAX, MIN, etc.  
+      
+    This view is **ideal for large datasets,** providing a **dynamic**
+    and **interactive approach** to congestion analysis. It allows you
+    to summarize and analyze congestion patterns efficiently.  
+      
+    <img src="../../assets/images/Nodal%20Analysis/Pivot%20View.gif"
+    width="981" height="474" />
+
+ 
+
+<span style="text-align:center;">- - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - -</span>
+
+### \[E\] Viewing and Analyzing the Induced Flow Reports
+
+The **Induced Flow report,** which is known colloquially as the “Helpers
+& Harmers” report by practitioners, provides a thorough accounting of
+the impact of different injections and withdrawals throughout the
+network to the flow on a given transmission branch, thereby providing
+vital clues on potential congestion mitigation strategies. 
+
+#### ➤ How to Access the Report?
+
+The Induced Flow report is accessible by clicking on any **Branch**
+within the **List View.** This opens a detailed modal displaying all
+relevant contributions associated with that branch for the selected time
+interval.
+
+ 
+
+Additionally, you can **download the Induced Flow report in CSV or Excel
+format** for offline analysis or record keeping.
+
+ 
+
+Refer to the following GIF for an example:
+
+ 
+
+<img
+src="../../assets/images/Nodal%20Analysis/Induced%20Flow%20Report.gif"
+width="1034" height="502" />
+
+ 
+
+#### \[I\] Available Columns in the Induced Flow Report
+
+The report includes the following columns:
+
+ 
+
+|  |  |
+|----|----|
+| Column Names | Description |
+| Name | The name of the contributing asset or element in the system. |
+| Node | The Node to which the asset is connected, indicating its physical location in the network. |
+| Type | The classification of the asset, such as Generator, Load, etc., which helps distinguish the nature of the impact. |
+| Injection (MW) | The amount of power being injected into the grid by the asset. |
+| Available Capacity (MW) | Indicates how much unused capacity the asset has at the time. |
+| Load (MW) | Represents the active demand or consumption at the Node/Hub. |
+| PTDF Value | Power Transfer Distribution Factor, indicating how a unit injection at the node affects the branch flow. |
+| Contribution (MW) | The actual contribution of the node to the flow on the branch, based on PTDF and injection. |
+
+ 
+
+#### \[II\] Understanding What If Analysis
+
+The Induced Flow Report consists of a "What If" analysis toggle, which
+allows you to test hypothetical changes in **Generator Injection**
+values at the **Node** and **Hub** level to see how those changes may
+influence **network flows**, **constraint contributions**, and related
+outcomes.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/August%202025/Starling/What%20IF%20Analysis.png"
+width="1039" height="505" />
+
+ 
+
+**➡️ What Is What-If Analysis?**
+
+**  
+What-If Analysis** is a scenario-based modeling approach used to
+simulate the impact of changing one or more input values, without
+altering the underlying dataset. It helps you answer questions such as:
+
+ 
+
+- What happens to the network if a generator injects more or less energy
+  at a given node?
+    
+- How does this change affect constraints, flows, or system balance?
+
+  
+This type of analysis helps you quickly evaluate operational decisions,
+identify risks, and understand network sensitivities—without needing to
+re-run a full simulation.
+
+ 
+
+**➡️ How It Works on the Nodal Analysis Tab:**
+
+ 
+
+On the **Induced Flow** report:
+
+ 
+
+1.  **Enable What-If Mode**
+    1.    
+    2.  Use the Enable What-If toggle at the top of the report.
+          
+    3.  This adds a new editable column titled What-If (MW).
+
+      
+2.  **Input What-If Values**
+    1.    
+    2.  Enter hypothetical generator injection values (in MW) in the
+        What-If (MW) column.
+
+      
+3.  **Run the What-If Evaluation**
+    1.    
+    2.  Once values are entered, the system calculates and displays two
+        new columns:
+        1.    
+        2.  **Contribution:** Reflects the recalculated contribution of
+            that generator to constraints or flows based on the entered
+            What-If injection value. This helps assess how the generator
+            would impact the network under new conditions.
+              
+        3.  **Delta (MW):** Shows the difference between the original
+            contribution and the What-If contribution value. This
+            highlights the directional impact (increase or decrease) due
+            to the hypothetical change.
+
+ 
+
+Refer to the following GIF for an example:
+
+ 
+
+<img
+src="../../assets/images/RN_2025/August%202025/Starling/What%20If%20Analysis%20-%20GIF.gif"
+width="1033" height="500" />
+
+ 
+
+<span style="text-align:center;">- - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - -</span>
+
+### \[F\] Exporting Data and Saving Layout Functionality
+
+- **Export Functionality:** The Export option allows you to download
+  your congestion analysis data in **CSV** and **Excel** formats
+  directly from the Nodal Analysis tab.   
+    
+  This functionality enables easier offline analysis, reporting, and
+  sharing of congestion results with stakeholders, supporting better
+  collaboration and documentation.  
+    
+  <img
+  src="../../assets/images/Nodal%20Analysis/Export%20Functionality.gif"
+  width="994" height="477" />
+
+ 
+
+- **Save Layout Functionality:** This functionality allows you to save
+  your configured Congestion Analysis layout, preserving your preferred
+  filters, views, and settings for future sessions.  
+    
+  This feature ensures you can quickly revisit your saved analysis
+  setups without needing to reconfigure layouts each time, saving
+  valuable time and maintaining analysis consistency across studies.  
+    
+  <img src="../../assets/images/Nodal%20Analysis/Save%20Layout.gif"
+  width="994" height="477" />
+
+ 
+
+------------------------------------------------------------------------
+
+## 5. Use Cases
+
+**❇️ Use Case 1: Identifying Localized Congestion Issues at a Node**
+
+➤ Scenario: A system operator observes unexpectedly high Locational
+Marginal Prices (LMPs) at a generator connected to Node N10. They
+suspect local congestion is influencing prices, but need clarity.
+
+**➤ How Nodal Analysis Helps?**
+
+- The operator selects Node N10 in the Property panel.
+- In List View, they review congestion metrics such as Shadow Price,
+  PTDF, and Congestion Contribution for branch L12.
+- They open the Induced Flow Report to understand which injections or
+  withdrawals are contributing to the congestion on that branch.
+
+ 
+
+**➤ Outcome:** The analysis confirms that Node N10 is impacted by
+upstream constraints on branch L12, with a negative PTDF and shadow
+price indicating that injections here worsen congestion. The team
+decides to re-dispatch nearby generation or explore local infrastructure
+improvements.
+
+ 
+
+<span style="text-align:center;">- - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - -</span>
+
+<span style="text-align:center;"> </span>
+
+**❇️ Use Case 2: Comparing Regional Transmission Stress at Hub Level**
+
+ 
+
+**➤ Scenario:** A planning analyst wants to compare overall congestion
+across three major zones (Hubs A, B, and C) over the past year to
+prioritize investment.
+
+ 
+
+**➤ How Nodal Analysis Helps:**
+
+ 
+
+- The analyst selects Hub A, Hub B, and Hub C and sets the Output
+  Settings to cover the full simulation period.
+- They switch to Summary View to get a high-level overview, focusing on
+  metrics like Hours Congested, Average Shadow Price, and Congestion
+  Contribution.
+- They use Export to download the data for further visualization in BI
+  tools.
+
+ 
+
+**➤ Outcome:** Hub B shows the highest congestion frequency and economic
+impact. The analyst recommends prioritizing capacity upgrades or policy
+adjustments in that zone.
+
+ 
+
+<span style="text-align:center;">- - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - -</span>
+
+ 
+
+**❇️ Use Case 3: Detecting and Quantifying the Impact of Specific
+Generators on a Transmission Line**
+
+ 
+
+**➤ Scenario:** A study team is evaluating whether a newly added
+generator is contributing to congestion on a key transmission line
+(Branch L20).
+
+ 
+
+**➤ How Nodal Analysis Helps:**
+
+ 
+
+- The team selects nodes near the new generator.
+- In List View, they click on Branch L20 to access the Induced Flow
+  Report.
+- They analyze Injection (MW), PTDF, and Contribution (MW) values for
+  the new generator's node.
+
+ 
+
+**➤ Outcome:** The new generator is identified as a significant
+contributor to congestion on Branch L20, acting as a “Harmer.” The team
+considers curtailment strategies during peak intervals or recommends
+alternative siting for future builds.
+
+------------------------------------------------------------------------
+
+## 5. Best Practices for Using the Nodal Analysis Tab
+
+#### **❇️ Start with Targeted Node or Hub Selection**
+
+**➤ Why:** Focused selection improves performance and ensures relevance.
+
+**➤ Best Practice:** Limit your analysis to 10 well-chosen Nodes or Hubs
+that are critical to your study. Use the Property panel to filter based
+on known congestion zones, system constraints, or areas of interest.
+
+ 
+
+<span style="text-align:center;">- - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - -</span>
+
+#### **❇️ Use the Right View for the Right Analysis**
+
+      ** ➤ Why:** Each view serves a unique analytical purpose.
+
+ 
+
+      ** ➤ Best Practice:**
+
+ 
+
+- Use List View for time-series deep dives into specific congestion
+  events.
+- Use Summary View to evaluate aggregated patterns over time.
+- Use Pivot View to customize your layout and perform comparative
+  summaries across Nodes, Hubs, or branches.
+
+ 
+
+<span style="text-align:left;">- - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - -</span>
+
+#### ❇️ Leverage the Induced Flow Report for Root-Cause Analysis
+
+**➤ Why:** It reveals the true sources behind congestion.
+
+ 
+
+**➤ Best Practice:** Click on a congested branch in List View to open
+the Induced Flow Report. Analyze "Helpers & Harmers" to understand how
+injections and withdrawals influence the flow, and identify mitigation
+strategies.
+
+ 
+
+<span style="text-align:center;">- - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - -</span>
+
+#### ❇️ Save Your Layouts for Reusability
+
+**➤ Why:** It saves time and ensures consistency across analyses.
+
+ 
+
+**➤ Best Practice:** After configuring your Output Settings, Filters,
+and View Preferences, use the Save Layout option. This lets you revisit
+the same setup without manual reconfiguration in future sessions or
+across team members.
+
+ 
+
+<span style="text-align:center;">- - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+- - - - - - - - - - - - -</span>
+
+#### **❇️ Export Strategically for Cross-Team Collaboration**
+
+**➤ Why:** Exported files allow for offline analysis and reporting.
+
+ 
+
+**➤ Best Practice:** Export data in CSV or Excel formats after
+completing your visual analysis. Use exports for stakeholder reports or
+internal documentation.
+
+ 
+
+  
+ 

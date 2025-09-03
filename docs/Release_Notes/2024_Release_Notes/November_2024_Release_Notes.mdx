@@ -1,0 +1,700 @@
+n Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">December 17, 2024</span>
+
+# November 2024 Release Notes
+
+# Highlights of the November 2024 Release:
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">Features</span></span>
+
+[Solution Output Analysis (Map, Grid, and Solution Reports)](#1one)
+
+1.  Reduce Congestion with Actionable Insights and What-If Analysis in
+    PLEXOS Intelligence  
+2.  Control Visualization Transparency with the Opacity Slider on the
+    Maps Tab  
+3.  Clear Data Representation with Visualization Icons on the Maps Tab 
+
+ 
+
+[Model Execution](#2two)
+
+4.  A Smarter and Easier Way to Run Simulations with the New Run
+    Configuration Panel
+
+ 
+
+[Model Building and Editing (Desktop Integration and Excel)](#3three)
+
+5.  Utilize More Space with Collapsible Class and Objects Panel 
+6.  Extended Solution Extraction Limit for Enhanced Analysis in Excel
+    Add-In 
+7.  Customizable Matrix and List Views for One-to-Many Memberships in
+    Excel Add-In 
+8.  Enhanced Guidance and Warnings in PLEXOS Desktop 11 to Prevent Cloud
+    Sync Issues
+9.  Clearer Study Access Notifications in the Excel Add-In
+
+ 
+
+[Integration and Automation - CLI/API](#4four)
+
+10. Centralized Log Collection for Enhanced Diagnostics and Efficient
+    Support 
+11. New CLI Command for Publishing Solutions to BI 
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">Announcements</span></span>
+
+[User Announcements](#6six)
+
+12. Retirement of Parquet v1 (Legacy v1) Solution Output Schema from CLI
+
+<span style="font-weight:bold;text-decoration:underline;font-size:21px">Bug
+Fixes</span>
+
+[Additional Improvements and Bug Fixes](#7seven)
+
+13. Missing runstats.json File in Command Line Interface (CLI)
+
+------------------------------------------------------------------------
+
+##  Solution Output Analysis (Map, Grid and Solution Reports)
+
+### \[1\] Reduce Congestion with Actionable Insights and What-If Analysis in PLEXOS Intelligence  
+
+The **Congestion Analysis** capability in **PLEXOS Intelligence** is now
+more robust and interactive, offering deeper insights and greater
+control for analyzing congestion data. Previously, PLEXOS Intelligence
+only responded to basic congestion analysis questions, such as
+identifying the top congested lines or querying shadow prices for
+specific lines.    
+    
+Now, with the enhanced workflow, PLEXOS Intelligence offers the
+following key functionalities:    
+ 
+
+1.  **Enhanced Congestion Analysis Querying:** PLEXOS Intelligence now
+    offers an enhanced congestion analysis workflow, allowing you to ask
+    detailed queries on properties like Shadow Price, Flow, Hours
+    Congested, Loading, Export Flow, and Import Flow. You can start with
+    basic congestion-related questions and then use the provided prompts
+    or follow up with additional queries to dive deeper into the
+    analysis.     
+      
+    This improvement streamlines your congestion analysis process and
+    enhances the overall experience with PLEXOS Intelligence.     
+      
+    Refer to the following GIF to understand the workflow for
+    **Congestion Analysis** and **Congestion Mitigation:  **  
+    <img
+    src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Team%20Woodpeckers/Congestion%20Mitigation%20Flow.gif"
+    style="cursor: nwse-resize;" width="995" height="479" />
+      
+2.   **Actionable Buttons:** After receiving the initial congestion
+    data, you can now access key prompts to take further actions: 
+    1.    
+
+    2.  **Recommendations to Reduce Congestion:** This option provides
+        actionable recommendations to reduce congestion by adjusting
+        generator injections on congested lines. It introduces a
+        **Recommended Injection** column, where you can view
+        recommendations in a Grid format. These recommendations suggest
+        scenarios where reducing generator injections can help alleviate
+        congestion effectively.  
+
+        <img
+        src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Team%20Woodpeckers/Recommendations.png"
+        width="955" height="435" />
+
+          
+
+    3.  **Recommendations to Reduce Emissions:** If your Model has the
+        **Emission** property enabled, PLEXOS Intelligence offers
+        prompts to view recommendations for reducing emissions from
+        generators. This feature suggests a list of generators
+        contributing to congestion and ranks them based on their
+        emissions.     
+            
+        You can use this data to make targeted adjustments to reduce
+        both congestion and emissions simultaneously, ensuring better
+        system efficiency and environmental impact.    
+          <img
+        src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Team%20Woodpeckers/Emission%20Recommnedation%20-%20New.png"
+        width="955" height="435" />
+
+          
+
+    4.  **What If Analysis:** After receiving congestion reduction
+        recommendations, the “What If” feature allows you to simulate
+        the impact of applying these strategies. This allows you to test
+        recommendations and visualize how changes will affect the
+        broader system before implementation.    
+          <img
+        src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Team%20Woodpeckers/What%20If%20Analysis.png"
+        style="cursor: nwse-resize;" width="955" height="435" />
+
+ 
+
+Learn more about PLEXOS Intelligence in the detailed [PLEXOS
+Intelligence
+\[Beta\]](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Solutions%2FPLEXOS_Intelligence.htm)
+help article.
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />****  **NOTE:**
+The recommendations provided by PLEXOS Intelligence are generated based
+on the available data. However, the results may sometimes contain
+incomplete information. It is advised to carefully review the provided
+insights before making any decisions.  
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:** This applies to **Analytics** Tier
+customers only. 
+
+------------------------------------------------------------------------
+
+### \[2\] Control Visualization Transparency with the Opacity Slider on the Maps Tab  
+
+A new **Opacity Slider** is now available for **Property**
+visualizations on the **Maps** tab under the **Solutions** page, giving
+you enhanced control over how property data is displayed. The Maps tab
+presents property data in formats like Bar, Heat Map, Bubble, and Data
+Cards. When dealing with large datasets, these visualizations can
+sometimes overlap or obscure background content, making it difficult to
+interpret all information due to the thickness of the visualization
+types.    
+ 
+
+With the **Opacity Slider,** you can now adjust the transparency levels
+for **Bar, Heat Map, Bubble,** and **Data Cards,** providing a more
+customized and clearer view of the data.     
+    
+This adjustment ensures that key Map details remain visible while the
+visualizations are fine-tuned to suit your preferences.    
+    
+Refer to the following GIF to access the Opacity feature:   
+<img
+src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Team%20Canary/New%20Opacity%20Slider.gif"
+width="1031" height="502" />  
+  
+Learn more about all visualization types in the detailed [Maps in PLEXOS
+Cloud](../../Solutions/Using_Maps.htm) help article.    
+  
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE:**** This
+applies to **Analytics** tier customers only. 
+
+------------------------------------------------------------------------
+
+### \[3\] Clear Data Representation with Visualization Icons on the Maps Tab  
+
+The **Properties Panel** on the **Maps** tab under the **Solutions**
+page is now enhanced to display **visualization icons** for selected
+properties without requiring you to hover over them. Previously, you had
+to hover over individual properties to view the selected visualization
+type, such as Heat Map, Bar, Bubble, or Data Card.    
+ 
+
+With this update, all visualization icons **(e.g., Heat Map, Bar, Flow,
+Bubble)** are visible when properties are selected in the Properties
+Panel, providing instant visibility of how data is being visualized.  
+
+ 
+
+This update simplifies the process of understanding how data is
+presented on the Map, allowing you to make informed decisions more
+quickly and with greater clarity. 
+
+<img
+src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Team%20Canary/Visualization%20Icons.png"
+width="1031" height="502" />
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:** This applies to **Analytics** Tier
+customers only.  
+
+------------------------------------------------------------------------
+
+## Model Execution
+
+### \[4\] A Smarter and Easier Way to Run Simulations with the New Run Configuration Panel  
+
+The **Run Configuration Panel** is redesigned to offer a more intuitive,
+efficient, and user-friendly experience for configuring Simulations.
+This new panel provides a larger, more organized layout, allowing you to
+easily manage Simulation settings and quickly access key details without
+navigating through numerous drop-downs.    
+    
+The updated **Run Configuration Panel** improves usability and enhances
+your overall experience in managing and executing Simulations
+efficiently.    
+    
+Refer to the following GIF to learn more about the features of the new
+Run Configuration Panel:   
+<img
+src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Team%20Thunderbird/Run%20Config%20Panel.gif"
+width="1033" height="501" />
+
+#### Key Features of the redesigned Run Configuration Panel:  
+
+- **Larger Workspace:** Offers larger, more structured cards for Study
+  Recommendation, Study Default, and Previous Run Configuration,
+  offering a clear view of previous runs and study recommendations in an
+  easily understandable format.
+    
+- ** Organized Layout:** The organized layout provides clear sections
+  for each configuration, including Run Type, Engine Types, VM Types,
+  Solution Chaining, and Additional Settings.
+    
+- **Run Type Descriptions:** Each Run Type now provides detailed
+  descriptions, allowing you to easily select the correct configuration
+  for your Simulation.
+    
+- **Clear Run Summary:** The clear Run Summary section guides you
+  through your Credits/Cores usage based on your selected configuration,
+  ensuring you have all the necessary information upfront to proceed
+  confidently.
+    
+- **Improved Clarity:** Fewer dropdowns and a simplified structure make
+  the configuration process faster and more intuitive, allowing for
+  quicker setup with fewer steps.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: ****This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+## Model Building and Editing (Desktop Integration and Excel)
+
+### \[5\] Utilize More Space with Collapsible Class and Objects Panel 
+
+The **INPUT DATA EDITOR \[Beta\]** tab now introduces an icon that
+allows you to collapse or expand the **Class** and **Objects** panel for
+a more efficient editing experience. When collapsed, the Object
+Inspector **(INPUT and CONNECTIONS tabs)** automatically adjusts to
+utilize the full width of your screen, allowing you to edit Object
+Properties without the need for horizontal scrolling. You can quickly
+expand the panel again whenever you need to select a different object. 
+
+ 
+
+This enhancement provides a cleaner, more focused workspace, minimizes
+distractions, and enables you to manage data more effectively, improving
+overall productivity.   
+  
+<img
+src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Falcon/Collapsable%20Objects%20and%20Class%20panel.gif"
+width="945" height="432" />
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:** This applies to both **Simulate** and
+**Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[6\] Extended Solution Extraction Limit for Enhanced Analysis in the Excel Add-In 
+
+The **Solution Output Query Configuration** table in the PLEXOS Excel
+Add-In now supports up to **10 Solutions,** an increase from the
+previous limit of 5. This extended extraction capacity enables you to
+conduct more comprehensive analyses across multiple Solutions within a
+single click, improving efficiency and depth of insights.   
+  
+<img
+src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Solution%20Output%20Query%20Configuration%20Table.png"
+width="938" height="248" />
+
+ 
+
+Learn more about the [Excel
+Add-In.](../../Data/Microsoft_Excel_Add-In.htm) 
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:** This applies to **Analytics** tier
+customers only.
+
+ 
+
+------------------------------------------------------------------------
+
+### \[7\] Customizable Matrix and List Views for One-to-Many Memberships in Excel Add-In 
+
+The Excel Add-In now supports flexible view options for displaying **One
+to Many** Memberships in either Matrix or List format. This enhancement
+enables you to select the most effective view format for your data,
+enhancing flexibility and improving workflow customization. 
+
+ 
+
+When working with a Model containing One to Many Memberships, you can
+choose to view the data in **Matrix format (default)** or switch to a
+**List format** by adjusting settings in the Schema sheet. In the
+following example (GIF), the Model and Scenario have One to Many
+Memberships that are being viewed in both Matrix and List format:   
+  
+<img
+src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Falcon/One%20to%20Many%20Membership_Matrix%20and%20List%20View_Overview.gif"
+width="946" height="359" />  
+  
+Whereas, in the following example (GIF), the **Generator and Fuel** have
+One to Many Memberships that are shown in **List** format:  
+  
+<img
+src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/List%20View%20Example.gif"
+width="957" height="428" />
+
+#### Key Features 
+
+1.  **Default Matrix View**: When you select a Class and a few
+    Memberships (One to Many) from the **Template** and click the **Load
+    Data** button, the **Matrix view** is applied to One-to-Many
+    Memberships by default, with **Membership-Matrix** appearing in the
+    **keyType** column once data is loaded. 
+      
+2.  **List View and Requirements for Displaying Membership Tables: **To
+    switch to the **List view** for a more linear format, update the
+    **keyType** value to **Membership-List i**n the **Schema** sheet.
+    This allows you to use the view that best fits your reporting
+    needs.  
+      
+    <img
+    src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/List%20View_Schema%20sheet%20changes.png"
+    width="655" height="81" />  
+      
+    To properly load One to Many Membership tables in the desired view
+    format, ensure that: 
+    - The **Type** column is set to **Class. **
+    - The **Membership** designation is One to Many.
+
+      
+3.  **Automatic Value Assignments for Membership Types:** The
+    **keyType** column dynamically reflects the membership type:
+    - For **One-to-Many Memberships,** set to **Membership-Matrix
+      (default)** or **Membership-List** to load the respective view.  
+        
+      <img
+      src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Automatic%20value%20assignment_One%20to%20Many%20Membership.png"
+      width="679" height="139" />
+    - For One-to-One Memberships, **Membership** will automatically
+      appear in the **keyType** column.  
+        
+      <img
+      src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Automatic%20value%20assignment_One%20to%20One%20Membership.png"
+      width="686" height="141" />
+
+ 
+
+This enhancement provides clearer, more adaptable display options for
+One to Many membership data, enabling you to configure data views that
+best support your analysis and workflow. With both Matrix and List views
+available, this update streamlines Playbook creation and improves data
+accessibility, enhancing your productivity and efficiency. 
+
+ 
+
+Learn more about the [Microsoft Excel
+Add-In.](../../Data/Microsoft_Excel_Add-In.htm) 
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:** This applies to both **Simulate** and
+**Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[8\] Enhanced Guidance and Warnings in PLEXOS Desktop 11 to Prevent Cloud Sync Issues
+
+The latest [PLEXOS Desktop
+11](https://portal.energyexemplar.com/?view=software#27) update
+introduces a guidance and warning to help you avoid potential sync
+issues when working with Studies saved on OneDrive, Network Drives, or
+Shared Drives . This will provide clear guidance and warnings during
+actions that could lead to errors or unexpected outcomes, ensuring a
+smoother experience when uploading or cloning Studies to or from the
+PLEXOS Cloud.
+
+#### Caution Message for New Study Saved on Local Drive 
+
+When you create a new Study in PLEXOS Desktop and open the **PLEXOS
+Cloud panel** (on the right side of the screen) to save the Study to the
+Cloud, a caution message will appear if the Study is currently saved  on
+a Shared drive or OneDrive: 
+
+ 
+
+**“If the Study is saved on a Shared drive or OneDrive, uploading it to
+the cloud may cause sync issues and other unexpected errors. To avoid
+potential problems, ensure the Study is saved on a local drive before
+uploading.” **  
+  
+![](../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Caution%20message%20for%20new%20database.png)
+
+In this scenario, the **Create Study on Cloud** button remains enabled
+but prompts you to move the Study to a local drive if it is saved on
+a Network or Shared Drive to prevent possible issues.   
+  
+This new guidance and warning helps prevent sync conflicts, ensuring
+that Studies are uploaded and cloned successfully when saved to local
+drives. Always work with local drive locations for best results when
+managing Studies in PLEXOS Cloud. 
+
+ 
+
+Following are some other scenarios, where you will notice a warning or
+caution message when working with Studies saved on OneDrive, Network
+Drives, or Shared Drives:
+
+- Warning Message for New Study Saved on OneDrive, Network Drive, or
+  Shared Drive 
+- Warning Message for Cloned Studies to Desktop 
+- Warning Message for Uploading Studies to Cloud 
+
+ 
+
+Learn more about the caution and warning message for the above scenarios
+in the detailed  [PLEXOS Cloud Integration with PLEXOS
+Desktop](../../Cloud_Integration_with_PLEXOS_Desktop/PLEXOS_Cloud_Integration_with_PLEXOS_Desktop.htm) help
+article. 
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: **** This
+applies to both **Simulate** and **Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+## \[9\] Clearer Study Access Notifications in the Excel Add-In
+
+The Excel Add-In now provides clear notifications for Study access
+issues, helping you identify and troubleshoot access problems more
+efficiently.
+
+ 
+
+1.  **Access Denied Error:** If you lack access to the specified Study,
+    the following error message will appear upon login or on the landing
+    page:  
+      
+    <img
+    src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Study%20Access%20Not%20Available%20Warning%20Message.png"
+    width="413" height="306" />  
+      
+    This error is also recorded in the Logs sheet for further review as
+    following:  
+      
+    "You don't have access to the Study \<Name\> with \<Study ID\>
+    configured in the Configs Sheet. Please check with the Study Owner
+    to get access."  
+      
+    <img
+    src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Study%20not%20access%20entry%20in%20the%20log%20sheet.png"
+    width="984" height="492" />  
+     
+2.  **Study Not Found Error:** If the configured Study is unavailable in
+    your PLEXOS Cloud tenant, a similar error message will display upon
+    login or on the landing page:  
+      
+    <img
+    src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Study%20Unavailable%20Warning%20Message.png"
+    width="446" height="324" />  
+      
+    This message is also logged in the Logs sheet for further review as
+    following:  
+      
+    "The Study '\<Name\>' with Study ID configured in the Configs Sheet
+    is not found in the current PLEXOS Cloud tenant. Please select the
+    correct Study to continue."  
+      
+    <img
+    src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Study%20not%20found%20log%20sheet%20entry.png"
+    width="1099" height="550" />
+
+ 
+
+These enhancements improve transparency and streamline troubleshooting
+for users encountering Study access issues.
+
+ 
+
+Learn more about the [Microsoft Excel
+Add-In.](../../Data/Microsoft_Excel_Add-In.htm) 
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:** This applies to both **Simulate** and
+**Analytics** tier customers.
+
+ 
+
+------------------------------------------------------------------------
+
+## Integration and Automation - CLI/API
+
+### \[10\] Centralized Log Collection for Enhanced Diagnostics and Efficient Support 
+
+The new centralized log collection feature consolidates essential log
+files and configuration data into a single, user-defined location on
+your machine to streamline diagnostics and support for PLEXOS Desktop,
+Central License Manager (CLM), and Command Line Interface (CLI). This
+enhancement simplifies log management and facilitates ease of access and
+share for support resolution.  
+   
+This centralized log collection feature improves efficiency by
+simplifying log retrieval and submission, reducing diagnostic delays,
+and ensuring timely issue resolution. This improvement empowers you to
+manage diagnostics more effectively, enabling faster support and
+uninterrupted productivity.   
+  
+<img
+src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Centralized%20log%20files.png"
+width="684" height="332" />
+
+#### Key Features 
+
+- **Centralized Log Storage:** Previously scattered across multiple
+  directories, log files for PLEXOS Desktop, Central License Manager,
+  and CLI are now automatically stored in a single, user defined folder,
+  making retrieval straightforward.
+    
+- **Easy Setup Command:** To define the destination folder for
+  centralized log collection, run the following command in Command
+  Prompt:  
+  **pxc environment diagnostic-information -d "Folder path where the Log
+  Files will be stored"  
+    
+  <img
+  src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Log%20files%20collection%20comand.png"
+  width="652" height="127" />**  
+    
+  Upon completion, a confirmation message will appear. Logs are saved in
+  the **"PLEXOS-Logs-\<Date of Collection\>"** folder for easy access.
+    
+- **Streamlined Support Submission:** With all logs stored in one
+  location, you can quickly access and submit relevant diagnostic
+  information to PLEXOS Support, reducing communication time and
+  improving response efficiency.
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:** This applies to both **Simulate** and
+**Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+### \[11\] New CLI Command for Publishing Solutions to BI 
+
+You can now publish Solutions to Business Intelligence (BI) directly
+through the Command Line Interface (CLI), streamlining data integration
+and analysis workflows. By using the following command, you can add
+Solutions to the BI by specifying the solutionId and changesetId:   
+ 
+
+**solution bi publish --solutionId \<solutionId\> --changesetId
+\<changesetId\>   
+  
+<img
+src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/Publish%20solution%20to%20BI%20via%20CLI.png"
+width="754" height="155" />**
+
+Further, you can check the **Solution** status in the Solution page \>
+**BI Analytics** tab as follows:   
+  
+<img
+src="../../assets/images/RN_2024/Nov%202024%20Release%20SS/Flamingo/save%20solution%20to%20bi%20_solutions%20page.png"
+width="916" height="262" />
+
+This functionality empowers you with a faster, more efficient way to
+manage BI updates, saving time and enabling quicker access to insights
+and data-driven decision-making. 
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:**  This applies to **Analytics ** tier
+customers only.  
+
+ 
+
+Learn more about the [Command Line Interface
+i](../../CLI/CLI_Toolkit.htm)n the detailed help article. 
+
+------------------------------------------------------------------------
+
+## User Announcements
+
+### \[12\] Retirement of Parquet v1 (Legacy v1) Solution Output Schema from CLI 
+
+  The **Parquet v1 (Legacy v1)** schema is now fully retired with the
+**November 2024** Release. As mentioned in the September 2024 release,
+we removed the Parquet v1 (Legacy v1) option from the Run Configuration
+panel. Now, Parquet v1 is fully retired across all methods, including
+CLI.     
+ 
+
+You can no longer use the **Parquet v1 schema** for any Simulation
+Runs.  
+
+  
+
+All Simulation Runs regardless of the method used (CLI, API, or Run
+Configuration), will default to the **Parquet v2 schema,** ensuring more
+efficient data storage and retrieval. 
+
+  
+
+Learn more about the Parquet file format in the [Parquet V2
+Overview](../../CLI/Parquet_V2_Overview.htm) article. 
+
+  
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+width="17" height="12" />NOTE:**** This applies to both **Simulate** and
+**Analytics** tier customers.   
+
+------------------------------------------------------------------------
+
+## Additional Improvements and Bug Fixes
+
+### \[13\] Missing runstats.json File in Command Line Interface (CLI) 
+
+  In previous versions, when downloading **LogDiagnostic** files after
+enqueuing a simulation via CLI, the **runstats.json** file was missing,
+while other files, such as **summfile.csv, stepfile.csv,** and
+**iterfile.csv,** downloaded successfully. 
+
+  
+
+This issue is now resolved in the **PLEXOS 11 (Beta)** release. All
+**LogDiagnostic** files, including **runstats.json,** can now be
+downloaded without errors in PLEXOS 11 (Beta). 
+
+ 

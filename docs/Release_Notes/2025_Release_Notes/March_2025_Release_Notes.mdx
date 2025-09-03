@@ -1,0 +1,785 @@
+Last updated on: <span field="date" format="MMMM DD, YYYY"
+style="color: white; font-size: 10px;">March 24, 2025</span>
+
+# March 2025 Release Notes
+
+# Highlights of the March 2025 Release:
+
+<span style="text-decoration:underline;"><span style="font-size: 20px; font-weight: bold;">Features
+and
+Enhancements</span><span style="font-weight:bold;font-size:20px"></span></span>
+
+[PLEXOS Intelligence](#PI)
+
+1.  Smart Solution Summarization and Input Querying in PLEXOS
+    Intelligence
+
+ 
+
+[Solution Output Analysis (Map, Grid, and Solution Reports)](#SOA)
+
+2.  Simplify Data Visualization with a Unified Dashboard View \[Beta\]
+3.  Analyze Congestion at the Node Level with the New Nodal Analysis Tab
+    \[Beta\]
+
+ 
+
+[Model Building and Editing (Desktop Integration and Excel)](#MB)
+
+4.  Excel Add-In: Automatically Retrieve the Latest Solution Data on
+    Extraction
+
+ 
+
+[Administration (Simulation Management and Storage Management)](#IA)
+
+5.  Enhanced Credit Tracking with Simplified Metrics and Transaction
+    View<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span>
+6.  Enhanced Usage Trend View with Custom Date Range & New Tools
+7.  Enhanced Cloud Burst Usage Chart for Core-Based Customers
+
+ 
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">Announcements</span></span>
+
+[User
+Announcements](../2024_Release_Notes/November_2024_Release_Notes.htm#6six)
+
+8.  Deprecation of Parquet v1 for Simulation Enqueuing and Solution
+    Conversion in CLI
+
+ 
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span>
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:21px">Known
+Issues</span></span>
+
+9.  BI Analytics Widgets Not Loading in Dashboard
+10. Input Tab Not Reloading After Updating Generator Class Attributes
+11. Ensuring Full Access: Role Assignment Update in CLM
+12. Unable to Type in Login Fields in Excel Add-In
+13. Credit Balance Discrepancy in Usage Trend Chart
+14. Data Card Visualization Affects Multiple Properties on the Maps Tab
+
+<span style="text-decoration:underline;"><span style="font-weight:bold;font-size:20px"></span></span>
+
+------------------------------------------------------------------------
+
+## PLEXOS Intelligence
+
+### \[1\] Smart Solution Summarization and Input Querying in PLEXOS Intelligence
+
+PLEXOS Intelligence now includes three powerful enhancements designed to
+streamline your Solution Analysis and Input Property Querying
+experience. These new capabilities provide deeper insights into your
+Solutions, allowing for faster and more intuitive analysis. 
+
+  
+Refer to the following points to understand newly introduced skills:
+
+ 
+
+1.  **Summarize the Solution:** PLEXOS Intelligence now provides a
+    high-level summary of your Solution, offering key insights such as
+    **Trends, Seasonality, Key Findings,** and **Anomalies.** This
+    feature helps you quickly understand your Solution’s characteristics
+    without manually scrolling through large datasets. It acts as a
+    starting point for deeper analysis, saving time and effort.  
+      
+    To summarize a Solution, try the following prompts with PLEXOS
+    Intelligence:
+    -   
+    - Can you please summarize this Solution?
+        
+    - Provide a summary of this Solution’s trends and anomalies.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/March%202025/Team%20Woodpeckers/Summarize%20the%20Solution.gif"
+width="993" height="484" />
+
+ 
+
+2.  **Compare and Summarize Solution Differences:** This enhancement
+    allows you to compare two Solutions and receive a concise summary of
+    key differences. The AI highlights **changes in property values,
+    significant trends, anomalies,** and **overall conclusions,**
+    enabling you to make informed decisions based on data-driven
+    insights.  
+      
+    To summarize Solution differences, try the following prompts:
+    -   
+    - What are the key differences between my current Solution and the
+      previous one?
+        
+    - Compare the Difference Between the Current and Previous Solution
+      for the 'ST' Phase at the 'Year' level
+        
+    - Compare the Difference Between the Current and Previous Solution
+      for the 'ST' Phase at the 'Year' level for Generators
+        
+    - Can you please summarize the Solution Differences?
+
+  
+After receiving the summarized differences, PLEXOS Intelligence suggests
+follow-up questions based on the generated summary. You can select from
+the suggested queries or ask additional follow-up questions to dive
+deeper into specific insights. This interactive experience allows for a
+more detailed analysis and helps refine decision-making.  
+  
+<img
+src="../../assets/images/RN_2025/March%202025/Team%20Woodpeckers/Compare%20and%20Summarize%20Solution%20Difference.gif"
+width="1001" height="489" />
+
+ 
+
+3.  **Query Input Data for Models:** PLEXOS Intelligence now supports
+    **querying Model input data,** allowing you to retrieve information
+    on **input properties, property values,** and **objects** within
+    your Model. You can now quickly check available generators, fuel
+    types, battery capacities, and other key input attributes, making it
+    easier to review Model configurations without navigating manually.  
+      
+    To query input data, try the following prompts:
+    -   
+    - List all coal generators in my Model.
+        
+    - Show all generators with a maximum capacity greater than 50 MW.
+        
+    - What are the available fuel types in this Model?
+
+ 
+
+<img
+src="../../assets/images/RN_2025/March%202025/Team%20Woodpeckers/Input%20Data%20Property.gif"
+width="996" height="479" />
+
+  
+These enhancements significantly improve the efficiency of Solution
+Analysis and Model Data Exploration, allowing you to gain insights
+faster and make informed decisions with ease.
+
+ 
+
+Refer to the following articles for more information on PLEXOS
+Intelligence:
+
+-   
+- [PLEXOS
+  Intelligence](../../PLEXOS_Intelligence/PLEXOS_Intelligence.htm)
+    
+- [Example Prompts for PLEXOS
+  Intelligence](../../PLEXOS_Intelligence/Example_Prompts_for_PLEXOS_Intelligence.htm)
+
+ 
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" />NOTE:** This
+applies to both **Simulate** and** Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+## Solution Output Analysis (Map, Grid, and Solution Reports)
+
+### \[2\] Simplify Data Visualization with a Unified Dashboard View \[Beta\]
+
+PLEXOS Cloud now introduces the **Dashboard** feature, a unified
+analytics platform within the **Solutions** page.
+
+  
+The **Dashboard** is an **intuitive** and **customizable** view that
+consolidates multiple visualization elements including **Map Layouts,
+Grid Layouts, Solution Reports,** and **BI Analytics Reports** into a
+**widget-based interface,** providing a centralized view for streamlined
+analysis.
+
+  
+You can configure **up to 10 widgets** within a single dashboard,
+allowing you to compare and analyze Study data efficiently in one place.
+This feature improves accessibility and decision-making by keeping all
+relevant insights readily available, reducing the need to switch between
+multiple tools.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/March%202025/Team%20Kingfisher/Dashboard%20Overview.gif"
+width="1028" height="496" />
+
+#### ****➤ ****Key Features of the Dashboard Tab:
+
+<img
+src="../../assets/images/RN_2025/March%202025/Team%20Kingfisher/Key%20Features%20Dashboard.png"
+width="1028" height="533" />
+
+  
+You can create a Dashboard in the following ways:
+
+-   
+- **Upload JSON File:** Use previously saved JSON files from layouts or
+  reports and upload them to quickly configure a dashboard.
+    
+- **Create Dashboard from Scratch:** Manually add and configure widgets
+  by selecting saved Layouts and Reports within your study to build a
+  custom dashboard.
+
+<img
+src="../../assets/images/RN_2025/March%202025/Team%20Kingfisher/2%20ways%20for%20Dashboard%20creation.png"
+width="1025" height="487" />
+
+#### ****➤ ****Key Benefits of the Dashboard Tab:
+
+- **Centralized Data View:** Consolidates multiple visualization
+  elements into a single location for better efficiency.
+    
+- **Increased Collaboration:** Enables teams to work with consistent,
+  shared dashboards to align on key findings.
+    
+- **Flexible & Scalable:** Supports multiple widgets, filtering, and
+  custom views for more tailored insights.
+    
+- **Time-Saving Insights:** Access multiple study metrics in one view,
+  reducing the need to switch between different tabs and improving
+  workflow efficiency.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** Tier customers only.
+
+------------------------------------------------------------------------
+
+### \[3\] Analyze Congestion at the Node Level with New Nodal Analysis Tab \[Beta\]
+
+PLEXOS Cloud now introduces the **Nodal Analysis (Beta)** tab under the
+**Solutions** page, enabling a detailed, node-based congestion analysis.
+This enhancement allows you to analyze Congestion at each **Node,**
+providing a more localized view of transmission constraints. By
+examining congestion at the nodal level, you can effectively **identify
+congestion issues,** leading to **better decision-making** and **system
+efficiency.**
+
+**<img
+src="../../assets/images/RN_2025/March%202025/Team%20Starling/Overview.png"
+width="1032" height="402" />**  
+   
+The **Nodal Analysis** tab allows you to select **Node Objects** from
+the **Properties** panel and analyze congestion using three different
+views:
+
+ 
+
+1.  **List View \[Detailed Node-Level Analysis\]:** The **List View**
+    provides a **time-series breakdown of congestion data** with key
+    metrics, such as;
+    -   
+    - Node Name
+    - Date and Time
+    - Branch and Type
+    - Shadow Price (\$/MW)
+    -  PTDF Value
+    - Loss Adjustment Factor
+    - Congestion Contribution (\$/MW). 
+
+ 
+
+This view is ideal for **detailed congestion analysis.** It helps you
+pinpoint **when** and **where congestion occurs,** enabling trend
+analysis and root-cause identification.  
+<img
+src="../../assets/images/RN_2025/March%202025/Team%20Starling/List%20View.gif"
+width="1002" height="484" />
+
+ 
+
+2.  **Summary View \[High-Level Congestion Insights\]:** The **Summary
+    View** provides an **aggregated** view of **congestion**
+    corresponding to the selected timeframe at the **Node level,**
+    displaying:
+    -   
+    - Branch and Type
+    - PTDF Value
+    - Shadow Price (\$/MW) 
+    - Hours Congested
+
+  
+This view focuses on **average values,** allowing for a high-level
+assessment of congestion behavior and making it useful for
+decision-making.  
+<img
+src="../../assets/images/RN_2025/March%202025/Team%20Starling/Summary%20View.gif"
+width="1010" height="486" />
+
+ 
+
+3.  **Pivot view \[Customizable Congestion Analysis\]:** The **Pivot
+    View** offers flexibility by allowing you to **customize the data
+    layout,** group parameters, and aggregate values such as SUM, AVG,
+    COUNT, MAX, MIN, etc.  
+      
+    This view is ideal for large datasets, providing a dynamic and
+    interactive approach to congestion analysis. It allows you to
+    summarize and analyze congestion patterns efficiently.  
+      
+    <img
+    src="../../assets/images/RN_2025/March%202025/Team%20Starling/Pivot%20View.gif"
+    width="1001" height="480" />
+
+ 
+
+#### ****➤ ****Key Features of the Nodal Analysis Tab:
+
+<img
+src="../../assets/images/RN_2025/March%202025/Team%20Starling/Key%20Features%202.png"
+style="cursor: nwse-resize;" width="1037" height="582" />
+
+ 
+
+The **Nodal Analysis (Beta)** tab brings a **powerful, structured,** and
+**intuitive** way to examine **Congestion** at the **Node level,**
+helping you make data-driven decisions to improve system performance and
+reliability.
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:** This
+applies to **Analytics** Tier customers only.
+
+ 
+
+------------------------------------------------------------------------
+
+## Model Building and Editing (Desktop Integration and Excel)
+
+### \[4\]  Excel Add-In: Automatically Retrieve the Latest Solution Data on Extraction
+
+The **Solution Output Query Configuration** table in the **Config**
+sheet now supports retrieving the **latest Solution** run for a Study
+when the **Auto Update** column is set to **Yes** for that Solution.
+Previously, you had to manually **Refresh** the configuration to get the
+most recent Solution, but now the system automatically selects the
+latest run when adding or extracting data.  
+  
+<img
+src="../../assets/images/RN_2025/March%202025/Flamingo/Extract%20Solution%20Output%20Data.png"
+width="711" height="347" />
+
+  
+When you click **Extract All from Configuration Sheet**, the most recent
+solution data is retrieved for the same Study in the **Configuration**
+sheet. This enhancement eliminates the need for manual updates,
+improving efficiency while still allowing manual refreshes if required.
+
+  
+******<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:**** This
+applies to **Analytics** tier customers only.
+
+  
+Learn more about extracting Solution Output Configuration data in the
+detailed [PLEXOS Cloud Excel Add-In
+article](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm)
+
+ 
+
+------------------------------------------------------------------------
+
+ 
+
+## Administration (Simulation Management and Storage Management)
+
+### \[5\] <span contrast="none"><span ccp-parastyle="heading 1"> Enhanced Credit Tracking with Simplified Metrics and Transaction View</span></span><span ccp-props="{&quot;134245418&quot;:true,&quot;134245529&quot;:true,&quot;201341983&quot;:0,&quot;335559738&quot;:200,&quot;335559740&quot;:276}"></span><span contrast="none"></span>
+
+The **Administration \> Usage** page now offers a more organized and
+insightful view of Credit usage to support proactive Credit management
+and informed decision-making. This update provides Admins with a clear
+overview of Credit allocation, usage, and balance, making it easier to
+optimize Credit utilization and anticipate future needs.  
+  
+<img
+src="../../assets/images/RN_2025/March%202025/Harrier/Credit%20Tracking/Usage%20Page_Transaction%20tab%20overview.png"
+width="766" height="323" />
+
+ 
+
+Below are some key changes introduced in the **Usage** page:
+
+#### Credits Usage Metrics
+
+The top section of the **Usage** page now features key metrics that give
+Admins immediate visibility into Credit allocation and consumption
+details, empowering better monitoring and forecasting.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/March%202025/Harrier/Credit%20Tracking/Usage%20Metrics.png"
+width="780" height="112" />
+
+ 
+
+#### Updated Transactions Tab
+
+The **USAGE** and **TRANSACTION HISTORY** tabs have been merged into a
+single tab named **TRANSACTIONS**. This new tab provides you with the
+Credit usage and transaction-related details in one place, making it
+easier to track current transaction activity.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/January%202025/Updated%20Harrier/Updated%20Harrier/Transactions%20Tab.png"
+width="588" height="246" />
+
+ 
+
+#### Export Data
+
+You can now **export historical credit utilization data** for your
+tenant using the **Export** icon. This feature allows you to select
+predefined date ranges (**3 months, 6 months, 9 months, or the past
+year**) or specify a custom range (up to **one year**) for retrieval.
+Exporting data in **.CSV** format enables easier tracking, analysis, and
+reporting of credit usage, helping you make informed decisions and
+optimize resource allocation.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/March%202025/Harrier/Export%20Data.png"
+width="561" height="185" />
+
+ 
+
+****<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" />NOTE: ****This
+change is applicable for the **Credit-based customers** only. 
+
+------------------------------------------------------------------------
+
+### \[6\] Enhanced Usage Trend View with Custom Date Range & New Tools
+
+The **Usage Trend** tab under **Admin \> Usage** page has been upgraded
+with a refreshed look, expanded functionality, and improved data
+visualization. Previously, only **Credit Usage** was displayed, but now
+you can track both **Credit Usage** and **Credit Balance** over time,
+giving you a more complete picture of your tenant's credit activity. 
+
+  
+To further enhance your experience, the updated chart view includes new
+tools:
+
+- **Markers –** Enable or disable data point markers for better trend
+  identification.
+- **Grid Lines –** Toggle grid lines for improved readability of the
+  trend graph.
+- **Legends –** Show or hide the legend to clarify different data
+  series.  
+   
+
+<img
+src="../../assets/images/RN_2025/March%202025/Harrier/Usage%20page%20overview.png"
+width="703" height="300" />
+
+ 
+
+Additionally, you can now select a **custom date range** (up to one
+year) to analyze your usage trend data, allowing for greater flexibility
+in monitoring Credit consumption over time. 
+
+ 
+
+<img
+src="../../assets/images/RN_2025/March%202025/Harrier/Custom%20Date%20Range.png"
+width="708" height="305" />
+
+ 
+
+These enhancements provide a clearer, more interactive way to track
+usage trends, ensuring better insights and decision-making.
+
+ 
+
+******<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:**** This
+change is applicable for the **Credit-based customers** only. 
+
+------------------------------------------------------------------------
+
+### \[7\] Enhanced Cloud Burst Usage Chart for Core-Based Customers
+
+The **Cloud Burst Usage** chart under **Admin \> Usage** page has been
+upgraded to provide better visibility into resource consumption,
+specifically for **core-based customers**. The enhanced **Cloud Burst
+Burndown** chart now displays both **Burndown** and **Actual Usage**,
+allowing for a clearer comparison of allocated vs. consumed resources
+over time.
+
+ 
+
+<img
+src="../../assets/images/RN_2025/March%202025/Harrier/Cloud%20Burst%20Brundown%20chart.png"
+width="721" height="311" />
+
+ 
+
+Additional tools have been introduced to enhance the data visualization:
+
+- **Markers –** Highlight data points for easier trend analysis.
+- **Grid Lines –** Improve readability by toggling grid lines.
+- **Legends –** Enable or disable the legend for better clarity.  
+   
+
+<img
+src="../../assets/images/RN_2025/March%202025/Harrier/Chart%20Customization%20Options.png"
+style="cursor: nesw-resize;" width="727" height="239" />
+
+ 
+
+These updates help you to track resource depletion more effectively,
+ensuring better planning and optimization of cloud burst capacity.
+
+ 
+
+******<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nesw-resize;" width="17" height="12" /> **NOTE:**** This
+change is applicable for the **Core-based customers** only. 
+
+------------------------------------------------------------------------
+
+## User Announcements
+
+### \[8\] Deprecation of Parquet v1 for Simulation Enqueuing and Solution Conversion in CLI
+
+After the **April 2025** Release (14th April), **Parquet v1** will be
+fully retired across all methods, including **CLI,** ensuring
+consistency in data processing workflows. 
+
+ 
+
+- In the [September 2024
+  r](../2024_Release_Notes/September_2024_Release_Notes.htm)elease, the
+  Parquet v1 (Legacy v1) option was removed from the Run Configuration
+  Panel. 
+- In [November
+  2024,](../2024_Release_Notes/November_2024_Release_Notes.htm) support
+  for Parquet v1 was removed from API and CLI methods. 
+
+ 
+
+Despite these changes, some users continued using Parquet v1 for
+simulation enqueuing and solution conversion. 
+
+ 
+
+PLEXOS Cloud now exclusively supports Parquet v2 as the default format
+for Simulation Enqueuing and Solution Conversion via CLI to maintain
+consistency. If **Parquet v1** is used for these processes, the system
+will **throw an error,** preventing the operation from proceeding. 
+
+ 
+
+This transition ensures better data integrity, improved processing
+performance, and a standardized experience across all methods. 
+
+ 
+
+Users are encouraged to update their workflows to **Parquet v2** before
+**April 14th, 2025,** to ensure a smooth transition and avoid any
+disruptions in simulation queuing and solution conversion processes. 
+
+ 
+
+Learn more about the Parquet file format in the [Parquet V2
+Overview](../../CLI/Parquet_V2_Overview.htm) article.  
+
+   
+
+**<img
+src="../../assets/images/5%20Minute%20Credit%20Calculation%20Mehod/Pin%203.png"
+style="cursor: nwse-resize;" width="17" height="12" />NOTE:** This
+applies to both **Simulate** and** Analytics** tier customers.
+
+------------------------------------------------------------------------
+
+## Known Issues
+
+### \[9\] BI Analytics Widgets Not Loading in Dashboard
+
+The **Dashboard** feature, introduced as a **Beta** release in **March
+2025,** allows you to consolidate multiple visualization elements,
+including **Map Layouts, Grid Layouts, Solution Reports,** and **BI
+Analytics Reports **into a **widget-based interface** for streamlined
+analysis.
+
+#### ➤ Issue:
+
+While creating **BI Analytics widgets,** the data may not load **if the
+selected Solution is not added to BI Analytics.**
+
+#### ➤ Workaround:
+
+To resolve this issue, ensure that the selected **Solution is part of BI
+Analytics** before adding it as a widget in the **Dashboard.**
+
+#### ➤ Planned Resolution
+
+This issue is scheduled to be addressed in the **upcoming release,**
+where an option will be introduced to **add** **a Solution to BI
+Analytics** directly from the **Dashboard** tab if it is not already
+included.
+
+------------------------------------------------------------------------
+
+### \[10\] Input Tab Not Reloading After Updating Generator Class Attributes
+
+The **Input** tab under **Data \> Input Data Editor** allows you to
+update attribute values for different **class properties,** including
+the **Generator class.**
+
+#### ➤ Issue:
+
+When updating **attribute values** for **Generator class properties,**
+the page enters a **continuous loading state** after clicking **Apply**
+and does not reload properly.
+
+#### ➤ Workaround:
+
+To bypass this issue, manually **reload the entire page** to reflect the
+updated values.
+
+#### ➤ Planned Resolution
+
+This issue is scheduled to be addressed in the **upcoming release.**
+
+------------------------------------------------------------------------
+
+### \[11\] Ensuring Full Access: Role Assignment Update in CLM
+
+When assigning an **Admin Only** license in **Central License Manager
+(CLM) \> Users**, the **User** role is not required for full access.
+However, for other licenses such as **Analyst, Reviewer, Cloud Analyst,
+Executive**, and **Editor**, you must assign the **User** role along
+with the selected role to ensure full access to PLEXOS Cloud features.
+Without the **User** role, certain functionalities will be restricted.
+
+  
+This is a known issue and will be fixed in the **April 2025 release**.  
+ 
+
+<img
+src="../../assets/images/RN_2025/March%202025/Sarus/User%20Role%20assignment.png"
+style="cursor: nesw-resize;" width="239" height="357" />
+
+------------------------------------------------------------------------
+
+### \[12\] Unable to Type in Login Fields in Excel Add-In
+
+When logging into the Excel Add-In, typing in fields such as email or
+password may not work as expected. The cursor focus shifts back to the
+last selected Excel cell, preventing text entry.
+
+ 
+
+This issue is due to a bug in Microsoft Edge WebView2 version
+134.0.3124.51, which afftects input focus in embedded web components
+within Excel. For more details, check the [official issue
+thread](https://github.com/MicrosoftEdge/WebView2Feedback/issues/5144).
+
+ 
+
+#### ➤ Temporary Workaround
+
+1.  Type your email in **Notepad** or **Word**.
+2.  Copy and paste it into the login field.
+3.  Click **Log In** button to proceed.
+
+ 
+
+#### ➤ Permanent Solution
+
+- Upgrade to [WebView2 to version
+  134.0.3124.68](https://developer.microsoft.com/en-in/microsoft-edge/webview2?form=MA13LH&ch=1)
+  or later.  
+    
+  -OR-  
+   
+- Downgrade to version 133.0.3065.92.
+
+------------------------------------------------------------------------
+
+### \[13\] Credit Balance Discrepancy in Usage Trend Chart
+
+#### ➤ Issue:
+
+The **Credit Balance** numbers displayed on the **Usage Trend** chart
+may not match the values shown in Credit Metrics, especially for
+negative balances.
+
+ 
+
+#### ➤ Workaround:
+
+Refer to **Credit Metrics** as the final and accurate source for Credit
+Balance information.
+
+ 
+
+#### ➤ Planned Resolution:
+
+This issue is scheduled to be fixed in the upcoming release to ensure
+consistency between the **Usage Trend** chart and **Credit Metrics**.
+
+###  
+
+------------------------------------------------------------------------
+
+###  
+
+### \[14\] Data Card Visualization Affects Multiple Properties on the Maps Tab
+
+On the **Maps** tab under the **Solutions** page, when analyzing a
+Solution using the **generation property** for both a **Node in the
+Transmission class** and a **Generator in the Electric class,**
+switching the visualization layer to **Data Cards** for the Generator's
+property unintentionally affects the Node’s property as well.
+
+#### ➤ Expected Behavior:
+
+Changing the visualization layer to Data Cards for the Generator’s
+generation property should not affect the Node’s generation property,
+which is set to **Bubble** by default.
+
+ 
+
+#### ➤ Actual Behavior:
+
+When the Data Card view is applied to the Generator’s generation
+property, it is also being applied to the Node’s generation property,
+overriding the Bubble visualization layer.
+
+ 
+
+#### ➤ Workaround:
+
+There is currently no workaround to isolate the visualization layers for
+each object. Users may need to adjust visualizations manually if this
+occurs.
+
+This is a known issue and is scheduled to be addressed in an upcoming
+release.
+
+ 
+
+ 

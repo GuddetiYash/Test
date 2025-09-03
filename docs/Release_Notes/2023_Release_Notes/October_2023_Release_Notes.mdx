@@ -1,0 +1,428 @@
+# October 2023 Release Notes
+
+# Highlights of the October 2023 release:
+
+- [Solution Output Analysis (Map, Grid and Solution Reports)](#1one)
+  - Retrieve Data for All Sample IDs in Solution Reports
+  - Executive View:Edit and Save As Options in View Management
+  - Reviewers now have access to the View Management Grid
+  - Views now accessible by all the Analysts.
+- [Model Execution](#2two)
+  - Allow Output to be added as an Input to the other Simulations
+- [Model Building and Editing (Desktop Integration and Excel)](#3three)
+  - Quick and easy configuration of Template and Schema using the new
+    Template Builder in Excel Add-In
+- [Integration and Automation - CLI/API](#4four)
+- [Additional Improvements and Bug Fixes](#5five)
+- [Announcements](#6six)
+
+ 
+
+## Solution Output Analysis (Map, Grid and Reports) 
+
+### Retrieve Data for All Sample IDs in Solution Reports
+
+In Solutions Reports, alongside “reportByCategory” and
+“reportByObjects”, users can now retrieve data by Sample Ids by using
+the flag "reportBySamples". There is a new flag under "auto populate
+children" called "reportBySamples". At once only one of them can be true
+for one property, others will be false.
+
+For instance, consider the following configuration:
+
+The Auto sample generation flag in Solution Reports as shown below
+
+{
+
+  "Formula": "Generator_Generations_Generation",
+
+   "reportBySamples": true
+
+}
+
+- "Formula" corresponds to the formula or data source you want to
+  analyze.
+- "reportBySamples": “true”, is the flag that enables the
+  auto-generation of sample data.
+
+## <img
+src="../../assets/images/RN_2023/October%202023/ReportBySamples.png"
+style="padding: 26px;" width="618" height="367" />
+
+In the above example, “reportBySample” is set to true then for Monte
+Carlo studies with 20 samples, in this case, there will be 20 columns
+generated and with each column will fetch report data against that
+sample as shown in the below image:
+
+ 
+
+Generation (Sample1) Generation(Sample2) ... Generation(SampleN)
+
+ 
+
+<img src="../../assets/images/RN_2023/October%202023/ResultTable.png"
+style="padding: 25px;" width="629" height="294" />  
+<span style="font-size:11pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">This
+enhancement offers users the ability to create comprehensive reports
+tailored to their specific needs, ensuring a more versatile and
+efficient reporting experience.</span></span></span>
+
+Learn more about [Solution Reports in PLEXOS
+Cloud](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Reports%2FSolution_Reports_in_PLEXOS_Cloud.htm).
+
+### Executive View: Edit and Save As Options in View Management
+
+From the Overview Page, Analysts can create tailored Views of output
+data for managers, executives, and Decision Makers. The View Management
+grid displays all the Views for the currently selected Study. The Action
+menu in the View Managements grid has two new options alongside the
+existing "Delete" option. Users can now "Edit" or "Save As (Copy)” a
+View, providing enhanced flexibility to Analysts for customizing their
+Views.
+
+ 
+
+**Edit:**
+
+  
+The "Edit" action opens a wizard for the selected view. With Edit, users
+can update the following fields: Report Name, Report Description, View
+Name, View Description and update the list of shared users. It is
+important to note that, under specific circumstances, such as when a
+user unpublishes a Solution used in a View or deletes an original BI
+Report, some of the Reports may become unavailable within that View.
+When this scenario arises, a popup/dialogue will appear informing the
+user about the unavailability of the reports, then they can proceed with
+the Edit action by clicking **CONTINUE WITH EDIT**.
+
+ 
+
+<img
+src="../../assets/images/RN_2023/October%202023/Reports%20Unavailable.png"
+style="padding: 17px;" width="553" height="421" />
+
+ 
+
+**Save As (Copy)**:
+
+ 
+
+When clicked, the action "Save As (Copy)" launches the wizard with the
+latest published Solutions for the Study in the existing View template. 
+A new View will be created with the name 'copy of previous name.' (This
+name can be changed.)
+
+This new View includes all previously selected reports and details from
+the source View, along with the list of pre-populated users. Analysts 
+have the flexibility to edit any of the pre-populated fields according
+to their requirements.  
+
+ 
+
+<img src="../../assets/images/RN_2023/October%202023/ViewActionMenu.png"
+style="padding: 21px;" width="222" height="194" />
+
+ 
+
+**NOTE:**
+
+  
+The View Management grid has been updated to sort entries by “Created
+On” field, ensuring that the most recently shared View is displayed at
+the top of the list.  
+Please note that the 'Edit' and 'Save As' options are exclusively
+available for new Views only. These options will be disabled for the
+Views created before this release.   
+ 
+
+Learn more about [Executive View in PLEXOS
+Cloud](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Reports%2FExecutive_View_in_PLEXOS_Cloud.htm&rhsearch=solutions%20comparison)
+
+###  Reviewers now have access to the View Management Grid
+
+<span style="font-size:11pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">**Reviewers**
+now have access to the View Management Grid, providing them visibility
+into existing Views. Since Reviewers have read-only privileges in PLEXOS
+Cloud, they do not have access to the Action menu options within the
+View Management Grid<span class="msoIns"
+style="text-decoration:underline"><span style="color:teal"><u>.</u></span></span></span></span></span>
+
+ 
+
+### Views now accessible by all the Analysts
+
+Views can now be accessed by all the Analyst irrespective whether they
+have access to the View or not. From the View Management Grid, click the
+**View Name** to open the View in a new tab. Analysts can perform all
+the actions in the View such as Edit, Save As and Delete.
+
+ 
+
+### Show or Hide the Analyst’s name that Created the Executive View
+
+<span style="font-size:11pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Analysts
+now have the option to hide the 'View Created By' field from users
+accessing the View, allowing users to concentrate more on the content
+rather than additional details. While these details will still be
+recorded and displayed in the View Management Grid, by default they will
+remain hidden from users accessing the View from the simplified
+Executive View interface. </span></span></span>
+
+ 
+
+<img
+src="../../assets/images/RN_2023/October%202023/ViewCreatedByToggle.png"
+width="296" height="392" />
+
+Learn more about [Executive View in PLEXOS
+Cloud](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Reports%2FExecutive_View_in_PLEXOS_Cloud.htm&rhsearch=solutions%20comparison)
+
+## Model Execution
+
+### Allow Output to be added as an Input to the other Simulations
+
+Users can now select the output of a previous Simulation as the input
+for the current Simulation. That means you can select a Simulation by
+choosing the associated Study, Model, and Solutions under ADD INPUT
+option.  
+You can add multiple outputs from various sources as input to a single
+Simulation, saving time by streamlining the data integration process,
+ensuring data continuity, and maintaining accuracy.
+
+ 
+
+<img src="../../assets/images/RN_2023/October%202023/AddInputMain.png"
+style="padding: 16px; border-style: none;" width="298" height="524" />
+
+ 
+
+For detailed step-by-step instructions, please refer to the article [Run
+Configuration
+Panel](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Models%2FRun_Configuration_Panel.htm&rhsearch=solutions%20comparison).
+
+ 
+
+## Model Building and Editing (Desktop Integration and Excel)
+
+### Quick and easy configuration of Template and Schema using the new Template Builder in Excel Add-In
+
+The Template Builder feature enables users to interactively create or
+modify a Template, defining various Classes and Properties to be
+synchronized for editing/updating within the Excel workbook. 
+
+This feature offers a user-friendly interface for constructing or
+editing Templates, given the extensive range of Classes and Properties
+that can be edited in a PLEXOS Model. Users can browse Classes, and
+select their Properties, Categories, and Membership Classes to construct
+a Template that specifies the properties synchronized via the Excel
+Add-In.
+
+ 
+
+Utilizing the Template Editor enhances the process of finding and
+selecting the correct properties to include in a schema, eliminating the
+potential for manual data input errors that can occur when manually
+editing the Template. This saves time and minimizes errors for users
+creating Templates for themselves or sharing them with their team.
+
+ 
+
+<img
+src="../../assets/images/RN_2023/October%202023/Template%20Editor%20homescreen.png"
+width="530" height="395" />  
+ 
+
+Learn more about <a
+href="https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FMicrosoft_Excel_Add-In.htm"
+target="_blank">Microsoft Excel Add-in</a>
+
+##  
+
+## Integration and Automation - CLI/API
+
+### Introducing Version 2 of the Parquet Solution Output Schema
+
+In this release, we have introduced the option to request a new Output
+schema version for Cloud queryable Parquet Output Files. Version 2
+builds upon the existing Parquet Output Schema, ensuring backward
+compatibility for all querying use-cases. 
+
+ 
+
+**There are several advantages of this which are listed below**:
+
+ 
+
+- **Compatibility with PLEXOS 10**: Version 2 allows you to open a
+  Parquet database just like the native PLEXOS zip Solution in PLEXOS
+  desktop, enhancing interoperability between desktop and cloud.
+
+ 
+
+- **Support for Block Reporting Querying:** It introduces a phase table
+  that links reporting blocks to interval periods, facilitating block
+  reporting querying use-cases.
+
+ 
+
+- **Expanded Information**: Version 2 includes additional data from the
+  PLEXOS Solution ZIP file to support more querying use-cases. This
+  encompasses membership information beyond reported properties, extra
+  tables, and columns for master schema data. This reduces the need to
+  join output data with input data to gain a comprehensive system view.
+    
+- **Enhanced Compression**: Version 2 supports newer Parquet compression
+  encodings, notably ZSTD compression combined with Parquet delta
+  encoding. This results in significant storage size reductions for
+  Parquet data with longer period horizons and improves the Simulation
+  time spent creating Parquet files.  
+   
+
+ 
+
+Learn more about [Parquet Version
+2](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Data%2FParquet_V2_Overview.htm).
+
+ 
+
+### Additional Changes in PLEXOS Cloud Toolkit (CLI) Simulation Enqueue Request
+
+The ability to enqueue Monte Carlo Simulations set up to automatically
+stitch all sample databases after the execution is completed has now
+been added to request JSON for the Command Line Interface (CLI). This
+can be utilized with an optional property called
+**“IsAutoStitchEnabled”** placed on the existing
+**ParallelizationOptions** object, with a value of 'True' or 'False' as
+shown below:  
+   
+<span style="margin-left:4px;"> 
+*<span style="padding-bottom:1px;padding-left:1px;padding-right:1px;padding-top:1px;">"SimulationOptions":</span>*<span style="padding-bottom:1px;padding-left:1px;padding-right:1px;padding-top:1px;">
+{</span></span>*<span style="padding-bottom:1px;padding-left:1px;padding-right:1px;padding-top:1px;"><span style="margin-left:4px;">  
+    "Locale": 1033,  
+    "EnableRealTimeLog": true,  
+    "SimulationRunType": "Stochastic",  
+  },  
+  "ParallelizationOptions": {  
+    "InstanceCount": 5,  
+    "IsAutoStitchEnabled": true</span></span>*  
+<span style="padding-bottom:1px;padding-left:1px;padding-right:1px;padding-top:1px;"><span style="margin-left:4px;"> 
+}</span></span>  
+ 
+
+### Support for running “CustomPlexos” Simulations using the CLI 
+
+For Simulations using the PLEXOS engine, the Simulation platform now
+supports enqueuing Simulations with custom arguments, which are executed
+using PlexosLauncher with those specified arguments.
+
+ 
+
+**Example JSON Changes for Enqueuing**:   
+{   
+  *    ...   
+   "SimulationType": "CustomPlexos",   
+    "simulationOptions": {   
+        "customArguments": "-s P,6,3",   
+         ... *  
+    },   
+   …   
+} 
+
+ 
+
+**CustomPlexos Limitations**: 
+
+ 
+
+The following PlexosLauncher options are not supported directly by
+custom arguments as shown below: 
+
+ 
+
+   
+ <img src="../../assets/images/RN_2023/October%202023/SimulationType.png"
+width="461" height="343" />           
+
+ 
+
+- This type of Simulation does not explicitly account for the various
+  configurations possible with PLEXOS Launcher and does not impose
+  additional constraints beyond the already mentioned validated options
+  (above). 
+- CustomPlexos Simulations will run on a single machine and are not
+  designed for distributed environments.
+- If the Simulation or defined models require parallelism, the VM size
+  should be chosen appropriately to accommodate the desired workflow. 
+- Simulations will not perform ETL on solution data; only raw Solution
+  data and logs will be available as uploaded artifacts. 
+- Success is not guaranteed, and Simulations may fail if the
+  command-line arguments are invalid or misconfigured for the model." 
+
+ 
+
+## Additional Improvements and Bug Fixes
+
+#### **Show categories icons on Map (Setup and Solutions)**:
+
+Class category icons now appear on the map in both the Setup and
+Solutions pages unless the user has customized category icons.
+
+ 
+
+#### **Enhanced Admin Control with Refunded Credits KPI Card**: 
+
+Now, Users with Admin access can easily access the total number of
+Refunded Credits within their Tenant. This enhancement ensures that
+Administrators remain informed about the number of credits refunded and
+empowers them to promptly request refunds for any missed simulation
+failures.
+
+ 
+
+#### Enhanced Study Name visibility in dropdown to prevent truncation
+
+To improve the user experience when viewing Study Name in the Study
+dropdown, we have extended the truncation limit that allows you to view
+a larger Study Name before it truncates. This will reduce your effort to
+hover over a Study Name to view its full name. See the image below for
+more understanding:
+
+**NOTE:** This improvement also applies to the **Owner** name and
+**Updated** details.
+
+ 
+
+<img
+src="../../assets/images/RN_2023/October%202023/Truncated%20Study%20name_Before.png"
+width="305" height="257" />           <img
+src="../../assets/images/RN_2023/October%202023/Truncated%20Study%20name_After.png"
+width="309" height="259" />
+
+ 
+
+## Announcements
+
+### Important Update: Retirement of the Compare Option
+
+Starting with this release, the Solution Panel's "**Compare**" option
+has been substituted with the enhanced **BI Solution Compare** feature.
+The new Compare feature empowers users to comprehensively analyze and
+compare results among various Solutions. Explore further details about
+the [BI Solution
+Comparison](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Reports%2FBI_Solution_Comparison.htm&rhsearch=solutions%20comparison&rhhlterm=solution%20solutions%20comparison).
+
+#### Cloud Bridge End of Support
+
+Starting January 2024, Energy Exemplar will no longer support Cloud
+Bridge. This means the end of technical support, security updates, and
+ensured compatibility of Cloud Bridge with new releases of PLEXOS Cloud
+and related products.  
+To facilitate a smooth transition, we encourage you to leverage the
+PLEXOS Cloud toolkit (CLI) with the Desktop-To-Cloud Integration. This
+offers a seamless experience for users to build and edit their models on
+the PLEXOS desktop while running simulations and analyzing output in the
+PLEXOS Cloud.  
+   
+Click to learn more about the [PLEXOS Desktop to Cloud
+integration](https://portal.energyexemplar.com/unified-help/plexos-cloud/#t=Cloud_Integration_with_PLEXOS_Desktop%2FPLEXOS_Cloud_Integration_with_PLEXOS_Desktop.htm&rhsearch=parquet).  
+ 
